@@ -4,6 +4,6 @@ import { Controller, Get } from '@nestjs/common';
 export class HealthCheckController {
   @Get('ping')
   findAll(): string {
-    return 'pongg';
+    return 'pong!';
   }
 }
