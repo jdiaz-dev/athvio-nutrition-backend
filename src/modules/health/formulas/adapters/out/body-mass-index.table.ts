@@ -1,7 +1,20 @@
 import { boolean, index, numeric, pgTable, serial, smallint, timestamp, unique, varchar } from 'drizzle-orm/pg-core';
 
+
+/* 
+-- bodyMassIndex: one row per classification range.
+--   population_group : ADULT | OLDER_ADULT | PREGNANT | CHILD_ADOLESCENT
+--   min_age/max_age  : age range (years, inclusive) the row applies to. NULL = no limit.
+--   gender           : 'male' | 'female'. NULL = applies to every gender.
+--   is_pregnant      : true only for pregestational IMC rows (IOM 2009).
+--   indicator        : BMI            -> bounds are IMC values (kg/m²)
+--                      BMI_FOR_AGE_Z  -> bounds are WHO BMI-for-age z-scores (children 5–19)
+--   lower/upper bound: NULL = open range. *_inclusive tells if the bound belongs to the range.
+--   range_label      : how the range is displayed (as in the source table).
+--   weight_gain_*    : recommended total weight gain during pregnancy (kg).
+*/
 export const bodyMassIndex = pgTable(
-  'bodyMassIndex',
+  'BodyMassIndex',
   {
     id: serial('id').primaryKey(),
     populationGroup: varchar('population_group', { length: 30 }).notNull(),
@@ -26,12 +39,20 @@ export const bodyMassIndex = pgTable(
 
 export type BodyMassIndexRecord = typeof bodyMassIndex.$inferSelect;
 
+
+/* 
+bmiForAgeReference: WHO 2007 growth reference (5–19 years), BMI-for-age LMS parameters
+-- by sex and age in months (61–228). Needed to compute the z-score used to classify
+-- children and adolescents:  z = ((IMC / M)^L - 1) / (L * S)
+-- Source: https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/bmi-for-age
+
+*/
 /**
  * WHO 2007 BMI-for-age LMS reference (5–19 years), one row per sex and age in months (61–228).
  * z = ((IMC / M)^L - 1) / (L × S); when L = 0: z = ln(IMC / M) / S
  */
 export const bmiForAgeReference = pgTable(
-  'bmiForAgeReference',
+  'BmiForAgeReference',
   {
     id: serial('id').primaryKey(),
     gender: varchar('gender', { length: 10 }).notNull(),

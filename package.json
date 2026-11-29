@@ -17,7 +17,15 @@
     "cli:populatedb": "dotenvx run -f .env.development -- ts-node -r tsconfig-paths/register src/cli/cli.ts populate-db-with-spanish-foods",
     "cli:update-foods": "dotenvx run -f .env.development -- ts-node -r tsconfig-paths/register src/cli/cli.ts update-nutrient-foods",
     "nsolid:test": "dotenvx run -f .env.development -- nsolid dist/main.js",
-    "dev": "wattpm dev"
+    "dev": "wattpm dev",
+    "db:generate": "dotenvx run -f .env.development -- drizzle-kit generate --name",
+    "db:generate:custom": "dotenvx run -f .env.development -- drizzle-kit generate --custom --name",
+    "db:migrate": "dotenvx run -f .env.development -- drizzle-kit migrate",
+    "db:migrate:prod": "dotenvx run -f .env.production -f .env -- drizzle-kit migrate",
+    "db:push": "dotenvx run -f .env.development -- drizzle-kit push",
+    "db:pull": "dotenvx run -f .env.development -- drizzle-kit pull",
+    "db:check": "drizzle-kit check",
+    "db:studio": "dotenvx run -f .env.development -- drizzle-kit studio"
   },
   "dependencies": {
     "@apollo/server": "^5.5.2",
@@ -48,7 +56,7 @@
     "class-validator": "^0.14.2",
     "dayjs": "^1.11.13",
     "deepl-node": "^1.18.0",
-    "drizzle-orm": "^0.45.4",
+    "drizzle-orm": "^1.0.0-rc.6",
     "google-auth-library": "^10.2.1",
     "graphql": "^16.12.0",
     "graphql-subscriptions": "^3.0.0",
@@ -89,6 +97,7 @@
     "@types/supertest": "^6.0.3",
     "@typescript-eslint/eslint-plugin": "^8.33.0",
     "@typescript-eslint/parser": "^8.33.0",
+    "drizzle-kit": "^1.0.0-rc.6",
     "eslint": "^9.28.0",
     "eslint-config-prettier": "^10.1.5",
     "eslint-plugin-immutable": "^1.0.0",

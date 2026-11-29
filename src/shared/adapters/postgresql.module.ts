@@ -21,7 +21,7 @@ export type PostgresDb = NodePgDatabase;
     {
       provide: POSTGRES_DB,
       inject: [POSTGRES_POOL],
-      useFactory: (pool: Pool): PostgresDb => drizzle(pool),
+      useFactory: (pool: Pool): PostgresDb => drizzle({ client: pool }),
     },
   ],
   exports: [POSTGRES_DB],
