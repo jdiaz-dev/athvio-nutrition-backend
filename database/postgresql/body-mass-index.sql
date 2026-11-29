@@ -1,5 +1,5 @@
 -- Adultos 18–59 años (OMS)
-INSERT INTO "bodyMassIndex"
+INSERT INTO "BodyMassIndex"
   (population_group, source, min_age, max_age, gender, is_pregnant, indicator, lower_bound, lower_inclusive, upper_bound, upper_inclusive, range_label, classification, weight_gain_min_kg, weight_gain_max_kg)
 VALUES
   ('ADULT', 'Adultos 18–59 años (OMS)', 18, 59, NULL, FALSE, 'BMI', NULL,  TRUE, 18.5, FALSE, '< 18,5',      'Delgadez',     NULL, NULL),
@@ -10,7 +10,7 @@ VALUES
   ('ADULT', 'Adultos 18–59 años (OMS)', 18, 59, NULL, FALSE, 'BMI', 40,    TRUE, NULL, FALSE, '≥ 40',        'Obesidad III', NULL, NULL);
 
 -- Adulto mayor ≥ 60 años (MINSA)
-INSERT INTO "bodyMassIndex"
+INSERT INTO "BodyMassIndex"
   (population_group, source, min_age, max_age, gender, is_pregnant, indicator, lower_bound, lower_inclusive, upper_bound, upper_inclusive, range_label, classification, weight_gain_min_kg, weight_gain_max_kg)
 VALUES
   ('OLDER_ADULT', 'Adulto mayor ≥ 60 años (MINSA)', 60, NULL, NULL, FALSE, 'BMI', NULL, TRUE,  23,   TRUE,  '≤ 23',       'Delgadez',  NULL, NULL),
@@ -19,7 +19,7 @@ VALUES
   ('OLDER_ADULT', 'Adulto mayor ≥ 60 años (MINSA)', 60, NULL, NULL, FALSE, 'BMI', 32,   TRUE,  NULL, FALSE, '≥ 32',       'Obesidad',  NULL, NULL);
 
 -- Gestantes: IMC pregestacional y ganancia total (IOM 2009)
-INSERT INTO "bodyMassIndex"
+INSERT INTO "BodyMassIndex"
   (population_group, source, min_age, max_age, gender, is_pregnant, indicator, lower_bound, lower_inclusive, upper_bound, upper_inclusive, range_label, classification, weight_gain_min_kg, weight_gain_max_kg)
 VALUES
   ('PREGNANT', 'Gestantes: IMC pregestacional (IOM 2009)', NULL, NULL, 'female', TRUE, 'BMI', NULL, TRUE, 18.5, FALSE, '< 18,5',      'Delgadez',  12.5, 18),
@@ -28,7 +28,7 @@ VALUES
   ('PREGNANT', 'Gestantes: IMC pregestacional (IOM 2009)', NULL, NULL, 'female', TRUE, 'BMI', 30,   TRUE, NULL, FALSE, '≥ 30',        'Obesidad',  5,    9);
 
 -- Niños y adolescentes 5–19 años (OMS). Ages 18–19 overlap with adults: children rows take priority — bounds are BMI-for-age z-scores
-INSERT INTO "bodyMassIndex"
+INSERT INTO "BodyMassIndex"
   (population_group, source, min_age, max_age, gender, is_pregnant, indicator, lower_bound, lower_inclusive, upper_bound, upper_inclusive, range_label, classification, weight_gain_min_kg, weight_gain_max_kg)
 VALUES
   ('CHILD_ADOLESCENT', 'Niños y adolescentes (OMS)', 5, 19, NULL, FALSE, 'BMI_FOR_AGE_Z', 2,    FALSE, NULL, FALSE, '> +2',      'Obesidad',  NULL, NULL),
@@ -36,10 +36,10 @@ VALUES
   ('CHILD_ADOLESCENT', 'Niños y adolescentes (OMS)', 5, 19, NULL, FALSE, 'BMI_FOR_AGE_Z', -2,   TRUE,  1,    TRUE,  '-2 a +1',   'Normal',    NULL, NULL),
   ('CHILD_ADOLESCENT', 'Niños y adolescentes (OMS)', 5, 19, NULL, FALSE, 'BMI_FOR_AGE_Z', NULL, TRUE,  -2,   FALSE, '< -2',      'Delgadez',  NULL, NULL);
 
-TRUNCATE TABLE "bmiForAgeReference" RESTART IDENTITY;
+TRUNCATE TABLE "BmiForAgeReference" RESTART IDENTITY;
 
 -- WHO 2007 BMI-for-age LMS (boys: male, girls: female)
-INSERT INTO "bmiForAgeReference" (gender, age_in_months, l, m, s)
+INSERT INTO "BmiForAgeReference" (gender, age_in_months, l, m, s)
 VALUES
   ('male', 61, -0.7387, 15.2641, 0.0839),
   ('male', 62, -0.7621, 15.2616, 0.08414),
@@ -378,4 +378,3 @@ VALUES
   ('female', 227, -0.7577, 21.4143, 0.14432),
   ('female', 228, -0.7496, 21.4269, 0.14441);
 
-COMMIT;

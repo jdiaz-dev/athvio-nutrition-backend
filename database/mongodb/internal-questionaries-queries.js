@@ -499,7 +499,7 @@ db.InternalQuestionaries.insertOne({
       description: 'Enfermedad(es) diagnosticadas y medicación del paciente',
       questionaryDetails: [
         {
-          fieldName: 'Patologías',
+          fieldName: 'Sospechas patológícas',
           associatedQuestion: '¿Qué enfermedades tiene?',
           options: [
             {
