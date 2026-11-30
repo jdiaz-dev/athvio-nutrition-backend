@@ -1,11 +1,11 @@
 services:
-  # mongo1:
-  #   image: mongo
-  #   restart: always
-  #   ports:
-  #     - 27017:27017
-  #   volumes:
-  #     - $PWD/mongo-data:/data/db'
+  mongo1:
+    image: mongo
+    restart: always
+    ports:
+      - 27017:27017
+    volumes:
+      - $PWD/mongo-data:/data/db'
   # neo4j:
   #   image: neo4j:latest
   #   volumes:
@@ -23,8 +23,8 @@ services:
   #   restart: always
   postgres:
     image: postgres:16-alpine
+    restart: always
     container_name: athvio-nutrition-postgres
-    restart: unless-stopped
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-athvio}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-athvio}
