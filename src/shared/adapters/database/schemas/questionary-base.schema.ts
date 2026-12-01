@@ -47,7 +47,7 @@ export class FocusedQuestion {
   isEnabled: boolean;
 
   @Field(() => [FocusedQuestionOption], { nullable: true })
-  @Prop({ type: [FocusedQuestionOptionSchema], required: false, default: undefined })
+  @Prop({ type: [FocusedQuestionOptionSchema], required: false })
   options?: FocusedQuestionOption[];
 }
 const FocusedQuestionSchema = SchemaFactory.createForClass(FocusedQuestion);
