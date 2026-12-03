@@ -13,6 +13,7 @@ type Ingredient = {
 
 type Meal = {
   mealTag: string;
+  time?: string;
   ingredientDetails: (Ingredient | any)[];
   image?: string;
   imageSource?: MealImageSources;

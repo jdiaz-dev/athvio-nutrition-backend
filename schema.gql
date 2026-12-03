@@ -876,6 +876,7 @@ type Meal {
   mealTag: String!
   name: String
   position: Float
+  time: String
   uuid: String!
 }
 
@@ -889,6 +890,7 @@ input MealBodyInput {
   mealTag: String!
   name: String!
   position: Float
+  time: String!
 }
 
 type Measure {

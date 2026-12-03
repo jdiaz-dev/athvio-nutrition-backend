@@ -48,6 +48,7 @@ export class PatientPlanNutritionalMealsPersistenceService extends MongodbQueryB
     const updateSubDocuments = meals.map((body, index) => ({
       [`meals.$[meal${index}].position`]: body.position,
       [`meals.$[meal${index}].mealTag`]: body.mealTag,
+      [`meals.$[meal${index}].time`]: body.time,
       [`meals.$[meal${index}].name`]: body.name,
       [`meals.$[meal${index}].ingredientDetails`]: body.ingredientDetails,
       [`meals.$[meal${index}].cookingInstructions`]: body.cookingInstructions,

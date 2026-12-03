@@ -1,9 +1,11 @@
 import { Field, InputType } from '@nestjs/graphql';
 import { Type } from 'class-transformer';
-import { IsArray, IsNumber, IsString, ValidateNested, IsOptional } from 'class-validator';
+import { IsArray, IsNumber, IsString, ValidateNested, IsOptional, Matches } from 'class-validator';
 import { IngredientDetailsInput } from 'src/shared/adapters/nestjs/dtos/ingredient-detail-input';
 import { MacrosInput } from 'src/shared/adapters/nestjs/dtos/macros-input.dto';
 import { UploadScalar } from 'src/shared/adapters/nestjs/graphql/upload.scalar';
+
+export const MEAL_TIME_REGEX = /^([01]\d|2[0-3]):[0-5]\d$/;
 
 @InputType()
 export class MealBodyInput {
@@ -19,6 +21,11 @@ export class MealBodyInput {
   @Field()
   @IsString()
   mealTag: string;
+
+  @Field()
+  @IsString()
+  @Matches(MEAL_TIME_REGEX, { message: 'time must be a valid 24-hour time in HH:mm format (e.g. 15:30)' })
+  time: string;
 
   @Field()
   @IsString()

@@ -6,6 +6,7 @@ export const patientPlanSelector = {
   'meals._id': 1,
   'meals.position': 1,
   'meals.mealTag': 1,
+  'meals.time': 1,
   'meals.name': 1,
   'meals.ingredientDetails.ingredientType': 1,
   'meals.ingredientDetails.customIngredient.amount': 1,

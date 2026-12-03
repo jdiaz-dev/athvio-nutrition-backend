@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { MEAL_TIME_REGEX } from 'src/shared/adapters/nestjs/dtos/meal-body.input';
 
 const restrictionPrompt = 'Evita alimentos procesados y suplementos procesados.';
 const betterCasePrompt = "Usa solamente alimentos orgánicos pero evita usar la palabra 'orgánico' en la respuesta.";
@@ -79,6 +80,10 @@ const IngredientDetailSchema = z.object({
 
 const MealSchema = z.object({
   mealTag: z.enum(['Infusiones en ayunas', 'Desayuno', 'Almuerzo', 'Cena']),
+  time: z
+    .string()
+    .regex(MEAL_TIME_REGEX)
+    .describe('Hora sugerida de la comida en formato 24 horas HH:mm, por ejemplo 07:30 o 15:30'),
   name: z.string(),
   cookingInstructions: z.string(),
   ingredientDetails: z.array(IngredientDetailSchema),

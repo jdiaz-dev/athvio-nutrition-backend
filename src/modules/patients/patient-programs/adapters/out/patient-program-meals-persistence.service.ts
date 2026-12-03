@@ -57,6 +57,7 @@ export class PatientProgramMealsPersistenceService extends MongodbQueryBuilder<P
     const updateSubDocuments = meals.map((body, index) => ({
       [`plans.$[plan].meals.$[meal${index}].position`]: body.position,
       [`plans.$[plan].meals.$[meal${index}].mealTag`]: body.mealTag,
+      [`plans.$[plan].meals.$[meal${index}].time`]: body.time,
       [`plans.$[plan].meals.$[meal${index}].name`]: body.name,
       [`plans.$[plan].meals.$[meal${index}].ingredientDetails`]: body.ingredientDetails,
       [`plans.$[plan].meals.$[meal${index}].cookingInstructions`]: body.cookingInstructions,

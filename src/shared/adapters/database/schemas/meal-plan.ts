@@ -79,6 +79,10 @@ export class Meal extends BaseSchema {
   @Prop({ type: String, required: true })
   mealTag: string;
 
+  @Field({ nullable: true })
+  @Prop({ type: String, required: true })
+  time: string;
+
   //todo: set as required true
   @Field({ nullable: true })
   @Prop({ type: String, required: false })
