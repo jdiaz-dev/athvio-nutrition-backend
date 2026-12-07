@@ -26,3 +26,20 @@ anamnesis por enfermedades
         - EN CONCLUSION : detectar si el transito está normal o lento 
     - preguntar si posterga el deseo defecatorio, ¿porque lo hace? 
 
+
+- planificación granual de alimentación / hábitos (aplicar 1 regla por semana, ejemplo higado graso)
+    - elimnación de azucar líquida
+    - eliminar ultraprocesados y harinas
+    - eliminar alcohol
+    - frituras y grasas recalentadas
+    - cena y tarde pesada
+    - evitar combinar varias harinas en un plato
+
+    - introducción granual de trofoterapia
+    - introducción granual de fitoterapia
+    - introducción granual de movimiento
+    - introducción granual de más descanso
+    - introducción granual de agua
+
+
+
