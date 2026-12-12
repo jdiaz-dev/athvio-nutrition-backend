@@ -44,5 +44,5 @@ anamnesis por enfermedades
 
 
 
-- establecer objetivos: 
-    - bajar entre 7 y 10 % del peso en 6 a 12 meses. Medio kilo por semana es buen ritmo
+- establecer objetivos en los tratamientos: 
+    - bajar entre 7 y 10 % del peso en 6 a 12 meses (diabetes). Medio kilo por semana es buen ritmo
