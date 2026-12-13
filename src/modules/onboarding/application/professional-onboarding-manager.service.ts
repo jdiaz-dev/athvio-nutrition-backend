@@ -8,7 +8,7 @@ import { ProfessionalsManagementService } from 'src/modules/professionals/profes
 import { AssignProgramService } from 'src/modules/professionals/programs/application/assign-program.service';
 
 import { ProgramManagerService } from 'src/modules/professionals/programs/application/program-manager.service';
-import { ErrorAuthEnum } from 'src/shared/enums/messages-response';
+import { ErrorAuthEnum } from 'src/modules/auth/auth/domain/auth-errors.enum';
 import { EnumSources, LayersServer, SupportedLanguages } from 'src/shared/enums/project';
 import { UserManagamentService } from 'src/modules/auth/users/application/user-management.service';
 import { ProfessionalQuestionaryManager } from 'src/modules/professionals/professional-questionaries/application/profesional-questionary-manager.service';

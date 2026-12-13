@@ -6,7 +6,8 @@ import { User } from 'src/modules/auth/users/adapters/out/user.schema';
 import { UsersPersistenceService } from 'src/modules/auth/users/adapters/out/users-persistence.service';
 import { GetUserById, UpdatePassword, UpdateUser } from 'src/modules/auth/users/types/users-types';
 import { GetPatientManagerService } from 'src/modules/patients/patients/application/get-patient-manager.service';
-import { ErrorPatientsEnum, ErrorUsersEnum } from 'src/shared/enums/messages-response';
+import { ErrorPatientsEnum } from 'src/modules/patients/patients/domain/patient-errors.enum';
+import { ErrorUsersEnum } from 'src/modules/auth/users/domain/user-errors.enum';
 
 @Injectable()
 export class UserManagamentService {

@@ -4,7 +4,7 @@ import { BadRequestException, Injectable } from '@nestjs/common';
 import { CreateQuestionary } from 'src/modules/professionals/professional-questionaries/adapters/out/professional-questionary';
 import { ProfessionalInternalQuestionaryPersistenceService } from 'src/modules/professionals/professional-questionaries/adapters/out/professional-questionary-persistence.service';
 import { ProfessionalQuestionary } from 'src/modules/professionals/professional-questionaries/adapters/out/professional-questionary.schema';
-import { ErrorProfessionalQuestionary } from 'src/shared/enums/messages-response';
+import { ErrorProfessionalQuestionary } from 'src/modules/professionals/professional-questionaries/domain/professional-questionary-errors.enum';
 import { LayersServer } from 'src/shared/enums/project';
 import { DeleteCustomQuestionaryDetailsDto } from 'src/modules/professionals/professional-questionaries/adapters/in/dtos/delete-custom-questionary-details.dto';
 import { UpdateCustomQuestionaryDetailsDto } from 'src/modules/professionals/professional-questionaries/adapters/in/dtos/update-custom-questionary-details.dto';

@@ -2,7 +2,7 @@ import { Injectable } from '@nestjs/common';
 import { InjectModel } from '@nestjs/mongoose';
 import { Model } from 'mongoose';
 import { BadRequestException } from '@nestjs/common';
-import { ErrorProgramTagEnum } from 'src/shared/enums/messages-response';
+import { ErrorProgramTagEnum } from 'src/modules/professionals/program-tags/domain/program-tag-errors.enum';
 import { ProgramTag, ProgramTagDocument } from 'src/modules/professionals/program-tags/adapters/out/program-tag.schema';
 import { CreateProgramTagDto } from 'src/modules/professionals/program-tags/adapters/in/dtos/create-program-tag.dto';
 import { UpdateProgramTagDto } from 'src/modules/professionals/program-tags/adapters/in/dtos/update-program-tag.dto';

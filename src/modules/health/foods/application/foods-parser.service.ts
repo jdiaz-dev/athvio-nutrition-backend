@@ -8,7 +8,7 @@ import {
   NextLink,
 } from 'src/modules/health/foods/helpers/food.types';
 import { GetFoods } from 'src/modules/health/foods/helpers/foods';
-import { ErrorFoodsProvider } from 'src/shared/enums/messages-response';
+import { ErrorFoodsProvider } from 'src/shared/enums/infrastructure-errors.enum';
 import { defaultSizePageFoodProvider, FoodDatabases, LayersServer } from 'src/shared/enums/project';
 
 @Injectable()

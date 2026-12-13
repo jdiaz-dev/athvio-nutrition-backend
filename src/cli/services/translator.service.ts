@@ -1,6 +1,6 @@
 import { Injectable, InternalServerErrorException } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
-import { ErrorTransaltorProvider } from 'src/shared/enums/messages-response';
+import { ErrorTransaltorProvider } from 'src/cli/services/translator-errors.enum';
 import * as deepl from 'deepl-node';
 import { AthvioLoggerService } from 'src/shared/adapters/observability/athvio-logger.service';
 import { LayersServer } from 'src/shared/enums/project';

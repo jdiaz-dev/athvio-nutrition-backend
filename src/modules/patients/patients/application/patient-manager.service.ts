@@ -5,7 +5,7 @@ import { ManagePatientStateDto } from 'src/modules/patients/patients/adapters/in
 import { Patient } from 'src/modules/patients/patients/adapters/out/patient.schema';
 import { CreatePatient, UpdatePatientState } from 'src/modules/patients/patients/helpers/patient.types';
 import { PatientsPersistenceService } from 'src/modules/patients/patients/adapters/out/patients-persistence.service';
-import { ErrorPatientsEnum } from 'src/shared/enums/messages-response';
+import { ErrorPatientsEnum } from 'src/modules/patients/patients/domain/patient-errors.enum';
 import { UpdatePatientWebDto } from 'src/modules/patients/patients/adapters/in/web/dtos/update-patient.dto';
 
 @Injectable()

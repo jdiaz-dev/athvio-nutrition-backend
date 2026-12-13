@@ -9,7 +9,7 @@ import { GetPatientGroupsDto } from 'src/modules/professionals/patient-groups/ad
 import { UpdatePatientGroupDto } from 'src/modules/professionals/patient-groups/adapters/in/dtos/update-patient-group.dto';
 import { PatientGroup, PatientGroupDocument } from 'src/modules/professionals/patient-groups/adapters/out/patient-group.schema';
 import { MongodbQueryBuilder } from 'src/shared/adapters/database/mongodb-query-builder';
-import { ErrorPatientGroupEnum } from 'src/shared/enums/messages-response';
+import { ErrorPatientGroupEnum } from 'src/modules/professionals/patient-groups/domain/patient-group-errors.enum';
 import { AsyncLocalStorage } from 'node:async_hooks';
 import { Trazability } from 'src/shared/types';
 

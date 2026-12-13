@@ -10,7 +10,7 @@ import { NutritionalMealDatabases } from 'src/modules/professionals/nutritional-
 import { EnumSources, MealImageSources } from 'src/shared/enums/project';
 import { GetNutritionalMealsForPatientDto } from 'src/modules/professionals/nutritional-meals/adapters/in/mobile/dtos/get-nutritional-meals-for-patient.dto';
 import { GetNutritionalMealDto } from 'src/modules/professionals/nutritional-meals/adapters/in/web/dtos/get-nutritional-meal.dto';
-import { ErrorNutritionalMealEnum } from 'src/shared/enums/messages-response';
+import { ErrorNutritionalMealEnum } from 'src/modules/professionals/nutritional-meals/domain/nutritional-meal-errors.enum';
 import { UpdateNutritionalMealDto } from 'src/modules/professionals/nutritional-meals/adapters/in/web/dtos/update-nutritional-meal.dto';
 import { DeleteNutritionalMealDto } from 'src/modules/professionals/nutritional-meals/adapters/in/web/dtos/delete-nutritional-meal.dto';
 import { NutritionalMealImageManagerService } from 'src/modules/professionals/nutritional-meals/application/nutritional-meal-image-manager.service';

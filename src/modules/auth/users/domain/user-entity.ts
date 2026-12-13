@@ -1,7 +1,7 @@
 import { EnumRoles } from 'src/modules/auth/shared/enums';
 import { UserEmail } from 'src/modules/auth/users/domain/user-email';
 import { CustomBadRequestException } from 'src/shared/adapters/nestjs/exceptions/custom-bad-reques-exception';
-import { ErrorUserEntityEnum } from 'src/modules/auth/users/domain/user-enums';
+import { ErrorUserEntityEnum } from 'src/modules/auth/users/domain/user-errors.enum';
 
 export class UserEntity {
   constructor(

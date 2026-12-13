@@ -8,7 +8,7 @@ import { PatientProgramPlansPersistenceService } from 'src/modules/patients/pati
 import { PatientProgram } from 'src/modules/patients/patient-programs/adapters/out/patient-program.schema';
 import { PatientProgramsManagerService } from 'src/modules/patients/patient-programs/application/patient-programs-manager.service';
 import { MealImagesManagerService } from 'src/shared/application/meal-images-manager.service';
-import { ErrorPatientProgramEnum } from 'src/shared/enums/messages-response';
+import { ErrorPatientProgramEnum } from 'src/modules/patients/patient-programs/domain/patient-program-errors.enum';
 
 @Injectable()
 export class PatientProgramPlanManagerService {

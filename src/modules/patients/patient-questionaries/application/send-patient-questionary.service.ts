@@ -3,7 +3,7 @@ import { GetPatientManagerService } from 'src/modules/patients/patients/applicat
 import { ProfessionalsManagementService } from 'src/modules/professionals/professionals/application/professionals-management.service';
 import { SendPatientQuestionaryDto } from 'src/modules/patients/patient-questionaries/adapters/in/web/dtos/send-patient-questionary.dto';
 import { PatientInternalQuestionaryPersistenceService } from 'src/modules/patients/patient-questionaries/adapters/out/patient-questionary-persistence.service';
-import { ErrorPatientQuestionaryEnum } from 'src/shared/enums/messages-response';
+import { ErrorPatientQuestionaryEnum } from 'src/modules/patients/patient-questionaries/domain/patient-questionary-errors.enum';
 import { EmailTemplatesService } from 'src/modules/mail/adapters/out/mail-templates.service';
 
 @Injectable()

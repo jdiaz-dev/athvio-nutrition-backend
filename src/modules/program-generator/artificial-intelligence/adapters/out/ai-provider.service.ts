@@ -3,7 +3,7 @@ import { ConfigService } from '@nestjs/config';
 import OpenAI from 'openai';
 import { ZodType } from 'zod';
 import { zodResponseFormat } from 'openai/helpers/zod';
-import { InternalErrors } from 'src/shared/enums/messages-response';
+import { ErrorAIProvider } from 'src/modules/program-generator/artificial-intelligence/adapters/out/ai-provider-errors.enum';
 import { LayersServer } from 'src/shared/enums/project';
 import { AthvioLoggerService } from 'src/shared/adapters/observability/athvio-logger.service';
 
@@ -55,7 +55,7 @@ export class AIproviderService {
       return resParsed as T;
     } catch (error: unknown) {
       this.logger.error({ layer: LayersServer.INFRAESTRUCTURE, message: (error as Error).message, error });
-      throw new InternalServerErrorException(InternalErrors.IA_PROVIDER);
+      throw new InternalServerErrorException(ErrorAIProvider.IA_PROVIDER);
     }
   }
   async chatCompletionForTherapist<T>(prompt: string, schemaPrompt: ZodType<T>): Promise<T> {
@@ -84,7 +84,7 @@ export class AIproviderService {
       return resParsed as T;
     } catch (error: unknown) {
       this.logger.error({ layer: LayersServer.INFRAESTRUCTURE, message: (error as Error).message, error });
-      throw new InternalServerErrorException(InternalErrors.IA_PROVIDER);
+      throw new InternalServerErrorException(ErrorAIProvider.IA_PROVIDER);
     }
   }
 }

@@ -3,7 +3,7 @@ import { BadRequestException, Injectable } from '@nestjs/common';
 import { Professional } from 'src/modules/professionals/professionals/adapters/out/professional.schema';
 import { CreateProfessional, ProfessionalUser } from 'src/modules/professionals/professionals/adapters/out/professional.types';
 import { ProfessionalsPersistenceService } from 'src/modules/professionals/professionals/adapters/out/professionals-persistence.service';
-import { ProfessionalMessages } from 'src/shared/enums/messages-response';
+import { ProfessionalMessages } from 'src/modules/professionals/professionals/domain/professional-errors.enum';
 import { Types } from 'mongoose';
 
 //

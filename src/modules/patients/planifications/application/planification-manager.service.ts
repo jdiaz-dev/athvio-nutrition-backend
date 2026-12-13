@@ -5,7 +5,7 @@ import { UpdatePlanificationDto } from 'src/modules/patients/planifications/adap
 import { PlanificationsPersistenceService } from 'src/modules/patients/planifications/adapters/out/planifications-persistence.service';
 import { Planification } from 'src/modules/patients/planifications/adapters/out/planification.schema';
 import { GetPatientManagerService } from 'src/modules/patients/patients/application/get-patient-manager.service';
-import { ErrorPlanificationEnum } from 'src/shared/enums/messages-response';
+import { ErrorPlanificationEnum } from 'src/modules/patients/planifications/domain/planification-errors.enum';
 import { randomUUID } from 'node:crypto';
 import { GetLastPlanificationDto } from 'src/modules/patients/planifications/adapters/in/dtos/get-last-planification.dto';
 

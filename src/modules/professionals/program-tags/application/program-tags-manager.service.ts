@@ -5,7 +5,7 @@ import { ProgramTagsPersistenceService } from 'src/modules/professionals/program
 import { GetProgramTagsDto } from 'src/modules/professionals/program-tags/adapters/in/dtos/get-program-tags.dto';
 import { UpdateProgramTagDto } from 'src/modules/professionals/program-tags/adapters/in/dtos/update-program-tag.dto';
 import { DeleteProgramTagDto } from 'src/modules/professionals/program-tags/adapters/in/dtos/delete-program-tag.dto';
-import { ErrorProgramTagEnum } from 'src/shared/enums/messages-response';
+import { ErrorProgramTagEnum } from 'src/modules/professionals/program-tags/domain/program-tag-errors.enum';
 
 @Injectable()
 export class ProgramTagsManagerService {

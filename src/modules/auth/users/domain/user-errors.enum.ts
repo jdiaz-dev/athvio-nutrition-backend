@@ -7,3 +7,7 @@ export enum ErrorUserEntityEnum {
 export enum ErrorUserMailEmun {
   INVALID_FORMAT = 'Invalid email format',
 }
+
+export enum ErrorUsersEnum {
+  USER_NOT_FOUND = 'This user does not exist.',
+}

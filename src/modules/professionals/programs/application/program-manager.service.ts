@@ -8,7 +8,7 @@ import { UpdateProgramDto } from 'src/modules/professionals/programs/adapters/in
 import { Program } from 'src/modules/professionals/programs/adapters/out/program.schema';
 import { ProgramsPersistenceService } from 'src/modules/professionals/programs/adapters/out/programs-persistence.service';
 import { CreateProgram, GetProgram } from 'src/modules/professionals/programs/types/program';
-import { ErrorProgramEnum } from 'src/shared/enums/messages-response';
+import { ErrorProgramEnum } from 'src/modules/professionals/programs/domain/program-errors.enum';
 import { ProgramTagsManagerService } from 'src/modules/professionals/program-tags/application/program-tags-manager.service';
 import {
   GetProgramsDto,

@@ -7,7 +7,7 @@ import { UpdateNoteDto } from 'src/modules/patients/notes/adapters/in/dtos/updat
 import { Note } from 'src/modules/patients/notes/adapters/out/note.schema';
 import { NotesPersistenceService } from 'src/modules/patients/notes/adapters/out/notes-persistence.service';
 
-import { ErrorNotesEnum } from 'src/shared/enums/messages-response';
+import { ErrorNotesEnum } from 'src/modules/patients/notes/domain/note-errors.enum';
 
 @Injectable()
 export class NotesManagerService {

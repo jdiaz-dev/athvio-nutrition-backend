@@ -6,7 +6,7 @@ import { UpdateAnswersDto } from 'src/modules/patients/patient-questionaries/ada
 import { PatientInternalQuestionaryPersistenceService } from 'src/modules/patients/patient-questionaries/adapters/out/patient-questionary-persistence.service';
 import { PatientQuestionary } from 'src/modules/patients/patient-questionaries/adapters/out/patient-questionary.schema';
 import { CreatePatientQuestionary } from 'src/modules/patients/patient-questionaries/adapters/out/questionary-config';
-import { ErrorPatientQuestionaryEnum } from 'src/shared/enums/messages-response';
+import { ErrorPatientQuestionaryEnum } from 'src/modules/patients/patient-questionaries/domain/patient-questionary-errors.enum';
 import { GetQuestionaryForPatientDto } from 'src/modules/patients/patient-questionaries/adapters/in/mobile/dtos/get-questionary-for-patient.dto';
 
 @Injectable()

@@ -1,7 +1,7 @@
 // auth/auth.service.ts
 import { Injectable, UnauthorizedException } from '@nestjs/common';
 import { OAuth2Client, TokenPayload } from 'google-auth-library';
-import { AuthErrorEnum } from 'src/modules/auth/auth/domain/auth-enum';
+import { AuthErrorEnum } from 'src/modules/auth/auth/domain/auth-errors.enum';
 
 @Injectable()
 export class GoogleVerifierService {

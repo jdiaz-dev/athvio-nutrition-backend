@@ -8,7 +8,7 @@ import { PlansPersistenceService } from 'src/modules/professionals/programs/adap
 import { Program } from 'src/modules/professionals/programs/adapters/out/program.schema';
 import { ProgramManagerService } from 'src/modules/professionals/programs/application/program-manager.service';
 import { MealImagesManagerService } from 'src/shared/application/meal-images-manager.service';
-import { ErrorProgramEnum } from 'src/shared/enums/messages-response';
+import { ErrorProgramEnum } from 'src/modules/professionals/programs/domain/program-errors.enum';
 
 @Injectable()
 export class ProgramPlanManagerService {

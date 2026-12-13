@@ -6,7 +6,7 @@ import { AddMealDto } from 'src/modules/professionals/programs/adapters/in/web/d
 import { UpdateMealDto } from 'src/modules/professionals/programs/adapters/in/web/dtos/meal/update-meal.dto';
 import { DeleteMealDto } from 'src/modules/professionals/programs/adapters/in/web/dtos/meal/delete-meal.dto';
 import { MealImagesManagerService } from 'src/shared/application/meal-images-manager.service';
-import { ErrorProgramEnum } from 'src/shared/enums/messages-response';
+import { ErrorProgramEnum } from 'src/modules/professionals/programs/domain/program-errors.enum';
 
 @Injectable()
 export class PlanMealsManagerService {

@@ -4,7 +4,7 @@ import { NEO4J_CONFIG, NEO4J_DRIVER } from 'src/modules/program-generator/shared
 import { Neo4jConfig } from 'src/modules/program-generator/shared/types.d';
 import { AthvioLoggerService } from 'src/shared/adapters/observability/athvio-logger.service';
 import { LayersServer } from 'src/shared/enums/project';
-import { InternalErrors } from 'src/shared/enums/messages-response';
+import { InternalErrors } from 'src/shared/enums/infrastructure-errors.enum';
 
 @Injectable()
 export class Neo4jService implements OnApplicationShutdown {

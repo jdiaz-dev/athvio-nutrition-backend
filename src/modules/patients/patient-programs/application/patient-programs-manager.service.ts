@@ -10,7 +10,7 @@ import { CreatePatientProgramDto } from 'src/modules/patients/patient-programs/a
 import { CreatePatientProgram } from 'src/modules/patients/patient-programs/types/patient-program';
 import { PatientManagerService } from 'src/modules/patients/patients/application/patient-manager.service';
 import { UpdatePatientProgramDto } from 'src/modules/patients/patient-programs/adapters/in/dtos/patient-program/update-patient-program.dto';
-import { ErrorPatientProgramEnum } from 'src/shared/enums/messages-response';
+import { ErrorPatientProgramEnum } from 'src/modules/patients/patient-programs/domain/patient-program-errors.enum';
 import { DeletePatientProgramDto } from 'src/modules/patients/patient-programs/adapters/in/dtos/patient-program/delete-patient-program.dto';
 import { GetPatientProgramDto } from 'src/modules/patients/patient-programs/adapters/in/dtos/patient-program/get-patient-program.dto';
 

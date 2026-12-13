@@ -10,7 +10,7 @@ import { UpdateNoteDto } from 'src/modules/patients/notes/adapters/in/dtos/updat
 import { Note, NoteDocument } from 'src/modules/patients/notes/adapters/out/note.schema';
 import { MongodbQueryBuilder } from 'src/shared/adapters/database/mongodb-query-builder';
 
-import { InternalErrors } from 'src/shared/enums/messages-response';
+import { InternalErrors } from 'src/shared/enums/infrastructure-errors.enum';
 import { LayersServer } from 'src/shared/enums/project';
 import { Trazability } from 'src/shared/types';
 

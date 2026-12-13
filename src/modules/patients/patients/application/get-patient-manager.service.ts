@@ -2,7 +2,7 @@ import { BadRequestException, Injectable } from '@nestjs/common';
 import { GetPatientsDto, GetPatientsResponse } from 'src/modules/patients/patients/adapters/in/web/dtos/get-patients.dto';
 import { Patient } from 'src/modules/patients/patients/adapters/out/patient.schema';
 import { PatientsPersistenceService } from 'src/modules/patients/patients/adapters/out/patients-persistence.service';
-import { ErrorPatientsEnum } from 'src/shared/enums/messages-response';
+import { ErrorPatientsEnum } from 'src/modules/patients/patients/domain/patient-errors.enum';
 
 @Injectable()
 export class GetPatientManagerService {

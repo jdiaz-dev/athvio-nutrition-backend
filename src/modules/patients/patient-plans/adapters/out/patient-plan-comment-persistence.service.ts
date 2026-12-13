@@ -8,7 +8,7 @@ import { DeletePatientPlanCommentDto } from 'src/modules/patients/patient-plans/
 import { UpdatePatientPlanCommentDto } from 'src/modules/patients/patient-plans/adapters/in/web/dtos/patient-plan-comment/update-patient-plan-comment.dto';
 import { PatientPlan, PatientPlanDocument } from 'src/modules/patients/patient-plans/adapters/out/patient-plan.schema';
 import { MongodbQueryBuilder } from 'src/shared/adapters/database/mongodb-query-builder';
-import { ErrorPatientPlanEnum } from 'src/shared/enums/messages-response';
+import { ErrorPatientPlanEnum } from 'src/modules/patients/patient-plans/domain/patient-plan-errors.enum';
 import { Trazability } from 'src/shared/types';
 
 @Injectable()

@@ -3,7 +3,9 @@ import { BadRequestException, Injectable, NotFoundException, UnauthorizedExcepti
 import * as bcryptjs from 'bcryptjs';
 import { IValidateUserUseCase, UserValidated } from '../ports/in/validate-user.use-case';
 import { JwtService } from '@nestjs/jwt';
-import { ErrorAuthEnum, ErrorPatientsEnum, ProfessionalMessages } from 'src/shared/enums/messages-response';
+import { ErrorAuthEnum } from 'src/modules/auth/auth/domain/auth-errors.enum';
+import { ErrorPatientsEnum } from 'src/modules/patients/patients/domain/patient-errors.enum';
+import { ProfessionalMessages } from 'src/modules/professionals/professionals/domain/professional-errors.enum';
 import { GetPatientManagerService } from 'src/modules/patients/patients/application/get-patient-manager.service';
 import { EnumRoles } from 'src/modules/auth/shared/enums';
 import { UserManagamentService } from 'src/modules/auth/users/application/user-management.service';

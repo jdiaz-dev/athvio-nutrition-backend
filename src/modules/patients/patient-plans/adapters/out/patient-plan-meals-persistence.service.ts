@@ -2,7 +2,7 @@ import { BadRequestException, Injectable } from '@nestjs/common';
 import { InjectModel } from '@nestjs/mongoose';
 import { Model } from 'mongoose';
 import { PatientPlan, PatientPlanDocument } from 'src/modules/patients/patient-plans/adapters/out/patient-plan.schema';
-import { ErrorPatientPlanEnum } from 'src/shared/enums/messages-response';
+import { ErrorPatientPlanEnum } from 'src/modules/patients/patient-plans/domain/patient-plan-errors.enum';
 import { UpdatePlanMealDto } from 'src/modules/patients/patient-plans/adapters/in/web/dtos/meals/update-meal.dto';
 import { DeletePlanMealDto } from 'src/modules/patients/patient-plans/adapters/in/web/dtos/meals/delete-meal-plan.dto';
 import { removeAttributesWithFieldNames } from 'src/shared/helpers/graphql-helpers';
