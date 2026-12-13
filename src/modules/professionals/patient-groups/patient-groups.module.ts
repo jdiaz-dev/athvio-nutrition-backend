@@ -3,9 +3,9 @@ import { MongooseModule } from '@nestjs/mongoose';
 import { PatientsModule } from 'src/modules/patients/patients/patients.module';
 import { PatientGroupsManagementService } from 'src/modules/professionals/patient-groups/application/patient-groups-management.service';
 import { ProfessionalsModule } from 'src/modules/professionals/professionals/professionals.module';
-import { PatientGroupsResolver } from './adapters/in/patient-groups.resolver';
-import { PatientGroup, PatientGroupSchema } from './adapters/out/patient-group.schema';
-import { PatientGroupsPersistenceService } from './adapters/out/patient-groups-persistence.service';
+import { PatientGroupsResolver } from './infrastructure/in/patient-groups.resolver';
+import { PatientGroup, PatientGroupSchema } from './infrastructure/out/patient-group.schema';
+import { PatientGroupsPersistenceService } from './infrastructure/out/patient-groups-persistence.service';
 import { AuthModule } from 'src/modules/auth/auth/auth.module';
 
 @Module({

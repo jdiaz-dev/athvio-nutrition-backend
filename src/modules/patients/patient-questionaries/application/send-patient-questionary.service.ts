@@ -1,10 +1,10 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { GetPatientManagerService } from 'src/modules/patients/patients/application/get-patient-manager.service';
 import { ProfessionalsManagementService } from 'src/modules/professionals/professionals/application/professionals-management.service';
-import { SendPatientQuestionaryDto } from 'src/modules/patients/patient-questionaries/adapters/in/web/dtos/send-patient-questionary.dto';
-import { PatientInternalQuestionaryPersistenceService } from 'src/modules/patients/patient-questionaries/adapters/out/patient-questionary-persistence.service';
+import { SendPatientQuestionaryDto } from 'src/modules/patients/patient-questionaries/infrastructure/in/web/dtos/send-patient-questionary.dto';
+import { PatientInternalQuestionaryPersistenceService } from 'src/modules/patients/patient-questionaries/infrastructure/out/patient-questionary-persistence.service';
 import { ErrorPatientQuestionaryEnum } from 'src/modules/patients/patient-questionaries/domain/patient-questionary-errors.enum';
-import { EmailTemplatesService } from 'src/modules/mail/adapters/out/mail-templates.service';
+import { EmailTemplatesService } from 'src/modules/mail/infrastructure/out/mail-templates.service';
 
 @Injectable()
 export class SendPatientQuestionaryService {

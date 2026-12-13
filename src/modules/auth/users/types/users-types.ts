@@ -1,4 +1,4 @@
-import { User } from 'src/modules/auth/users/adapters/out/user.schema';
+import { User } from 'src/modules/auth/users/infrastructure/out/user.schema';
 
 export type GetUserById = Pick<User, '_id' | 'uuid' | 'firstname' | 'lastname' | 'role' | 'email' | 'isActive'>;
 

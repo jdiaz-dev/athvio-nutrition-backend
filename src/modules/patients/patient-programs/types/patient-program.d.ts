@@ -1,5 +1,5 @@
-import { GetPatientProgramDto } from 'src/modules/patients/patient-programs/adapters/in/dtos/patient-program/get-patient-program.dto';
-import { PatientProgram } from 'src/modules/patients/patient-programs/adapters/out/patient-program.schema';
+import { GetPatientProgramDto } from 'src/modules/patients/patient-programs/infrastructure/in/dtos/patient-program/get-patient-program.dto';
+import { PatientProgram } from 'src/modules/patients/patient-programs/infrastructure/out/patient-program.schema';
 import { RequiredDataMeal } from 'src/shared/adapters/database/schemas/types';
 
 export type CreatePatientProgram = Omit<PatientProgram, '_id'> &

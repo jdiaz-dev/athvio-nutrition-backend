@@ -1,17 +1,17 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { ErrorPatientsEnum } from 'src/modules/patients/patients/domain/patient-errors.enum';
-import { SignUpPatientDto, SignUpPatientResponse } from 'src/modules/auth/auth/adapters/in/web/dtos/sign-up-patient.dto';
+import { SignUpPatientDto, SignUpPatientResponse } from 'src/modules/auth/auth/infrastructure/in/web/dtos/sign-up-patient.dto';
 import { PatientState } from 'src/shared/enums/project';
-import { Patient } from 'src/modules/patients/patients/adapters/out/patient.schema';
+import { Patient } from 'src/modules/patients/patients/infrastructure/out/patient.schema';
 import { PatientManagerService } from 'src/modules/patients/patients/application/patient-manager.service';
 import { EncryptionService } from 'src/modules/auth/auth/application/services/encryption.service';
 import { UserManagamentService } from 'src/modules/auth/users/application/user-management.service';
-import { SignUpPatientFromMobileDto } from 'src/modules/auth/auth/adapters/in/mobile/dtos/sign-up-patient-from-mobile.dto';
+import { SignUpPatientFromMobileDto } from 'src/modules/auth/auth/infrastructure/in/mobile/dtos/sign-up-patient-from-mobile.dto';
 import { AuthenticationService } from 'src/modules/auth/auth/application/services/authentication.service';
 import { PatientOnboardingManagerService } from 'src/modules/onboarding/application/patient-onboarding-manager.service';
 import { EnumRoles } from 'src/modules/auth/shared/enums';
 import { JwtDto } from 'src/modules/auth/auth/helpers/dtos/jwt.dto';
-import { ActivatePatientDto } from 'src/modules/auth/auth/adapters/in/mobile/dtos/activate-user.dto';
+import { ActivatePatientDto } from 'src/modules/auth/auth/infrastructure/in/mobile/dtos/activate-user.dto';
 
 @Injectable()
 export class SignUpPatientManagerService {

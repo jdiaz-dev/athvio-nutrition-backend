@@ -1,18 +1,18 @@
 import { BadRequestException, forwardRef, Inject, Injectable } from '@nestjs/common';
-import { NutritionalMeal } from 'src/modules/professionals/nutritional-meals/adapters/out/nutritional-meal.schema';
-import { CreateNutritionalMealDto } from 'src/modules/professionals/nutritional-meals/adapters/in/web/dtos/create-nutritional-meal.dto';
-import { NutritionalMealsPersistenceService } from 'src/modules/professionals/nutritional-meals/adapters/out/nutritional-meals-persistence.service';
+import { NutritionalMeal } from 'src/modules/professionals/nutritional-meals/infrastructure/out/nutritional-meal.schema';
+import { CreateNutritionalMealDto } from 'src/modules/professionals/nutritional-meals/infrastructure/in/web/dtos/create-nutritional-meal.dto';
+import { NutritionalMealsPersistenceService } from 'src/modules/professionals/nutritional-meals/infrastructure/out/nutritional-meals-persistence.service';
 import {
   GetNutritionalMealsForProfessionalDto,
   GetNutritionalMealsResponse,
-} from 'src/modules/professionals/nutritional-meals/adapters/in/web/dtos/get-nutritional-meals-for-professional.dto';
+} from 'src/modules/professionals/nutritional-meals/infrastructure/in/web/dtos/get-nutritional-meals-for-professional.dto';
 import { NutritionalMealDatabases } from 'src/modules/professionals/nutritional-meals/helpers/constants';
 import { EnumSources, MealImageSources } from 'src/shared/enums/project';
-import { GetNutritionalMealsForPatientDto } from 'src/modules/professionals/nutritional-meals/adapters/in/mobile/dtos/get-nutritional-meals-for-patient.dto';
-import { GetNutritionalMealDto } from 'src/modules/professionals/nutritional-meals/adapters/in/web/dtos/get-nutritional-meal.dto';
+import { GetNutritionalMealsForPatientDto } from 'src/modules/professionals/nutritional-meals/infrastructure/in/mobile/dtos/get-nutritional-meals-for-patient.dto';
+import { GetNutritionalMealDto } from 'src/modules/professionals/nutritional-meals/infrastructure/in/web/dtos/get-nutritional-meal.dto';
 import { ErrorNutritionalMealEnum } from 'src/modules/professionals/nutritional-meals/domain/nutritional-meal-errors.enum';
-import { UpdateNutritionalMealDto } from 'src/modules/professionals/nutritional-meals/adapters/in/web/dtos/update-nutritional-meal.dto';
-import { DeleteNutritionalMealDto } from 'src/modules/professionals/nutritional-meals/adapters/in/web/dtos/delete-nutritional-meal.dto';
+import { UpdateNutritionalMealDto } from 'src/modules/professionals/nutritional-meals/infrastructure/in/web/dtos/update-nutritional-meal.dto';
+import { DeleteNutritionalMealDto } from 'src/modules/professionals/nutritional-meals/infrastructure/in/web/dtos/delete-nutritional-meal.dto';
 import { NutritionalMealImageManagerService } from 'src/modules/professionals/nutritional-meals/application/nutritional-meal-image-manager.service';
 import { ProfessionalsManagementService } from 'src/modules/professionals/professionals/application/professionals-management.service';
 import { randomUUID } from 'node:crypto';

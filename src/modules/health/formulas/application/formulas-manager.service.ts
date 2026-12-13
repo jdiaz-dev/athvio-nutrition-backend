@@ -1,6 +1,6 @@
 import { Injectable, InternalServerErrorException } from '@nestjs/common';
-import { Formula } from 'src/modules/health/formulas/adapters/out/formula.schema';
-import { FormulasPersistenceService } from 'src/modules/health/formulas/adapters/out/formulas-persistence.service';
+import { Formula } from 'src/modules/health/formulas/infrastructure/out/formula.schema';
+import { FormulasPersistenceService } from 'src/modules/health/formulas/infrastructure/out/formulas-persistence.service';
 import { FormulaErrorEnum } from 'src/modules/health/formulas/domain/formula-errors.enum';
 
 @Injectable()

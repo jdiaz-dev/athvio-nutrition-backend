@@ -1,11 +1,11 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { randomUUID } from 'node:crypto';
-import { AddProgramPlanDto } from 'src/modules/professionals/programs/adapters/in/web/dtos/plan/add-program-plan.dto';
-import { DeleteProgramPlanDto } from 'src/modules/professionals/programs/adapters/in/web/dtos/plan/delete-program-plan.dto';
-import { DuplicateProgramPlanDto } from 'src/modules/professionals/programs/adapters/in/web/dtos/plan/duplicate-program-plan.dto';
-import { UpdatePlanAssignedWeekDayDto } from 'src/modules/professionals/programs/adapters/in/web/dtos/plan/update-plan-assigned-week-day.dto';
-import { PlansPersistenceService } from 'src/modules/professionals/programs/adapters/out/plans-persistence.service';
-import { Program } from 'src/modules/professionals/programs/adapters/out/program.schema';
+import { AddProgramPlanDto } from 'src/modules/professionals/programs/infrastructure/in/web/dtos/plan/add-program-plan.dto';
+import { DeleteProgramPlanDto } from 'src/modules/professionals/programs/infrastructure/in/web/dtos/plan/delete-program-plan.dto';
+import { DuplicateProgramPlanDto } from 'src/modules/professionals/programs/infrastructure/in/web/dtos/plan/duplicate-program-plan.dto';
+import { UpdatePlanAssignedWeekDayDto } from 'src/modules/professionals/programs/infrastructure/in/web/dtos/plan/update-plan-assigned-week-day.dto';
+import { PlansPersistenceService } from 'src/modules/professionals/programs/infrastructure/out/plans-persistence.service';
+import { Program } from 'src/modules/professionals/programs/infrastructure/out/program.schema';
 import { ProgramManagerService } from 'src/modules/professionals/programs/application/program-manager.service';
 import { MealImagesManagerService } from 'src/shared/application/meal-images-manager.service';
 import { ErrorProgramEnum } from 'src/modules/professionals/programs/domain/program-errors.enum';

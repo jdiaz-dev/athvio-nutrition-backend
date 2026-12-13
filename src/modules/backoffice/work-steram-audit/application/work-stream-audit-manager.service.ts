@@ -1,6 +1,6 @@
 import { Injectable } from '@nestjs/common';
-import { WorkFlowStreamAudit } from 'src/modules/backoffice/work-steram-audit/adapters/out/work-flow-stream-audit.schema';
-import { WorkFlowStreamAuditPersistenceService } from 'src/modules/backoffice/work-steram-audit/adapters/out/work-flow-stream-audit-persistence.service';
+import { WorkFlowStreamAudit } from 'src/modules/backoffice/work-steram-audit/infrastructure/out/work-flow-stream-audit.schema';
+import { WorkFlowStreamAuditPersistenceService } from 'src/modules/backoffice/work-steram-audit/infrastructure/out/work-flow-stream-audit-persistence.service';
 
 @Injectable()
 export class WorkFlowStreamAuditManagerService {

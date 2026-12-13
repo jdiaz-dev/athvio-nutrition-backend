@@ -1,6 +1,6 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { AuthorizationModulesService } from 'src/modules/auth/auth/application/services/authorization-modules.service';
-import { PatientsPersistenceService } from 'src/modules/patients/patients/adapters/out/patients-persistence.service';
+import { PatientsPersistenceService } from 'src/modules/patients/patients/infrastructure/out/patients-persistence.service';
 import { ErrorPatientsEnum } from 'src/modules/patients/patients/domain/patient-errors.enum';
 
 @Injectable()

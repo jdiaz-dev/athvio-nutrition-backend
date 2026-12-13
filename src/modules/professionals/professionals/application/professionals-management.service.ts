@@ -1,8 +1,8 @@
 import { randomUUID } from 'node:crypto';
 import { BadRequestException, Injectable } from '@nestjs/common';
-import { Professional } from 'src/modules/professionals/professionals/adapters/out/professional.schema';
-import { CreateProfessional, ProfessionalUser } from 'src/modules/professionals/professionals/adapters/out/professional.types';
-import { ProfessionalsPersistenceService } from 'src/modules/professionals/professionals/adapters/out/professionals-persistence.service';
+import { Professional } from 'src/modules/professionals/professionals/infrastructure/out/professional.schema';
+import { CreateProfessional, ProfessionalUser } from 'src/modules/professionals/professionals/infrastructure/out/professional.types';
+import { ProfessionalsPersistenceService } from 'src/modules/professionals/professionals/infrastructure/out/professionals-persistence.service';
 import { ProfessionalMessages } from 'src/modules/professionals/professionals/domain/professional-errors.enum';
 import { Types } from 'mongoose';
 

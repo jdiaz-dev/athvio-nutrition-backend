@@ -1,10 +1,10 @@
-import { GenerateNutritionalPlanDto } from '../adapters/in/dtos/generate-nutritional-plan.dto';
+import { GenerateNutritionalPlanDto } from '../infrastructure/in/dtos/generate-nutritional-plan.dto';
 import { Injectable } from '@nestjs/common';
 import { CreatePatientPlanManagerService } from 'src/modules/patients/patient-plans/application/create-patient-plan-manager.service';
 import { DiseaseCausesManagerService } from 'src/modules/program-generator/disease-causes/application/disease-causes-manager.service';
 import { DiseasesManagerService } from 'src/modules/program-generator/diseases/application/diseases-manager.service';
 import { NutritionalPreferencesManagerService } from 'src/modules/program-generator/nutritional-preferences/application/nutritional-preferences-manager.service';
-import { GenerateNaturalProtocolDto } from 'src/modules/program-generator/program-generator/adapters/in/dtos/generate-natural-protocol.dto';
+import { GenerateNaturalProtocolDto } from 'src/modules/program-generator/program-generator/infrastructure/in/dtos/generate-natural-protocol.dto';
 import { NutritionalPlanGeneratorService } from 'src/modules/program-generator/program-generator/application/nutritional-plan-generator.service';
 import { PatientPlansPreparatorService } from 'src/shared/application/patient-plans-preparator.service';
 

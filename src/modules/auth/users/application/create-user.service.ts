@@ -1,8 +1,8 @@
 import { randomUUID } from 'node:crypto';
 import { Injectable } from '@nestjs/common';
 import { EnumRoles } from 'src/modules/auth/shared/enums';
-import { User } from 'src/modules/auth/users/adapters/out/user.schema';
-import { UsersPersistenceService } from 'src/modules/auth/users/adapters/out/users-persistence.service';
+import { User } from 'src/modules/auth/users/infrastructure/out/user.schema';
+import { UsersPersistenceService } from 'src/modules/auth/users/infrastructure/out/users-persistence.service';
 import { UserEntity } from 'src/modules/auth/users/domain/user-entity';
 import { UserEmail } from 'src/modules/auth/users/domain/user-email';
 import { UserForProfessional } from 'src/modules/auth/users/types/user-entity.';

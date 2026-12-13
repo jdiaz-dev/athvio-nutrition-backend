@@ -1,16 +1,16 @@
 import { randomUUID } from 'node:crypto';
-import { AddCustomQuestionaryDetailsDto } from 'src/modules/professionals/professional-questionaries/adapters/in/dtos/add-custom-questionary-details.dto';
+import { AddCustomQuestionaryDetailsDto } from 'src/modules/professionals/professional-questionaries/infrastructure/in/dtos/add-custom-questionary-details.dto';
 import { BadRequestException, Injectable } from '@nestjs/common';
-import { CreateQuestionary } from 'src/modules/professionals/professional-questionaries/adapters/out/professional-questionary';
-import { ProfessionalInternalQuestionaryPersistenceService } from 'src/modules/professionals/professional-questionaries/adapters/out/professional-questionary-persistence.service';
-import { ProfessionalQuestionary } from 'src/modules/professionals/professional-questionaries/adapters/out/professional-questionary.schema';
+import { CreateQuestionary } from 'src/modules/professionals/professional-questionaries/infrastructure/out/professional-questionary';
+import { ProfessionalInternalQuestionaryPersistenceService } from 'src/modules/professionals/professional-questionaries/infrastructure/out/professional-questionary-persistence.service';
+import { ProfessionalQuestionary } from 'src/modules/professionals/professional-questionaries/infrastructure/out/professional-questionary.schema';
 import { ErrorProfessionalQuestionary } from 'src/modules/professionals/professional-questionaries/domain/professional-questionary-errors.enum';
 import { LayersServer } from 'src/shared/enums/project';
-import { DeleteCustomQuestionaryDetailsDto } from 'src/modules/professionals/professional-questionaries/adapters/in/dtos/delete-custom-questionary-details.dto';
-import { UpdateCustomQuestionaryDetailsDto } from 'src/modules/professionals/professional-questionaries/adapters/in/dtos/update-custom-questionary-details.dto';
-import { EnableQuestionaryDetailsDto } from 'src/modules/professionals/professional-questionaries/adapters/in/dtos/enable-questionary-details.dto';
-import { CustomQuestionaryDetailsPersistenceService } from 'src/modules/professionals/professional-questionaries/adapters/out/custom-questionary-details-persistence.service';
-import { InternalQuestionaryPersistenceService } from 'src/modules/health/internal-questionary/adapters/out/internal-questionary-persistence.service';
+import { DeleteCustomQuestionaryDetailsDto } from 'src/modules/professionals/professional-questionaries/infrastructure/in/dtos/delete-custom-questionary-details.dto';
+import { UpdateCustomQuestionaryDetailsDto } from 'src/modules/professionals/professional-questionaries/infrastructure/in/dtos/update-custom-questionary-details.dto';
+import { EnableQuestionaryDetailsDto } from 'src/modules/professionals/professional-questionaries/infrastructure/in/dtos/enable-questionary-details.dto';
+import { CustomQuestionaryDetailsPersistenceService } from 'src/modules/professionals/professional-questionaries/infrastructure/out/custom-questionary-details-persistence.service';
+import { InternalQuestionaryPersistenceService } from 'src/modules/health/internal-questionary/infrastructure/out/internal-questionary-persistence.service';
 
 @Injectable()
 export class ProfessionalQuestionaryManager {

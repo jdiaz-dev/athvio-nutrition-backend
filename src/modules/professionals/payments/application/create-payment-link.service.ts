@@ -1,6 +1,6 @@
 import { randomUUID } from 'node:crypto';
 import { Injectable } from '@nestjs/common';
-import { PaymentsPersistenceService } from 'src/modules/professionals/payments/adapters/out/payments-persistence.service';
+import { PaymentsPersistenceService } from 'src/modules/professionals/payments/infrastructure/out/payments-persistence.service';
 import { PaymentsProcessorService } from 'src/modules/professionals/payments/application/payments-processor.service';
 import { InternalPaymentStatus } from 'src/modules/professionals/payments/helpers/payment-constants';
 

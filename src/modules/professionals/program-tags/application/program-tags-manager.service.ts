@@ -1,10 +1,10 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
-import { ProgramTag } from 'src/modules/professionals/program-tags/adapters/out/program-tag.schema';
-import { CreateProgramTagDto } from 'src/modules/professionals/program-tags/adapters/in/dtos/create-program-tag.dto';
-import { ProgramTagsPersistenceService } from 'src/modules/professionals/program-tags/adapters/out/program-tags-persistence.service';
-import { GetProgramTagsDto } from 'src/modules/professionals/program-tags/adapters/in/dtos/get-program-tags.dto';
-import { UpdateProgramTagDto } from 'src/modules/professionals/program-tags/adapters/in/dtos/update-program-tag.dto';
-import { DeleteProgramTagDto } from 'src/modules/professionals/program-tags/adapters/in/dtos/delete-program-tag.dto';
+import { ProgramTag } from 'src/modules/professionals/program-tags/infrastructure/out/program-tag.schema';
+import { CreateProgramTagDto } from 'src/modules/professionals/program-tags/infrastructure/in/dtos/create-program-tag.dto';
+import { ProgramTagsPersistenceService } from 'src/modules/professionals/program-tags/infrastructure/out/program-tags-persistence.service';
+import { GetProgramTagsDto } from 'src/modules/professionals/program-tags/infrastructure/in/dtos/get-program-tags.dto';
+import { UpdateProgramTagDto } from 'src/modules/professionals/program-tags/infrastructure/in/dtos/update-program-tag.dto';
+import { DeleteProgramTagDto } from 'src/modules/professionals/program-tags/infrastructure/in/dtos/delete-program-tag.dto';
 import { ErrorProgramTagEnum } from 'src/modules/professionals/program-tags/domain/program-tag-errors.enum';
 
 @Injectable()

@@ -4,8 +4,8 @@ import { TerrainAssessmentManager } from 'src/modules/health/terrain-assessment/
 import {
   TerrainAssessment,
   TerrainAssessmentSchema,
-} from 'src/modules/health/terrain-assessment/adapters/out/terrain-assesment.schema';
-import { TerrainAssessmentPersistence } from 'src/modules/health/terrain-assessment/adapters/out/terrain-persistence.service';
+} from 'src/modules/health/terrain-assessment/infrastructure/out/terrain-assesment.schema';
+import { TerrainAssessmentPersistence } from 'src/modules/health/terrain-assessment/infrastructure/out/terrain-persistence.service';
 
 @Module({
   imports: [MongooseModule.forFeature([{ name: TerrainAssessment.name, schema: TerrainAssessmentSchema }])],

@@ -1,9 +1,9 @@
 import { Injectable } from '@nestjs/common';
-import { PatientsPersistenceService } from 'src/modules/patients/patients/adapters/out/patients-persistence.service';
+import { PatientsPersistenceService } from 'src/modules/patients/patients/infrastructure/out/patients-persistence.service';
 import { ProfessionalsManagementService } from 'src/modules/professionals/professionals/application/professionals-management.service';
-import { EmailTemplatesService } from 'src/modules/mail/adapters/out/mail-templates.service';
+import { EmailTemplatesService } from 'src/modules/mail/infrastructure/out/mail-templates.service';
 import { ConfigService } from '@nestjs/config';
-import { ResendPatientInvitationEmailDto } from 'src/modules/patients/patients/adapters/in/web/dtos/resend-patient-invitation-email.dto';
+import { ResendPatientInvitationEmailDto } from 'src/modules/patients/patients/infrastructure/in/web/dtos/resend-patient-invitation-email.dto';
 
 @Injectable()
 export class ResendPatientInvitationEmailService {

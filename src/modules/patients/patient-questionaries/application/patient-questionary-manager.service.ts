@@ -1,13 +1,13 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { randomUUID } from 'node:crypto';
-import { GetPatientQuestionaryDto } from 'src/modules/patients/patient-questionaries/adapters/in/web/dtos/get-patient-questionary.dto';
-import { UpdateAnswersAndAdditionalNotesDto } from 'src/modules/patients/patient-questionaries/adapters/in/web/dtos/update-answers-and-additional-notes.dto';
-import { UpdateAnswersDto } from 'src/modules/patients/patient-questionaries/adapters/in/mobile/dtos/update-answers.dto';
-import { PatientInternalQuestionaryPersistenceService } from 'src/modules/patients/patient-questionaries/adapters/out/patient-questionary-persistence.service';
-import { PatientQuestionary } from 'src/modules/patients/patient-questionaries/adapters/out/patient-questionary.schema';
-import { CreatePatientQuestionary } from 'src/modules/patients/patient-questionaries/adapters/out/questionary-config';
+import { GetPatientQuestionaryDto } from 'src/modules/patients/patient-questionaries/infrastructure/in/web/dtos/get-patient-questionary.dto';
+import { UpdateAnswersAndAdditionalNotesDto } from 'src/modules/patients/patient-questionaries/infrastructure/in/web/dtos/update-answers-and-additional-notes.dto';
+import { UpdateAnswersDto } from 'src/modules/patients/patient-questionaries/infrastructure/in/mobile/dtos/update-answers.dto';
+import { PatientInternalQuestionaryPersistenceService } from 'src/modules/patients/patient-questionaries/infrastructure/out/patient-questionary-persistence.service';
+import { PatientQuestionary } from 'src/modules/patients/patient-questionaries/infrastructure/out/patient-questionary.schema';
+import { CreatePatientQuestionary } from 'src/modules/patients/patient-questionaries/infrastructure/out/questionary-config';
 import { ErrorPatientQuestionaryEnum } from 'src/modules/patients/patient-questionaries/domain/patient-questionary-errors.enum';
-import { GetQuestionaryForPatientDto } from 'src/modules/patients/patient-questionaries/adapters/in/mobile/dtos/get-questionary-for-patient.dto';
+import { GetQuestionaryForPatientDto } from 'src/modules/patients/patient-questionaries/infrastructure/in/mobile/dtos/get-questionary-for-patient.dto';
 
 @Injectable()
 export class PatientQuestionaryManagerService {

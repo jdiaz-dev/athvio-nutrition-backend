@@ -1,6 +1,6 @@
 import { Injectable } from '@nestjs/common';
-import { FoodAnalyzersPersistenceService } from 'src/modules/program-generator/food-analyzer/adapters/out/food-analyzers-persistence.service';
-import { FoodAnalyzer } from 'src/modules/program-generator/food-analyzer/adapters/out/food-analyzer.schema';
+import { FoodAnalyzersPersistenceService } from 'src/modules/program-generator/food-analyzer/infrastructure/out/food-analyzers-persistence.service';
+import { FoodAnalyzer } from 'src/modules/program-generator/food-analyzer/infrastructure/out/food-analyzer.schema';
 
 @Injectable()
 export class FoodAnalyzersManagerService {

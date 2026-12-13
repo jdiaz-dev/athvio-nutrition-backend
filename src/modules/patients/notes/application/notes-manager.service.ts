@@ -1,11 +1,11 @@
 import { randomUUID } from 'node:crypto';
 import { BadRequestException, Injectable } from '@nestjs/common';
-import { CreateNoteDto } from 'src/modules/patients/notes/adapters/in/dtos/create-note.dto';
-import { DeleteNoteDto } from 'src/modules/patients/notes/adapters/in/dtos/delete-note.dto';
-import { GetNotesDto, GetNotesResponse } from 'src/modules/patients/notes/adapters/in/dtos/get-notes.dto';
-import { UpdateNoteDto } from 'src/modules/patients/notes/adapters/in/dtos/update-note.dto';
-import { Note } from 'src/modules/patients/notes/adapters/out/note.schema';
-import { NotesPersistenceService } from 'src/modules/patients/notes/adapters/out/notes-persistence.service';
+import { CreateNoteDto } from 'src/modules/patients/notes/infrastructure/in/dtos/create-note.dto';
+import { DeleteNoteDto } from 'src/modules/patients/notes/infrastructure/in/dtos/delete-note.dto';
+import { GetNotesDto, GetNotesResponse } from 'src/modules/patients/notes/infrastructure/in/dtos/get-notes.dto';
+import { UpdateNoteDto } from 'src/modules/patients/notes/infrastructure/in/dtos/update-note.dto';
+import { Note } from 'src/modules/patients/notes/infrastructure/out/note.schema';
+import { NotesPersistenceService } from 'src/modules/patients/notes/infrastructure/out/notes-persistence.service';
 
 import { ErrorNotesEnum } from 'src/modules/patients/notes/domain/note-errors.enum';
 

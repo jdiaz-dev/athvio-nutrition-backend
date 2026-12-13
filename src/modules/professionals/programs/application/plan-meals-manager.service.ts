@@ -1,10 +1,10 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
-import { Program } from 'src/modules/professionals/programs/adapters/out/program.schema';
+import { Program } from 'src/modules/professionals/programs/infrastructure/out/program.schema';
 
-import { MealsPersistenceService } from 'src/modules/professionals/programs/adapters/out/meals-persistence.service';
-import { AddMealDto } from 'src/modules/professionals/programs/adapters/in/web/dtos/meal/add-meal.dto';
-import { UpdateMealDto } from 'src/modules/professionals/programs/adapters/in/web/dtos/meal/update-meal.dto';
-import { DeleteMealDto } from 'src/modules/professionals/programs/adapters/in/web/dtos/meal/delete-meal.dto';
+import { MealsPersistenceService } from 'src/modules/professionals/programs/infrastructure/out/meals-persistence.service';
+import { AddMealDto } from 'src/modules/professionals/programs/infrastructure/in/web/dtos/meal/add-meal.dto';
+import { UpdateMealDto } from 'src/modules/professionals/programs/infrastructure/in/web/dtos/meal/update-meal.dto';
+import { DeleteMealDto } from 'src/modules/professionals/programs/infrastructure/in/web/dtos/meal/delete-meal.dto';
 import { MealImagesManagerService } from 'src/shared/application/meal-images-manager.service';
 import { ErrorProgramEnum } from 'src/modules/professionals/programs/domain/program-errors.enum';
 

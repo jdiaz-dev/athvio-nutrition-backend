@@ -1,9 +1,9 @@
 import { Injectable } from '@nestjs/common';
-import { ProgramsPersistenceService } from 'src/modules/professionals/programs/adapters/out/programs-persistence.service';
+import { ProgramsPersistenceService } from 'src/modules/professionals/programs/infrastructure/out/programs-persistence.service';
 import {
   GetProgramsDto,
   GetProgramsResponse,
-} from 'src/modules/professionals/programs/adapters/in/web/dtos/program/get-programs.dto';
+} from 'src/modules/professionals/programs/infrastructure/in/web/dtos/program/get-programs.dto';
 
 @Injectable()
 export class MasterProgramsManagerService {

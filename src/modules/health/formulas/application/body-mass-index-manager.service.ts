@@ -1,8 +1,8 @@
 import { BadRequestException, Injectable, InternalServerErrorException } from '@nestjs/common';
-import { BodyMassIndexPersistenceService } from 'src/modules/health/formulas/adapters/out/body-mass-index-persistence.service';
-import { BodyMassIndexRecord } from 'src/modules/health/formulas/adapters/out/body-mass-index.table';
-import { CalculateBodyMassIndexDto } from 'src/modules/health/formulas/adapters/in/dtos/calculate-body-mass-index.dto';
-import { BodyMassIndexResult } from 'src/modules/health/formulas/adapters/in/dtos/body-mass-index-result.dto';
+import { BodyMassIndexPersistenceService } from 'src/modules/health/formulas/infrastructure/out/body-mass-index-persistence.service';
+import { BodyMassIndexRecord } from 'src/modules/health/formulas/infrastructure/out/body-mass-index.table';
+import { CalculateBodyMassIndexDto } from 'src/modules/health/formulas/infrastructure/in/dtos/calculate-body-mass-index.dto';
+import { BodyMassIndexResult } from 'src/modules/health/formulas/infrastructure/in/dtos/body-mass-index-result.dto';
 import {
   BMI_FOR_AGE_MAX_MONTHS,
   BMI_FOR_AGE_MIN_MONTHS,

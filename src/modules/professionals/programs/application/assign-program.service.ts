@@ -1,10 +1,10 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
-import { PatientPlanPartial, PatientWithAssignedDate } from 'src/modules/patients/patient-plans/adapters/out/patient-plan.type';
-import { AssignProgramDto } from 'src/modules/professionals/programs/adapters/in/web/dtos/program/assign-program.dto';
-import { PlansPersistenceService } from 'src/modules/professionals/programs/adapters/out/plans-persistence.service';
-import { PatientPlan } from 'src/modules/patients/patient-plans/adapters/out/patient-plan.schema';
-import { ProgramsPersistenceService } from 'src/modules/professionals/programs/adapters/out/programs-persistence.service';
-import { Plan } from 'src/modules/professionals/programs/adapters/out/program.schema';
+import { PatientPlanPartial, PatientWithAssignedDate } from 'src/modules/patients/patient-plans/infrastructure/out/patient-plan.type';
+import { AssignProgramDto } from 'src/modules/professionals/programs/infrastructure/in/web/dtos/program/assign-program.dto';
+import { PlansPersistenceService } from 'src/modules/professionals/programs/infrastructure/out/plans-persistence.service';
+import { PatientPlan } from 'src/modules/patients/patient-plans/infrastructure/out/patient-plan.schema';
+import { ProgramsPersistenceService } from 'src/modules/professionals/programs/infrastructure/out/programs-persistence.service';
+import { Plan } from 'src/modules/professionals/programs/infrastructure/out/program.schema';
 import { ProgramPatial } from 'src/modules/professionals/programs/types/program';
 import { GetPatientManagerService } from 'src/modules/patients/patients/application/get-patient-manager.service';
 import { ErrorProgramEnum } from 'src/modules/professionals/programs/domain/program-errors.enum';

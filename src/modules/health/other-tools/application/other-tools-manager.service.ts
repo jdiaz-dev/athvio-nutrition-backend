@@ -1,5 +1,5 @@
 import { Injectable } from '@nestjs/common';
-import { OtherToolsPersistenceService } from 'src/modules/health/other-tools/adapters/out/other-tool-persistence.service';
+import { OtherToolsPersistenceService } from 'src/modules/health/other-tools/infrastructure/out/other-tool-persistence.service';
 
 @Injectable()
 export class OtherToolsManagerService {

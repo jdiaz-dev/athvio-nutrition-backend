@@ -1,7 +1,7 @@
 import { Injectable } from '@nestjs/common';
 
-import { AIproviderService } from 'src/modules/program-generator/artificial-intelligence/adapters/out/ai-provider.service';
-import { GenerateNaturalProtocolDto } from 'src/modules/program-generator/program-generator/adapters/in/dtos/generate-natural-protocol.dto';
+import { AIproviderService } from 'src/modules/program-generator/artificial-intelligence/infrastructure/out/ai-provider.service';
+import { GenerateNaturalProtocolDto } from 'src/modules/program-generator/program-generator/infrastructure/in/dtos/generate-natural-protocol.dto';
 import {
   basicNutritionPrompt,
   NutritionalDayPlanSchema,

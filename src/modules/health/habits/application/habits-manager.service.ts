@@ -1,5 +1,5 @@
 import { Injectable } from '@nestjs/common';
-import { HabitsPersistenceService } from 'src/modules/health/habits/adapters/out/habits-persistence.service';
+import { HabitsPersistenceService } from 'src/modules/health/habits/infrastructure/out/habits-persistence.service';
 
 @Injectable()
 export class HabitsManagerService {

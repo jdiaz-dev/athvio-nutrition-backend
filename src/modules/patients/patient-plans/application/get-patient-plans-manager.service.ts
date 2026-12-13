@@ -1,11 +1,11 @@
 import { Injectable } from '@nestjs/common';
-import { PatientPlan } from 'src/modules/patients/patient-plans/adapters/out/patient-plan.schema';
-import { PatientPlansPersistenceService } from 'src/modules/patients/patient-plans/adapters/out/patient-plans-persistence.service';
-import { GetPatientPlansForMobileDto } from 'src/modules/patients/patient-plans/adapters/in/mobile/dtos/get-patient-plans-for-mobile.dto';
+import { PatientPlan } from 'src/modules/patients/patient-plans/infrastructure/out/patient-plan.schema';
+import { PatientPlansPersistenceService } from 'src/modules/patients/patient-plans/infrastructure/out/patient-plans-persistence.service';
+import { GetPatientPlansForMobileDto } from 'src/modules/patients/patient-plans/infrastructure/in/mobile/dtos/get-patient-plans-for-mobile.dto';
 import { PatientPlanTypeDates } from 'src/modules/patients/patient-plans/helpers/enums';
 import { GetRecordsBaseDto } from 'src/shared/adapters/nestjs/dtos/get-records-base.dto';
-import { GetPatientPlansForWebDto } from 'src/modules/patients/patient-plans/adapters/in/web/dtos/plan/get-patient-plans-for-web.dto';
-import { PatientWithAssignedDate } from 'src/modules/patients/patient-plans/adapters/out/patient-plan.type';
+import { GetPatientPlansForWebDto } from 'src/modules/patients/patient-plans/infrastructure/in/web/dtos/plan/get-patient-plans-for-web.dto';
+import { PatientWithAssignedDate } from 'src/modules/patients/patient-plans/infrastructure/out/patient-plan.type';
 
 @Injectable()
 export class GetPatientPlansManagerService {

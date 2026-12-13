@@ -1,5 +1,5 @@
-import { User } from 'src/modules/auth/users/adapters/out/user.schema';
-import { Patient } from 'src/modules/patients/patients/adapters/out/patient.schema';
+import { User } from 'src/modules/auth/users/infrastructure/out/user.schema';
+import { Patient } from 'src/modules/patients/patients/infrastructure/out/patient.schema';
 import { PatientState } from 'src/shared/enums/project';
 
 export type CreatePatient = Partial<Patient> & {

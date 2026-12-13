@@ -1,7 +1,7 @@
 import { BadRequestException, Injectable, InternalServerErrorException } from '@nestjs/common';
 import { AthvioLoggerService } from 'src/shared/adapters/observability/athvio-logger.service';
-import { DiseaseCausesPersistenceService } from 'src/modules/program-generator/disease-causes/adapters/out/disease-cause-persistence.service';
-import { DiseaseCause } from 'src/modules/program-generator/disease-causes/adapters/out/disease-cause.schema';
+import { DiseaseCausesPersistenceService } from 'src/modules/program-generator/disease-causes/infrastructure/out/disease-cause-persistence.service';
+import { DiseaseCause } from 'src/modules/program-generator/disease-causes/infrastructure/out/disease-cause.schema';
 import { ErrorDiseaseCausesEnum } from 'src/modules/program-generator/shared/constants';
 import { LayersServer } from 'src/shared/enums/project';
 

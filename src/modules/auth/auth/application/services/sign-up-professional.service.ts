@@ -1,13 +1,13 @@
 import { Injectable, UnauthorizedException } from '@nestjs/common';
 import { AuthenticationService } from 'src/modules/auth/auth/application/services/authentication.service';
-import { SignUpProfessionalDto } from 'src/modules/auth/auth/adapters/in/web/dtos/sign-up-professional.dto';
+import { SignUpProfessionalDto } from 'src/modules/auth/auth/infrastructure/in/web/dtos/sign-up-professional.dto';
 import { ProfessionalOnboardingManagerService } from 'src/modules/onboarding/application/professional-onboarding-manager.service';
 import { GoogleVerifierService } from 'src/modules/auth/auth/application/services/google-verifier.service';
-import { SignUpProfessionalWithGoogleDto } from 'src/modules/auth/auth/adapters/in/web/dtos/sign-up-professional-with-google.dto';
+import { SignUpProfessionalWithGoogleDto } from 'src/modules/auth/auth/infrastructure/in/web/dtos/sign-up-professional-with-google.dto';
 import { UserManagamentService } from 'src/modules/auth/users/application/user-management.service';
 import { JwtDto } from 'src/modules/auth/auth/helpers/dtos/jwt.dto';
 import { ProfessionalAuthErrors } from 'src/modules/auth/auth/helpers/auth-constants';
-import { SignInProfessionalWithGoogleDto } from 'src/modules/auth/auth/adapters/in/web/dtos/sign-in-professional-with-google.dto';
+import { SignInProfessionalWithGoogleDto } from 'src/modules/auth/auth/infrastructure/in/web/dtos/sign-in-professional-with-google.dto';
 import { SignUpProfessionalResponse } from 'src/modules/auth/auth/helpers/dtos/sign-up-profesional-response.dto';
 
 @Injectable()

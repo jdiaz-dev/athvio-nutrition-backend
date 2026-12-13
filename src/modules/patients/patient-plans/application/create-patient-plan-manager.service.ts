@@ -1,9 +1,9 @@
 import { randomUUID } from 'node:crypto';
 import { Injectable } from '@nestjs/common';
-import { CreatePatientPlanDto } from 'src/modules/patients/patient-plans/adapters/in/web/dtos/plan/create-patient-plan.dto';
-import { PatientPlan } from 'src/modules/patients/patient-plans/adapters/out/patient-plan.schema';
-import { PatientPlanPartial } from 'src/modules/patients/patient-plans/adapters/out/patient-plan.type';
-import { PatientPlansPersistenceService } from 'src/modules/patients/patient-plans/adapters/out/patient-plans-persistence.service';
+import { CreatePatientPlanDto } from 'src/modules/patients/patient-plans/infrastructure/in/web/dtos/plan/create-patient-plan.dto';
+import { PatientPlan } from 'src/modules/patients/patient-plans/infrastructure/out/patient-plan.schema';
+import { PatientPlanPartial } from 'src/modules/patients/patient-plans/infrastructure/out/patient-plan.type';
+import { PatientPlansPersistenceService } from 'src/modules/patients/patient-plans/infrastructure/out/patient-plans-persistence.service';
 import { GetPatientManagerService } from 'src/modules/patients/patients/application/get-patient-manager.service';
 import { Meal } from 'src/shared/adapters/database/schemas/meal-plan';
 import { MealImagesManagerService } from 'src/shared/application/meal-images-manager.service';

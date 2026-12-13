@@ -1,18 +1,18 @@
 import { randomUUID } from 'node:crypto';
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { MealImageSources } from 'src/shared/enums/project';
-import { PatientProgramsPersistenceService } from 'src/modules/patients/patient-programs/adapters/out/patient-programs-persistence.service';
+import { PatientProgramsPersistenceService } from 'src/modules/patients/patient-programs/infrastructure/out/patient-programs-persistence.service';
 import {
   GetPatientProgramsDto,
   GetPatientProgramsResponse,
-} from 'src/modules/patients/patient-programs/adapters/in/dtos/patient-program/get-patient-programs.dto';
-import { CreatePatientProgramDto } from 'src/modules/patients/patient-programs/adapters/in/dtos/patient-program/create-patient-program.dto';
+} from 'src/modules/patients/patient-programs/infrastructure/in/dtos/patient-program/get-patient-programs.dto';
+import { CreatePatientProgramDto } from 'src/modules/patients/patient-programs/infrastructure/in/dtos/patient-program/create-patient-program.dto';
 import { CreatePatientProgram } from 'src/modules/patients/patient-programs/types/patient-program';
 import { PatientManagerService } from 'src/modules/patients/patients/application/patient-manager.service';
-import { UpdatePatientProgramDto } from 'src/modules/patients/patient-programs/adapters/in/dtos/patient-program/update-patient-program.dto';
+import { UpdatePatientProgramDto } from 'src/modules/patients/patient-programs/infrastructure/in/dtos/patient-program/update-patient-program.dto';
 import { ErrorPatientProgramEnum } from 'src/modules/patients/patient-programs/domain/patient-program-errors.enum';
-import { DeletePatientProgramDto } from 'src/modules/patients/patient-programs/adapters/in/dtos/patient-program/delete-patient-program.dto';
-import { GetPatientProgramDto } from 'src/modules/patients/patient-programs/adapters/in/dtos/patient-program/get-patient-program.dto';
+import { DeletePatientProgramDto } from 'src/modules/patients/patient-programs/infrastructure/in/dtos/patient-program/delete-patient-program.dto';
+import { GetPatientProgramDto } from 'src/modules/patients/patient-programs/infrastructure/in/dtos/patient-program/get-patient-program.dto';
 
 @Injectable()
 export class PatientProgramsManagerService {

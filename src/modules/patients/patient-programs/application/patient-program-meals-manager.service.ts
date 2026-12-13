@@ -1,11 +1,11 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { MealImagesManagerService } from 'src/shared/application/meal-images-manager.service';
 import { ErrorProgramEnum } from 'src/modules/professionals/programs/domain/program-errors.enum';
-import { PatientProgramMealsPersistenceService } from 'src/modules/patients/patient-programs/adapters/out/patient-program-meals-persistence.service';
-import { PatientProgram } from 'src/modules/patients/patient-programs/adapters/out/patient-program.schema';
-import { AddPatientProgramMealDto } from 'src/modules/patients/patient-programs/adapters/in/dtos/patient-program-plan-meals/add-patient-program-meal.dto';
-import { UpdatePatientProgramMealDto } from 'src/modules/patients/patient-programs/adapters/in/dtos/patient-program-plan-meals/update-patient-program-meal.dto';
-import { DeletePatientProgramMealDto } from 'src/modules/patients/patient-programs/adapters/in/dtos/patient-program-plan-meals/delete-patient-program-meal.dto';
+import { PatientProgramMealsPersistenceService } from 'src/modules/patients/patient-programs/infrastructure/out/patient-program-meals-persistence.service';
+import { PatientProgram } from 'src/modules/patients/patient-programs/infrastructure/out/patient-program.schema';
+import { AddPatientProgramMealDto } from 'src/modules/patients/patient-programs/infrastructure/in/dtos/patient-program-plan-meals/add-patient-program-meal.dto';
+import { UpdatePatientProgramMealDto } from 'src/modules/patients/patient-programs/infrastructure/in/dtos/patient-program-plan-meals/update-patient-program-meal.dto';
+import { DeletePatientProgramMealDto } from 'src/modules/patients/patient-programs/infrastructure/in/dtos/patient-program-plan-meals/delete-patient-program-meal.dto';
 
 @Injectable()
 export class PatientProgramMealsManagerService {

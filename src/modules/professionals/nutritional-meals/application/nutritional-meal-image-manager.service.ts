@@ -1,10 +1,10 @@
 import { forwardRef, Inject, Injectable } from '@nestjs/common';
-import { NutritionalMealsPersistenceService } from 'src/modules/professionals/nutritional-meals/adapters/out/nutritional-meals-persistence.service';
-import { NutritionalMeal } from 'src/modules/professionals/nutritional-meals/adapters/out/nutritional-meal.schema';
+import { NutritionalMealsPersistenceService } from 'src/modules/professionals/nutritional-meals/infrastructure/out/nutritional-meals-persistence.service';
+import { NutritionalMeal } from 'src/modules/professionals/nutritional-meals/infrastructure/out/nutritional-meal.schema';
 import { NutritionalMealsManagerService } from 'src/modules/professionals/nutritional-meals/application/nutritional-meals-manager.service';
 import { WrapperType } from 'src/shared/types.d';
 import { MealImageSources } from 'src/shared/enums/project';
-import { UploadImageToDefaultMealDto } from 'src/modules/professionals/nutritional-meals/adapters/in/web/dtos/upload-image-to-default-meal.dto';
+import { UploadImageToDefaultMealDto } from 'src/modules/professionals/nutritional-meals/infrastructure/in/web/dtos/upload-image-to-default-meal.dto';
 import { UploadFileManagerService } from 'src/shared/application/upload-file-manager.service';
 import { StorageService } from 'src/shared/adapters/storage/storage.service';
 import { ConfigService } from '@nestjs/config';

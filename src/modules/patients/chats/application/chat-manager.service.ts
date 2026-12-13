@@ -1,10 +1,10 @@
 import { randomUUID } from 'node:crypto';
 import { Injectable } from '@nestjs/common';
-import { GetChatDto } from 'src/modules/patients/chats/adapters/in/dtos/get-chat-dto';
-import { SaveChatCommentDto } from 'src/modules/patients/chats/adapters/in/dtos/save-chat-comment.dto';
-import { Chat } from 'src/modules/patients/chats/adapters/out/chat.schema';
-import { ChatsPersistenceService } from 'src/modules/patients/chats/adapters/out/chats-persistence.service';
-import { ChatRequester } from 'src/modules/patients/chats/adapters/out/chema.types';
+import { GetChatDto } from 'src/modules/patients/chats/infrastructure/in/dtos/get-chat-dto';
+import { SaveChatCommentDto } from 'src/modules/patients/chats/infrastructure/in/dtos/save-chat-comment.dto';
+import { Chat } from 'src/modules/patients/chats/infrastructure/out/chat.schema';
+import { ChatsPersistenceService } from 'src/modules/patients/chats/infrastructure/out/chats-persistence.service';
+import { ChatRequester } from 'src/modules/patients/chats/infrastructure/out/chema.types';
 
 @Injectable()
 export class ChatManagerService {

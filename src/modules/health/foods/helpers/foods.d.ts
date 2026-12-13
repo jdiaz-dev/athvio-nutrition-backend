@@ -1,6 +1,6 @@
 import { InternalFood } from 'src/shared/adapters/database/schemas/internal-food.schema';
 import { GetRecordsResponse } from 'src/shared/adapters/nestjs/dtos/get-records-response';
-import { GetFoodsDto } from 'src/modules/health/foods/adapters/in/dtos/get-foods.dto';
+import { GetFoodsDto } from 'src/modules/health/foods/infrastructure/in/dtos/get-foods.dto';
 
 export type GetFoods = Omit<GetFoodsDto, 'targetLanguage'>;
 

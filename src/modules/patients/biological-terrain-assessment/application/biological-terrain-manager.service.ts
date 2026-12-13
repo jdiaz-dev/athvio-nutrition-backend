@@ -1,8 +1,8 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { randomUUID } from 'node:crypto';
-import { UpdateBiologicalTerrainAssessmentDto } from 'src/modules/patients/biological-terrain-assessment/adapters/in/dtos/update-biological-terrain-assessment.dto';
-import { BiologicalTerrainAssessment } from 'src/modules/patients/biological-terrain-assessment/adapters/out/biological-terrain-assesment.schema';
-import { BiologicalTerrainAssessmentPersistence } from 'src/modules/patients/biological-terrain-assessment/adapters/out/biological-terrain-assessment-persistence.service';
+import { UpdateBiologicalTerrainAssessmentDto } from 'src/modules/patients/biological-terrain-assessment/infrastructure/in/dtos/update-biological-terrain-assessment.dto';
+import { BiologicalTerrainAssessment } from 'src/modules/patients/biological-terrain-assessment/infrastructure/out/biological-terrain-assesment.schema';
+import { BiologicalTerrainAssessmentPersistence } from 'src/modules/patients/biological-terrain-assessment/infrastructure/out/biological-terrain-assessment-persistence.service';
 import { ErrorBiologicalTerrainAssessment } from 'src/modules/patients/biological-terrain-assessment/domain/biological-terrain-assessment-errors.enum';
 
 @Injectable()

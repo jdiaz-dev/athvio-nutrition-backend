@@ -1,7 +1,7 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
-import { SignUpPatientFromMobileDto } from 'src/modules/auth/auth/adapters/in/mobile/dtos/sign-up-patient-from-mobile.dto';
-import { SignUpPatientDto, SignUpPatientResponse } from 'src/modules/auth/auth/adapters/in/web/dtos/sign-up-patient.dto';
+import { SignUpPatientFromMobileDto } from 'src/modules/auth/auth/infrastructure/in/mobile/dtos/sign-up-patient-from-mobile.dto';
+import { SignUpPatientDto, SignUpPatientResponse } from 'src/modules/auth/auth/infrastructure/in/web/dtos/sign-up-patient.dto';
 import { EncryptionService } from 'src/modules/auth/auth/application/services/encryption.service';
 import { UserManagamentService } from 'src/modules/auth/users/application/user-management.service';
 import { PatientManagerService } from 'src/modules/patients/patients/application/patient-manager.service';
@@ -12,7 +12,7 @@ import { ErrorAuthEnum } from 'src/modules/auth/auth/domain/auth-errors.enum';
 import { LayersServer, OriginPatientEnum, PatientState } from 'src/shared/enums/project';
 import { CreateUserService } from 'src/modules/auth/users/application/create-user.service';
 import { UserValidated } from 'src/modules/auth/auth/application/ports/in/validate-user.use-case';
-import { EmailTemplatesService } from 'src/modules/mail/adapters/out/mail-templates.service';
+import { EmailTemplatesService } from 'src/modules/mail/infrastructure/out/mail-templates.service';
 import { BiologicalTerrainAssessmentManager } from 'src/modules/patients/biological-terrain-assessment/application/biological-terrain-manager.service';
 import { TerrainAssessmentManager } from 'src/modules/health/terrain-assessment/application/terrain-manager.service';
 

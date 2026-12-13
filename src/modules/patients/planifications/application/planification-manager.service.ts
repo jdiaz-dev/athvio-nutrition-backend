@@ -1,13 +1,13 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
-import { CreatePlanificationDto } from 'src/modules/patients/planifications/adapters/in/dtos/create-planification.dto';
-import { GetPlanificationsDto } from 'src/modules/patients/planifications/adapters/in/dtos/get-planifications.dto';
-import { UpdatePlanificationDto } from 'src/modules/patients/planifications/adapters/in/dtos/update-planification.dto';
-import { PlanificationsPersistenceService } from 'src/modules/patients/planifications/adapters/out/planifications-persistence.service';
-import { Planification } from 'src/modules/patients/planifications/adapters/out/planification.schema';
+import { CreatePlanificationDto } from 'src/modules/patients/planifications/infrastructure/in/dtos/create-planification.dto';
+import { GetPlanificationsDto } from 'src/modules/patients/planifications/infrastructure/in/dtos/get-planifications.dto';
+import { UpdatePlanificationDto } from 'src/modules/patients/planifications/infrastructure/in/dtos/update-planification.dto';
+import { PlanificationsPersistenceService } from 'src/modules/patients/planifications/infrastructure/out/planifications-persistence.service';
+import { Planification } from 'src/modules/patients/planifications/infrastructure/out/planification.schema';
 import { GetPatientManagerService } from 'src/modules/patients/patients/application/get-patient-manager.service';
 import { ErrorPlanificationEnum } from 'src/modules/patients/planifications/domain/planification-errors.enum';
 import { randomUUID } from 'node:crypto';
-import { GetLastPlanificationDto } from 'src/modules/patients/planifications/adapters/in/dtos/get-last-planification.dto';
+import { GetLastPlanificationDto } from 'src/modules/patients/planifications/infrastructure/in/dtos/get-last-planification.dto';
 
 @Injectable()
 export class PlanificationManagerService {

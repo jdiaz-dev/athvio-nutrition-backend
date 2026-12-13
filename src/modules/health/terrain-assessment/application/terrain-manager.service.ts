@@ -1,6 +1,6 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
-import { TerrainAssessmentDocument } from 'src/modules/health/terrain-assessment/adapters/out/terrain-assesment.schema';
-import { TerrainAssessmentPersistence } from 'src/modules/health/terrain-assessment/adapters/out/terrain-persistence.service';
+import { TerrainAssessmentDocument } from 'src/modules/health/terrain-assessment/infrastructure/out/terrain-assesment.schema';
+import { TerrainAssessmentPersistence } from 'src/modules/health/terrain-assessment/infrastructure/out/terrain-persistence.service';
 import { ErrorTerrainAssessment } from 'src/modules/health/terrain-assessment/domain/terrain-assessment-errors.enum';
 
 @Injectable()

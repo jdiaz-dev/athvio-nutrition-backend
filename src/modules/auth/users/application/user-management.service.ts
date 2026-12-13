@@ -1,9 +1,9 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { Types } from 'mongoose';
-import { GetPatientUserResponse } from 'src/modules/auth/users/adapters/in/mobile/dtos/get-patient-user-info';
-import { UpdateUserDto } from 'src/modules/auth/users/adapters/in/web/dtos/update-user.dto';
-import { User } from 'src/modules/auth/users/adapters/out/user.schema';
-import { UsersPersistenceService } from 'src/modules/auth/users/adapters/out/users-persistence.service';
+import { GetPatientUserResponse } from 'src/modules/auth/users/infrastructure/in/mobile/dtos/get-patient-user-info';
+import { UpdateUserDto } from 'src/modules/auth/users/infrastructure/in/web/dtos/update-user.dto';
+import { User } from 'src/modules/auth/users/infrastructure/out/user.schema';
+import { UsersPersistenceService } from 'src/modules/auth/users/infrastructure/out/users-persistence.service';
 import { GetUserById, UpdatePassword, UpdateUser } from 'src/modules/auth/users/types/users-types';
 import { GetPatientManagerService } from 'src/modules/patients/patients/application/get-patient-manager.service';
 import { ErrorPatientsEnum } from 'src/modules/patients/patients/domain/patient-errors.enum';

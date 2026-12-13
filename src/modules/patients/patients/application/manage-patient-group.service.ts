@@ -1,7 +1,7 @@
 import { Injectable } from '@nestjs/common';
-import { Patient } from 'src/modules/patients/patients/adapters/out/patient.schema';
-import { ManagePatientGroupDto } from 'src/modules/patients/patients/adapters/in/web/dtos/manage-patient-group.dto';
-import { PatientGroupsPersistenceService } from 'src/modules/professionals/patient-groups/adapters/out/patient-groups-persistence.service';
+import { Patient } from 'src/modules/patients/patients/infrastructure/out/patient.schema';
+import { ManagePatientGroupDto } from 'src/modules/patients/patients/infrastructure/in/web/dtos/manage-patient-group.dto';
+import { PatientGroupsPersistenceService } from 'src/modules/professionals/patient-groups/infrastructure/out/patient-groups-persistence.service';
 import { PatientManagerService } from 'src/modules/patients/patients/application/patient-manager.service';
 import { ProfessionalsManagementService } from 'src/modules/professionals/professionals/application/professionals-management.service';
 

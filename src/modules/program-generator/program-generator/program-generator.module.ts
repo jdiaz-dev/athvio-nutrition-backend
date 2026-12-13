@@ -5,7 +5,7 @@ import { DiseaseCausesModule } from 'src/modules/program-generator/disease-cause
 import { DiseasesModule } from 'src/modules/program-generator/diseases/diseases.module';
 import { AIproviderModule } from 'src/modules/program-generator/artificial-intelligence/ai-provider.module';
 import { NutritionalPreferencesModule } from 'src/modules/program-generator/nutritional-preferences/nutritional-preferences.module';
-import { ProgramGeneratorResolver } from 'src/modules/program-generator/program-generator/adapters/in/program-generator.resolver';
+import { ProgramGeneratorResolver } from 'src/modules/program-generator/program-generator/infrastructure/in/program-generator.resolver';
 import { GeneratorManagerService } from 'src/modules/program-generator/program-generator/application/generator-manager.service';
 import { NutritionalPlanGeneratorService } from 'src/modules/program-generator/program-generator/application/nutritional-plan-generator.service';
 import { SharedModule } from 'src/shared/shared.module';

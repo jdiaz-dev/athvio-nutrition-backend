@@ -1,6 +1,6 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
 import dayjs from 'dayjs';
-import { SignUpProfessionalDto } from 'src/modules/auth/auth/adapters/in/web/dtos/sign-up-professional.dto';
+import { SignUpProfessionalDto } from 'src/modules/auth/auth/infrastructure/in/web/dtos/sign-up-professional.dto';
 import { EncryptionService } from 'src/modules/auth/auth/application/services/encryption.service';
 import { PatientOnboardingManagerService } from 'src/modules/onboarding/application/patient-onboarding-manager.service';
 import { CreateUserService } from 'src/modules/auth/users/application/create-user.service';
