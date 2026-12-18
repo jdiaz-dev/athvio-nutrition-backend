@@ -46,3 +46,29 @@ anamnesis por enfermedades
 
 - establecer objetivos en los tratamientos: 
     - bajar entre 7 y 10 % del peso en 6 a 12 meses (diabetes). Medio kilo por semana es buen ritmo
+
+
+
+- questions for dislipidemia
+    - ¿Tiene tiroides o diabetes?
+    - ¿Qué medicinas toma?
+    - ¿Toma alcohol? ¿Cuánto?
+    - ¿Alguien de su familia tuvo infarto joven?
+
+    - volver a revisar las banderas rojas para dislipidemia (diapo 34)
+
+    * for the general formulary
+        - how many carbohidrates eat at  the same time?
+        - consume ultraprocesados ? 
+        - conusme alcohol?
+        - conusme fritutas?
+        - conusme alcohol?
+        - fuma?
+        - siente que duerme bien ?  
+        - que tan estresedo esta? sin estres, poco estresado, muy estresado
+
+    -revisar en RONALD triglicieridos altos
+
+- create tables to help with analytis with: 
+    - dislipidemia 
+    - diabetes
