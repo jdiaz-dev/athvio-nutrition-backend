@@ -69,3 +69,13 @@ class MainServer {
 
 const server = new MainServer();
 server.start();
+/* 
+rosa - verde
+pedro - prehipertension - amarillo
+juana - hipertensión estadio I - naranja
+lucho - prehipertension - naranja
+kiara - presión baja - azul 
+toño - hipertesión estadio 2 - rojo
+
+
+*/
