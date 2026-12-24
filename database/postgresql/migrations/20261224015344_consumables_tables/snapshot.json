@@ -1,0 +1,1985 @@
+{
+  "type": "diff",
+  "version": "10",
+  "dialect": "postgres",
+  "id": "26bb0f6b-1f57-427f-969c-fedf476d788c",
+  "prevIds": [
+    "758e173f-37fb-4537-8a5a-4362df6d3159"
+  ],
+  "footprints": [
+    {
+      "statementType": "create_enum",
+      "statementTarget": [
+        "enum",
+        "public",
+        "consumable_kind"
+      ],
+      "writes": [
+        "s|enum|public.consumable_kind",
+        "n|enum|public.consumable_kind",
+        "e|enum|public.consumable_kind",
+        "n|type|public.consumable_kind"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "ConsumableCategory"
+      ],
+      "writes": [
+        "s|tbl|public.ConsumableCategory",
+        "n|tbl|public.ConsumableCategory",
+        "e|tbl|public.ConsumableCategory",
+        "n|rel|public.ConsumableCategory",
+        "n|type|public.ConsumableCategory",
+        "n|rel|public.ConsumableCategory_pkey",
+        "n|rel|public.consumable_category_name_uq"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "ConsumableMeasureUnit"
+      ],
+      "writes": [
+        "s|tbl|public.ConsumableMeasureUnit",
+        "n|tbl|public.ConsumableMeasureUnit",
+        "e|tbl|public.ConsumableMeasureUnit",
+        "n|rel|public.ConsumableMeasureUnit",
+        "n|type|public.ConsumableMeasureUnit",
+        "n|rel|public.ConsumableMeasureUnit_pkey",
+        "n|rel|public.consumable_measure_unit_name_uq"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "ConsumableNameWithMeasures"
+      ],
+      "writes": [
+        "s|tbl|public.ConsumableNameWithMeasures",
+        "n|tbl|public.ConsumableNameWithMeasures",
+        "e|tbl|public.ConsumableNameWithMeasures",
+        "n|rel|public.ConsumableNameWithMeasures",
+        "n|type|public.ConsumableNameWithMeasures",
+        "n|rel|public.ConsumableNameWithMeasures_pkey",
+        "n|rel|public.consumable_name_with_measures_category_name_uq"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "ConsumableWithMeasures"
+      ],
+      "writes": [
+        "s|tbl|public.ConsumableWithMeasures",
+        "n|tbl|public.ConsumableWithMeasures",
+        "e|tbl|public.ConsumableWithMeasures",
+        "n|rel|public.ConsumableWithMeasures",
+        "n|type|public.ConsumableWithMeasures",
+        "n|rel|public.ConsumableWithMeasures_pkey",
+        "n|rel|public.consumable_with_measures_code_uq"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "Consumable"
+      ],
+      "writes": [
+        "s|tbl|public.Consumable",
+        "n|tbl|public.Consumable",
+        "e|tbl|public.Consumable",
+        "n|rel|public.Consumable",
+        "n|type|public.Consumable",
+        "n|rel|public.Consumable_pkey",
+        "n|rel|public.consumable_data_source_code_uq",
+        "n|rel|public.consumable_uuid_uq"
+      ],
+      "reads": [
+        "n|sch|public",
+        "n|enum|public.consumable_kind"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "ConsumableNutrient"
+      ],
+      "writes": [
+        "s|tbl|public.ConsumableNutrient",
+        "n|tbl|public.ConsumableNutrient",
+        "e|tbl|public.ConsumableNutrient",
+        "n|rel|public.ConsumableNutrient",
+        "n|type|public.ConsumableNutrient",
+        "n|rel|public.ConsumableNutrient_pkey",
+        "n|rel|public.consumable_nutrient_consumable_nutrient_uq"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "DataSource"
+      ],
+      "writes": [
+        "s|tbl|public.DataSource",
+        "n|tbl|public.DataSource",
+        "e|tbl|public.DataSource",
+        "n|rel|public.DataSource",
+        "n|type|public.DataSource",
+        "n|rel|public.DataSource_pkey",
+        "n|rel|public.data_source_uuid_uq",
+        "n|rel|public.data_source_code_uq"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "Nutrient"
+      ],
+      "writes": [
+        "s|tbl|public.Nutrient",
+        "n|tbl|public.Nutrient",
+        "e|tbl|public.Nutrient",
+        "n|rel|public.Nutrient",
+        "n|type|public.Nutrient",
+        "n|rel|public.Nutrient_pkey",
+        "n|rel|public.nutrient_infoods_tag_unit_uq"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "ConsumableWithMeasures",
+        "consumable_with_measures_name_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.consumable_with_measures_name_id_idx",
+        "n|idx|public.consumable_with_measures_name_id_idx",
+        "e|idx|public.consumable_with_measures_name_id_idx",
+        "n|rel|public.consumable_with_measures_name_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.ConsumableWithMeasures",
+        "n|sch|public",
+        "n|col|public.ConsumableWithMeasures.consumable_name_with_measure_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "ConsumableWithMeasures",
+        "consumable_with_measures_measure_unit_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.consumable_with_measures_measure_unit_id_idx",
+        "n|idx|public.consumable_with_measures_measure_unit_id_idx",
+        "e|idx|public.consumable_with_measures_measure_unit_id_idx",
+        "n|rel|public.consumable_with_measures_measure_unit_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.ConsumableWithMeasures",
+        "n|sch|public",
+        "n|col|public.ConsumableWithMeasures.consumable_measure_unit_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "Consumable",
+        "consumable_consumable_category_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.consumable_consumable_category_id_idx",
+        "n|idx|public.consumable_consumable_category_id_idx",
+        "e|idx|public.consumable_consumable_category_id_idx",
+        "n|rel|public.consumable_consumable_category_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.Consumable",
+        "n|sch|public",
+        "n|col|public.Consumable.consumable_category_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "Consumable",
+        "consumable_name_idx"
+      ],
+      "writes": [
+        "s|idx|public.consumable_name_idx",
+        "n|idx|public.consumable_name_idx",
+        "e|idx|public.consumable_name_idx",
+        "n|rel|public.consumable_name_idx"
+      ],
+      "reads": [
+        "n|tbl|public.Consumable",
+        "n|sch|public",
+        "n|col|public.Consumable.name"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "ConsumableNutrient",
+        "consumable_nutrient_nutrient_id_idx"
+      ],
+      "writes": [
+        "s|idx|public.consumable_nutrient_nutrient_id_idx",
+        "n|idx|public.consumable_nutrient_nutrient_id_idx",
+        "e|idx|public.consumable_nutrient_nutrient_id_idx",
+        "n|rel|public.consumable_nutrient_nutrient_id_idx"
+      ],
+      "reads": [
+        "n|tbl|public.ConsumableNutrient",
+        "n|sch|public",
+        "n|col|public.ConsumableNutrient.nutrient_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "ConsumableNameWithMeasures"
+      ],
+      "writes": [
+        "s|fk|public.ConsumableNameWithMeasures.ConsumableNameWithMeasures_WX4e4GMnncaw_fkey",
+        "n|fk|public.ConsumableNameWithMeasures.ConsumableNameWithMeasures_WX4e4GMnncaw_fkey",
+        "e|fk|public.ConsumableNameWithMeasures.ConsumableNameWithMeasures_WX4e4GMnncaw_fkey",
+        "n|con|public.ConsumableNameWithMeasures.ConsumableNameWithMeasures_WX4e4GMnncaw_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.ConsumableNameWithMeasures",
+        "n|sch|public",
+        "n|tbl|public.ConsumableCategory",
+        "n|sch|public",
+        "n|col|public.ConsumableNameWithMeasures.consumable_category_id",
+        "n|col|public.ConsumableCategory.id",
+        "e|uniqueness|public.ConsumableCategory.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "ConsumableWithMeasures"
+      ],
+      "writes": [
+        "s|fk|public.ConsumableWithMeasures.ConsumableWithMeasures_uNvhGXqxq9mu_fkey",
+        "n|fk|public.ConsumableWithMeasures.ConsumableWithMeasures_uNvhGXqxq9mu_fkey",
+        "e|fk|public.ConsumableWithMeasures.ConsumableWithMeasures_uNvhGXqxq9mu_fkey",
+        "n|con|public.ConsumableWithMeasures.ConsumableWithMeasures_uNvhGXqxq9mu_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.ConsumableWithMeasures",
+        "n|sch|public",
+        "n|tbl|public.ConsumableNameWithMeasures",
+        "n|sch|public",
+        "n|col|public.ConsumableWithMeasures.consumable_name_with_measure_id",
+        "n|col|public.ConsumableNameWithMeasures.id",
+        "e|uniqueness|public.ConsumableNameWithMeasures.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "ConsumableWithMeasures"
+      ],
+      "writes": [
+        "s|fk|public.ConsumableWithMeasures.ConsumableWithMeasures_xJ6UKDAKmd6m_fkey",
+        "n|fk|public.ConsumableWithMeasures.ConsumableWithMeasures_xJ6UKDAKmd6m_fkey",
+        "e|fk|public.ConsumableWithMeasures.ConsumableWithMeasures_xJ6UKDAKmd6m_fkey",
+        "n|con|public.ConsumableWithMeasures.ConsumableWithMeasures_xJ6UKDAKmd6m_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.ConsumableWithMeasures",
+        "n|sch|public",
+        "n|tbl|public.ConsumableMeasureUnit",
+        "n|sch|public",
+        "n|col|public.ConsumableWithMeasures.consumable_measure_unit_id",
+        "n|col|public.ConsumableMeasureUnit.id",
+        "e|uniqueness|public.ConsumableMeasureUnit.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "Consumable"
+      ],
+      "writes": [
+        "s|fk|public.Consumable.Consumable_consumable_category_id_ConsumableCategory_id_fkey",
+        "n|fk|public.Consumable.Consumable_consumable_category_id_ConsumableCategory_id_fkey",
+        "e|fk|public.Consumable.Consumable_consumable_category_id_ConsumableCategory_id_fkey",
+        "n|con|public.Consumable.Consumable_consumable_category_id_ConsumableCategory_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.Consumable",
+        "n|sch|public",
+        "n|tbl|public.ConsumableCategory",
+        "n|sch|public",
+        "n|col|public.Consumable.consumable_category_id",
+        "n|col|public.ConsumableCategory.id",
+        "e|uniqueness|public.ConsumableCategory.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "Consumable"
+      ],
+      "writes": [
+        "s|fk|public.Consumable.Consumable_data_source_id_DataSource_id_fkey",
+        "n|fk|public.Consumable.Consumable_data_source_id_DataSource_id_fkey",
+        "e|fk|public.Consumable.Consumable_data_source_id_DataSource_id_fkey",
+        "n|con|public.Consumable.Consumable_data_source_id_DataSource_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.Consumable",
+        "n|sch|public",
+        "n|tbl|public.DataSource",
+        "n|sch|public",
+        "n|col|public.Consumable.data_source_id",
+        "n|col|public.DataSource.id",
+        "e|uniqueness|public.DataSource.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "ConsumableNutrient"
+      ],
+      "writes": [
+        "s|fk|public.ConsumableNutrient.ConsumableNutrient_consumable_id_Consumable_id_fkey",
+        "n|fk|public.ConsumableNutrient.ConsumableNutrient_consumable_id_Consumable_id_fkey",
+        "e|fk|public.ConsumableNutrient.ConsumableNutrient_consumable_id_Consumable_id_fkey",
+        "n|con|public.ConsumableNutrient.ConsumableNutrient_consumable_id_Consumable_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.ConsumableNutrient",
+        "n|sch|public",
+        "n|tbl|public.Consumable",
+        "n|sch|public",
+        "n|col|public.ConsumableNutrient.consumable_id",
+        "n|col|public.Consumable.id",
+        "e|uniqueness|public.Consumable.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "ConsumableNutrient"
+      ],
+      "writes": [
+        "s|fk|public.ConsumableNutrient.ConsumableNutrient_nutrient_id_Nutrient_id_fkey",
+        "n|fk|public.ConsumableNutrient.ConsumableNutrient_nutrient_id_Nutrient_id_fkey",
+        "e|fk|public.ConsumableNutrient.ConsumableNutrient_nutrient_id_Nutrient_id_fkey",
+        "n|con|public.ConsumableNutrient.ConsumableNutrient_nutrient_id_Nutrient_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.ConsumableNutrient",
+        "n|sch|public",
+        "n|tbl|public.Nutrient",
+        "n|sch|public",
+        "n|col|public.ConsumableNutrient.nutrient_id",
+        "n|col|public.Nutrient.id",
+        "e|uniqueness|public.Nutrient.id"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "ConsumableCategory",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "ConsumableMeasureUnit",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "ConsumableNameWithMeasures",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "ConsumableWithMeasures",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "Consumable",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "ConsumableNutrient",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "DataSource",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "Nutrient",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "consumable_kind",
+        "values": [
+          "FOOD",
+          "PLANT"
+        ],
+        "entityType": "enums"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableCategory",
+        "name": "id",
+        "type": "serial",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableCategory",
+        "name": "name",
+        "type": "varchar(120)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableCategory",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableMeasureUnit",
+        "name": "id",
+        "type": "serial",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableMeasureUnit",
+        "name": "name",
+        "type": "varchar(150)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableMeasureUnit",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableNameWithMeasures",
+        "name": "id",
+        "type": "serial",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableNameWithMeasures",
+        "name": "name",
+        "type": "varchar(200)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableNameWithMeasures",
+        "name": "consumable_category_id",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableNameWithMeasures",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "id",
+        "type": "serial",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "code",
+        "type": "varchar(10)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "consumable_name_with_measure_id",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "consumable_measure_unit_id",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "gross_weight_g",
+        "type": "numeric(10,2)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "net_weight_g",
+        "type": "numeric(10,2)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "energy_kcal",
+        "type": "numeric(10,2)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "protein_g",
+        "type": "numeric(10,2)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "total_fat_g",
+        "type": "numeric(10,2)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "available_carbohydrates_g",
+        "type": "numeric(10,2)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "dietary_fiber_g",
+        "type": "numeric(10,2)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "calcium_mg",
+        "type": "numeric(10,2)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "zinc_mg",
+        "type": "numeric(10,2)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "iron_mg",
+        "type": "numeric(10,2)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "vitamin_a_ug",
+        "type": "numeric(10,2)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "vitamin_c_mg",
+        "type": "numeric(10,2)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "edible_portion_percent",
+        "type": "numeric(5,2)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Consumable",
+        "name": "id",
+        "type": "serial",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Consumable",
+        "name": "uuid",
+        "type": "uuid",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "uuidv7()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Consumable",
+        "name": "kind",
+        "type": "consumable_kind",
+        "typeSchema": "public",
+        "notNull": true,
+        "dimensions": 0,
+        "default": "'FOOD'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Consumable",
+        "name": "name",
+        "type": "varchar(250)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Consumable",
+        "name": "scientific_name",
+        "type": "varchar(200)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Consumable",
+        "name": "consumable_category_id",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Consumable",
+        "name": "data_source_id",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Consumable",
+        "name": "source_code",
+        "type": "varchar(20)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Consumable",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Consumable",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableNutrient",
+        "name": "id",
+        "type": "serial",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableNutrient",
+        "name": "consumable_id",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableNutrient",
+        "name": "nutrient_id",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableNutrient",
+        "name": "value_per_100g",
+        "type": "numeric(12,4)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "DataSource",
+        "name": "id",
+        "type": "serial",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "DataSource",
+        "name": "uuid",
+        "type": "uuid",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "uuidv7()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "DataSource",
+        "name": "code",
+        "type": "varchar(40)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "DataSource",
+        "name": "name",
+        "type": "varchar(250)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "DataSource",
+        "name": "country",
+        "type": "char(2)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "DataSource",
+        "name": "edition",
+        "type": "varchar(60)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "DataSource",
+        "name": "publication_year",
+        "type": "smallint",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "DataSource",
+        "name": "publisher",
+        "type": "varchar(200)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "DataSource",
+        "name": "url",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "DataSource",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Nutrient",
+        "name": "id",
+        "type": "serial",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Nutrient",
+        "name": "infoods_tag",
+        "type": "varchar(20)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Nutrient",
+        "name": "name",
+        "type": "varchar(120)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Nutrient",
+        "name": "unit",
+        "type": "varchar(10)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Nutrient",
+        "name": "display_order",
+        "type": "smallint",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "0",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Nutrient",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "consumable_with_measures_name_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "consumable_name_with_measure_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "consumable_with_measures_measure_unit_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "consumable_measure_unit_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Consumable",
+        "name": "consumable_consumable_category_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "consumable_category_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Consumable",
+        "name": "consumable_name_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "name",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableNutrient",
+        "name": "consumable_nutrient_nutrient_id_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "nutrient_id",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableNameWithMeasures",
+        "name": "ConsumableNameWithMeasures_WX4e4GMnncaw_fkey",
+        "nameExplicit": false,
+        "columns": [
+          "consumable_category_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "ConsumableCategory",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "ConsumableWithMeasures_uNvhGXqxq9mu_fkey",
+        "nameExplicit": false,
+        "columns": [
+          "consumable_name_with_measure_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "ConsumableNameWithMeasures",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "CASCADE",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "ConsumableWithMeasures_xJ6UKDAKmd6m_fkey",
+        "nameExplicit": false,
+        "columns": [
+          "consumable_measure_unit_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "ConsumableMeasureUnit",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Consumable",
+        "name": "Consumable_consumable_category_id_ConsumableCategory_id_fkey",
+        "nameExplicit": false,
+        "columns": [
+          "consumable_category_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "ConsumableCategory",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Consumable",
+        "name": "Consumable_data_source_id_DataSource_id_fkey",
+        "nameExplicit": false,
+        "columns": [
+          "data_source_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "DataSource",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableNutrient",
+        "name": "ConsumableNutrient_consumable_id_Consumable_id_fkey",
+        "nameExplicit": false,
+        "columns": [
+          "consumable_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "Consumable",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "CASCADE",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableNutrient",
+        "name": "ConsumableNutrient_nutrient_id_Nutrient_id_fkey",
+        "nameExplicit": false,
+        "columns": [
+          "nutrient_id"
+        ],
+        "schemaTo": "public",
+        "tableTo": "Nutrient",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableCategory",
+        "name": "ConsumableCategory_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableMeasureUnit",
+        "name": "ConsumableMeasureUnit_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableNameWithMeasures",
+        "name": "ConsumableNameWithMeasures_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "ConsumableWithMeasures_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Consumable",
+        "name": "Consumable_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableNutrient",
+        "name": "ConsumableNutrient_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "DataSource",
+        "name": "DataSource_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Nutrient",
+        "name": "Nutrient_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableNameWithMeasures",
+        "name": "consumable_name_with_measures_category_name_uq",
+        "nameExplicit": true,
+        "columns": [
+          "consumable_category_id",
+          "name"
+        ],
+        "nullsNotDistinct": false,
+        "entityType": "uniques"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Consumable",
+        "name": "consumable_data_source_code_uq",
+        "nameExplicit": true,
+        "columns": [
+          "data_source_id",
+          "source_code"
+        ],
+        "nullsNotDistinct": false,
+        "entityType": "uniques"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableNutrient",
+        "name": "consumable_nutrient_consumable_nutrient_uq",
+        "nameExplicit": true,
+        "columns": [
+          "consumable_id",
+          "nutrient_id"
+        ],
+        "nullsNotDistinct": false,
+        "entityType": "uniques"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Nutrient",
+        "name": "nutrient_infoods_tag_unit_uq",
+        "nameExplicit": true,
+        "columns": [
+          "infoods_tag",
+          "unit"
+        ],
+        "nullsNotDistinct": false,
+        "entityType": "uniques"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableCategory",
+        "name": "consumable_category_name_uq",
+        "nameExplicit": true,
+        "columns": [
+          "name"
+        ],
+        "nullsNotDistinct": false,
+        "entityType": "uniques"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableMeasureUnit",
+        "name": "consumable_measure_unit_name_uq",
+        "nameExplicit": true,
+        "columns": [
+          "name"
+        ],
+        "nullsNotDistinct": false,
+        "entityType": "uniques"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "ConsumableWithMeasures",
+        "name": "consumable_with_measures_code_uq",
+        "nameExplicit": true,
+        "columns": [
+          "code"
+        ],
+        "nullsNotDistinct": false,
+        "entityType": "uniques"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "Consumable",
+        "name": "consumable_uuid_uq",
+        "nameExplicit": true,
+        "columns": [
+          "uuid"
+        ],
+        "nullsNotDistinct": false,
+        "entityType": "uniques"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "DataSource",
+        "name": "data_source_uuid_uq",
+        "nameExplicit": true,
+        "columns": [
+          "uuid"
+        ],
+        "nullsNotDistinct": false,
+        "entityType": "uniques"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "DataSource",
+        "name": "data_source_code_uq",
+        "nameExplicit": true,
+        "columns": [
+          "code"
+        ],
+        "nullsNotDistinct": false,
+        "entityType": "uniques"
+      }
+    }
+  ]
+}
