@@ -55,6 +55,7 @@
 - fix: update nutritional meals to source: SYSTEM and upload to s3
 
 - fix: use workerthreads to calculate nutrients
+- fix: fix internal-foods-drizzle.service (enhance file)
 
 ## Database
 - fix zanahorias search

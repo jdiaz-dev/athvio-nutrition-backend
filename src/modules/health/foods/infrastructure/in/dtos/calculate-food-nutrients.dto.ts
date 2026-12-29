@@ -1,5 +1,5 @@
 import { Field, InputType } from '@nestjs/graphql';
-import { IsUUID, IsNumber, IsString } from 'class-validator';
+import { IsUUID, IsNumber } from 'class-validator';
 
 @InputType()
 export class CalculateNutrientsByMeasureDto {
@@ -12,6 +12,6 @@ export class CalculateNutrientsByMeasureDto {
   amount: number;
 
   @Field()
-  @IsString()
-  uri: string;
+  @IsNumber()
+  weightInGrams: number;
 }

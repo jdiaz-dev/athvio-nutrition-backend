@@ -25,7 +25,7 @@ interface Qualified {
 }
 
 export interface FoodMeasure {
-  uri: string;
+  uri?: string;
   label?: string;
   weight: number;
   qualified?: Qualified[];

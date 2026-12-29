@@ -26,7 +26,6 @@ export class FoodParserService {
       .filter((measure) => measure.label && measure.label !== 'Whole' && measure.label !== 'Kilogram')
       .map((measure) => {
         return {
-          uri: measure.uri,
           label: measure.label,
           weightInGrams: parseFloat(Number(measure.weight).toFixed(2)),
           ...(measure.spanishLabel && { spanishLabel: measure.spanishLabel }),

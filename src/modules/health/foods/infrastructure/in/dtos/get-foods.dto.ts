@@ -37,9 +37,6 @@ class FoodProviderSession {
 
 @ObjectType()
 export class Measure {
-  @Field({ nullable: true })
-  uri?: string;
-
   @Field()
   label: string;
 

@@ -135,7 +135,7 @@ export const NutrientDetailsSchema = SchemaFactory.createForClass(NutrientDetail
 @Schema({ _id: false, timestamps: false })
 export class Measure {
   @Prop({ type: String, required: false })
-  uri: string;
+  uri?: string;
 
   @Prop({ type: String, required: false })
   label?: string;

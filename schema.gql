@@ -135,7 +135,7 @@ input CalculateFoodsNutrientsDto {
 input CalculateNutrientsByMeasureDto {
   amount: Float!
   internalFood: String!
-  uri: String!
+  weightInGrams: Float!
 }
 
 input CalculatedMacrosInput {
@@ -896,7 +896,6 @@ input MealBodyInput {
 type Measure {
   label: String!
   spanishLabel: String
-  uri: String
   weightInGrams: Float!
 }
 

@@ -18,8 +18,9 @@ const internalServices = [
   GetFoodsService,
   FoodParserService,
   FoodTextSearcherService,
-  InternalFoodsPersistenceService,
   InternalFoodsDrizzleService,
+  // Consumers still inject InternalFoodsPersistenceService (mongo); the token now resolves to the drizzle (postgres) implementation
+  { provide: InternalFoodsPersistenceService, useExisting: InternalFoodsDrizzleService },
   NutrientsCalculatorService,
 ];
 

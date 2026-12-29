@@ -11,8 +11,7 @@ export class NutrientsCalculatorService {
 
   async calculateNutrientsByMeasure(dto: CalculateNutrientsByMeasureDto): Promise<NutrientDetails> {
     const [food] = await this.ifps.getFoodsByUuids([dto.internalFood]);
-    const measureUsed = food.measures.find((measure) => measure.uri === dto.uri);
-    const amountInGrams = measureUsed.weight * dto.amount;
+    const amountInGrams = dto.weightInGrams * dto.amount;
     const totalNutrients: NutrientDetails = {};
     this.calculateNutrients(food.nutrientDetails, totalNutrients, amountInGrams);
 
