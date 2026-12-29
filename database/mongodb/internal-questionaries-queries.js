@@ -1,12 +1,12 @@
-const createUUID = () => {
-  const uuid = UUID()
-    .toString('hex')
-    .replace(/^(.{8})(.{4})(.{4})(.{4})(.{12})$/, '$1-$2-$3-$4-$5');
-  return uuid;
-};
+const createUUIDv7 = () => {
+  const timestamp = Date.now().toString(16).padStart(12, '0'); // 48 bits
+  const random = UUID().toString('hex');                       // v4, no dashes
 
+  return (timestamp + '7' + random.slice(13))
+    .replace(/^(.{8})(.{4})(.{4})(.{4})(.{12})$/, '$1-$2-$3-$4-$5');
+};
 db.InternalQuestionaries.insertOne({
-  uuid: createUUID(),
+  uuid: createUUIDv7(),
   questionaryGroups: [
     {
       title: 'Informaciones de consulta',
@@ -44,19 +44,19 @@ db.InternalQuestionaries.insertOne({
           associatedQuestion: '¿Sufre Ud. de estreñimiento/diarrea/intestino irritable?',
           options: [
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Normal',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Estreñimiento',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Diarrea',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Irregular',
             },
           ],
@@ -69,35 +69,35 @@ db.InternalQuestionaries.insertOne({
           associatedQuestion: '¿Cúantas horas duerme Ud. por la noche?',
           options: [
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Menos de 5 horas',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: '5 horas',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: '6 horas',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: '7 horas',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: '8 horas',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: '9 horas',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: '10 horas',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Más de 10 horas',
             },
           ],
@@ -124,19 +124,19 @@ db.InternalQuestionaries.insertOne({
           associatedQuestion: '¿Cuál es su estado civil?',
           options: [
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Soltero(a)',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Casado(a)',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Divorciado(a)',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Viudo(a)',
             },
           ],
@@ -149,19 +149,19 @@ db.InternalQuestionaries.insertOne({
           associatedQuestion: '¿Realiza Ud. algun deporte/actividad física?¿Con qué frecuencia?',
           options: [
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Sedentario',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Actividad física ligera',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Actividad física moderada',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Actividad física intensa',
             },
           ],
@@ -194,43 +194,43 @@ db.InternalQuestionaries.insertOne({
           associatedQuestion: '¿Que tipos de dieta realiza?. Ejemplo: vegetariana, carnívora, cetogénica, etc.',
           options: [
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Lacto-ovo vegetariano',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Lacto vegetariano',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Bajo en carbohidratos',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Bajo en grasas',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Macrobiótica',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Mediterránea',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Sin carne roja',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Ovo-vegetariana',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Paleo',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Pescetariano',
             },
           ],
@@ -257,59 +257,59 @@ db.InternalQuestionaries.insertOne({
           associatedQuestion: '¿Sufre de algun tipo de alergia?',
           options: [
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Apio',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Maní',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Crustáceo',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Dióxido de azufre',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Fruto seco',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Gluten',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Lupino',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Látex natural',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Molusco',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Mostaza',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Pescado',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Soja',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Sésamo',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Trigo',
             },
           ],
@@ -322,63 +322,63 @@ db.InternalQuestionaries.insertOne({
           associatedQuestion: '¿Sufre de algun tipo de intelerancia alimentaria?',
           options: [
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Alcohol',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Aminas',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Cafeina',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Colorante alimenticio',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Edulcorantes artificiales',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'FODMAPs',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Fructosa',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Glutamato monosódico',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Gluten',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Histamina',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Lactosa',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Levadura',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Salicilatos',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Sulfitos',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Trigo',
             },
           ],
@@ -391,63 +391,63 @@ db.InternalQuestionaries.insertOne({
           associatedQuestion: '¿Sufre de algun tipo de deficiencia nutricional?',
           options: [
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Calcio',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Electrolitos',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Hierro',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Líquido',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Magnesio',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Niacina',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Potasio',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Sodio',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Tiamina',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Vitamina A',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Vitamina B12',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Vitamina C',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Vitamina D',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Yodo',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Ácido fólico',
             },
           ],
@@ -460,31 +460,31 @@ db.InternalQuestionaries.insertOne({
           associatedQuestion: '¿Normalmente cuánta agua bebe durante el dia?',
           options: [
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Menos de 0.5 litros',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Entre 0,5 y 1 litro',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Entre 1 y 1,5 litros',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Entre 1,5 y 2 litros',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Entre 2 y 2,5 litros',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Entre 2,5 y 3 litros',
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Más de 3 litros',
             },
           ],
@@ -503,74 +503,74 @@ db.InternalQuestionaries.insertOne({
           associatedQuestion: '¿Qué enfermedades tiene?',
           options: [
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Gastritis',
               focusedQuestions: [
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Ardura en el pecho y sabor agrio',
                   associatedQuestion: '¿Siente ardura en el pecho y sabor agrio?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Sensación de llenura precoz',
                   associatedQuestion: '¿Tiene sensación de llenarse rápido sin comer mucho?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Presencia de H. pylori confirmada',
                   associatedQuestion: '¿Le confirmaron la presencia de H. pylori en su estómago?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Dificultad o dolor para tragar',
                   associatedQuestion: '¿Tiene dificultad o dolor para tragar?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Vómitos que no paran',
                   associatedQuestion: '¿Ha tenido vómitos que no paran?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Palidez',
                   associatedQuestion: '¿Ha notado que tiene palidez?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Cansancio extremo',
                   associatedQuestion: '¿Ha sentido cansancio extremo?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Anemia inexplicable',
                   associatedQuestion: '¿Tiene anemia inexplicable?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Dolor intenso que va en aumento',
                   associatedQuestion: '¿Ud. ha experimentado dolor intenso que va en aumento?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Heces negras y pedajosas',
                   associatedQuestion: '¿Ha notado que sus deposiciones son negras y pedajosas (como brea) ?',
                   optionType: 'boolean',
@@ -579,137 +579,137 @@ db.InternalQuestionaries.insertOne({
               ],
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Estreñimiento',
               focusedQuestions: [
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Tiempo del estreñimiento',
                   associatedQuestion: '¿Cuánto tiempo lleva estreñido?',
                   optionType: 'selector',
                   options: [
                     {
-                      uuid: createUUID(),
+                      uuid: createUUIDv7(),
                       name: '1 semana',
                     },
                     {
-                      uuid: createUUID(),
+                      uuid: createUUIDv7(),
                       name: '2 semanas',
                     },
                     {
-                      uuid: createUUID(),
+                      uuid: createUUIDv7(),
                       name: '3 semanas',
                     },
                     {
-                      uuid: createUUID(),
+                      uuid: createUUIDv7(),
                       name: '1 mes',
                     },
                     {
-                      uuid: createUUID(),
+                      uuid: createUUIDv7(),
                       name: '2 meses',
                     },
                     {
-                      uuid: createUUID(),
+                      uuid: createUUIDv7(),
                       name: '3 meses',
                     },
                     {
-                      uuid: createUUID(),
+                      uuid: createUUIDv7(),
                       name: '6 meses',
                     },
                     {
-                      uuid: createUUID(),
+                      uuid: createUUIDv7(),
                       name: '1 año',
                     },
                     {
-                      uuid: createUUID(),
+                      uuid: createUUIDv7(),
                       name: '2 años',
                     },
                     {
-                      uuid: createUUID(),
+                      uuid: createUUIDv7(),
                       name: '3 años',
                     },
                     {
-                      uuid: createUUID(),
+                      uuid: createUUIDv7(),
                       name: '4 años',
                     },
                     {
-                      uuid: createUUID(),
+                      uuid: createUUIDv7(),
                       name: '5 años',
                     },
                     {
-                      uuid: createUUID(),
+                      uuid: createUUIDv7(),
                       name: 'Más de 5 años',
                     },
                   ],
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Esfuerzo durante las deposiciones',
                   associatedQuestion: '¿Hace Ud. esfuerzo cuando haces sus deposiciones?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Tiene dolor durante las deposiciones',
                   associatedQuestion: '¿Tiene dolor cuando hace sus deposicioens?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Pérdida de peso involuntaria',
                   associatedQuestion: '¿Ud. ha experimentado una perdida de peso de forma involuntaria?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Escala de bristol',
                   associatedQuestion: 'Porfavor indique como normalmente son sus deposiciones',
                   optionType: 'selector',
                   options: [
                     {
-                      uuid: createUUID(),
+                      uuid: createUUIDv7(),
                       name: 'Bolitas sueltas y duras (tipo 1)',
                     },
                     {
-                      uuid: createUUID(),
+                      uuid: createUUIDv7(),
                       name: 'Salchicha de bolitas (tipo 2)',
                     },
                     {
-                      uuid: createUUID(),
+                      uuid: createUUIDv7(),
                       name: 'Salchicha con grietas (tipo 3)',
                     },
                     {
-                      uuid: createUUID(),
+                      uuid: createUUIDv7(),
                       name: 'Lisa y suave (tipo 4)',
                     },
                     {
-                      uuid: createUUID(),
+                      uuid: createUUIDv7(),
                       name: 'Trozos blandos (tipo 5)',
                     },
                     {
-                      uuid: createUUID(),
+                      uuid: createUUIDv7(),
                       name: 'Pastosa (tipo 6)',
                     },
                     {
-                      uuid: createUUID(),
+                      uuid: createUUIDv7(),
                       name: 'Líquida (tipo 7)',
                     },
                   ],
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Vaciamiento completo',
                   associatedQuestion: '¿Cuando va al baño siente Ud. que tuvo un vaciamiento completo?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Sangrado durante las deposiciones',
                   associatedQuestion: '¿Ha experimentado sangrado en el acto defecatorio?',
                   optionType: 'boolean',
@@ -718,32 +718,32 @@ db.InternalQuestionaries.insertOne({
               ],
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Litiasis biliar (piedras en la vesícula)',
               focusedQuestions: [
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Dolor fuerte que no se va',
                   associatedQuestion: '¿Ud. tiene dolor fuerte que no se va?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Fiebre',
                   associatedQuestion: '¿Tiene fiebre?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Ojos amarillos',
                   associatedQuestion: '¿Ud. tiene ojos amarillos?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Vómitos',
                   associatedQuestion: '¿Tiene vómitos?',
                   optionType: 'boolean',
@@ -752,67 +752,67 @@ db.InternalQuestionaries.insertOne({
               ],
             },
             {
-              uuid: createUUID(),
+              uuid: createUUIDv7(),
               name: 'Esteatosis hepática (hígado graso)',
               focusedQuestions: [
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Ojos amarillos',
                   associatedQuestion: '¿Ud. tiene ojos amarillos?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Piel amarilla',
                   associatedQuestion: '¿Ud. tiene piel amarilla?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Barriga hinchada con líquido',
                   associatedQuestion: '¿Ud. tiene barriga hinchada con líquido?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Piernas hinchadas',
                   associatedQuestion: '¿Ud. tiene piernas hinchadas?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Aparece moretones con facilidad',
                   associatedQuestion: '¿Le aparece moretones con facilidad?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Sangrado de encias o nariz sin causa',
                   associatedQuestion: '¿Tiene sangrado de encias o nariz sin causa?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Confusión o mucho sueño de dia',
                   associatedQuestion: '¿Tiene confusión o mucho sueño de dia?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Vómito con sangre',
                   associatedQuestion: '¿Tiene vómito con sangre?',
                   optionType: 'boolean',
                   isEnabled: true,
                 },
                 {
-                  uuid: createUUID(),
+                  uuid: createUUIDv7(),
                   fieldName: 'Heces negras',
                   associatedQuestion: '¿Ha notado que sus deposiciones son negras?',
                   optionType: 'boolean',
