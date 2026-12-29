@@ -55,7 +55,6 @@ const NUTRIENT_KEY_BY_TAG: Record<string, NutrientKey> = {
   CHOAVL: 'CHOCDF_NET',
 };
 
-// Always exposed: it is the only measure of foods without household measures and the default one for the clients
 const GRAM_MEASURE: Measure = {
   label: 'Gram',
   spanishLabel: 'Gramo',
