@@ -6,11 +6,11 @@ import { Meal } from 'src/shared/adapters/database/schemas/meal-plan';
 @InputType()
 export class CreatePatientPlanDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patient: string;
 
   @Field()

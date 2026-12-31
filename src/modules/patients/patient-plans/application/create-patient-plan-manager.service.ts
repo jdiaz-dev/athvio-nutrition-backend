@@ -1,4 +1,4 @@
-import { randomUUID } from 'node:crypto';
+import { randomUUIDv7 } from 'node:crypto';
 import { Injectable } from '@nestjs/common';
 import { CreatePatientPlanDto } from 'src/modules/patients/patient-plans/infrastructure/in/web/dtos/plan/create-patient-plan.dto';
 import { PatientPlan } from 'src/modules/patients/patient-plans/infrastructure/out/patient-plan.schema';
@@ -21,7 +21,7 @@ export class CreatePatientPlanManagerService {
 
     const imageMealsProcessed = await this.mims.processImageMeals(meals);
     const patientPlan = await this.cpps.createPatientPlan({
-      uuid: randomUUID(),
+      uuid: randomUUIDv7(),
       patient,
       ...rest,
       meals: imageMealsProcessed as Meal[],
@@ -32,8 +32,8 @@ export class CreatePatientPlanManagerService {
     const patientPlans = await this.cpps.createManyPatientPlan(
       dto.map(({ meals, ...restPlan }) => ({
         ...restPlan,
-        meals: meals.map((meal) => ({ ...meal, uuid: randomUUID() })),
-        uuid: randomUUID(),
+        meals: meals.map((meal) => ({ ...meal, uuid: randomUUIDv7() })),
+        uuid: randomUUIDv7(),
       })),
     );
     return patientPlans;

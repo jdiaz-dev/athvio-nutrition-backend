@@ -4,10 +4,10 @@ import { IsUUID } from 'class-validator';
 @InputType()
 export class DeletePatientProgramDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patient: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patientProgram: string;
 }

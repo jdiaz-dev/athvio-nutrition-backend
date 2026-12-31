@@ -1,4 +1,4 @@
-import { randomUUID } from 'node:crypto';
+import { randomUUIDv7 } from 'node:crypto';
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { ManagePatientGroupDto } from 'src/modules/patients/patients/infrastructure/in/web/dtos/manage-patient-group.dto';
 import { ManagePatientStateDto } from 'src/modules/patients/patients/infrastructure/in/web/dtos/manage-patient-state.dto';
@@ -13,7 +13,7 @@ export class PatientManagerService {
   constructor(private pps: PatientsPersistenceService) {}
 
   async createPatient(createPatient: CreatePatient): Promise<Patient> {
-    const patient = await this.pps.createPatient({ uuid: randomUUID(), ...createPatient, isActive: true });
+    const patient = await this.pps.createPatient({ uuid: randomUUIDv7(), ...createPatient, isActive: true });
 
     return patient;
   }

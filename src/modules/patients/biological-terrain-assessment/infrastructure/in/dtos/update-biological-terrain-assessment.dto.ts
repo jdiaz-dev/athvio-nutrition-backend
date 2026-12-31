@@ -5,7 +5,7 @@ import { Type } from 'class-transformer';
 @InputType()
 export class GenearalObservation {
   @Field(() => String)
-  @IsUUID(4)
+  @IsUUID(7)
   generalObservation!: string;
 
   @Field(() => String, { nullable: true })
@@ -14,7 +14,7 @@ export class GenearalObservation {
 @InputType()
 class FunctionalScreeningInput {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   functionalScreening: string;
 
   @Field()
@@ -31,11 +31,11 @@ class FunctionalScreeningInput {
 @InputType()
 export class UpdateBiologicalTerrainAssessmentDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   biologicalTerrainAssessment: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()

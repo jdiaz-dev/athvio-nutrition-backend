@@ -5,15 +5,15 @@ import { ManageProgramTags } from 'src/shared/enums/project';
 @InputType()
 export class ManageProgramTagDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   program: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   programTag: string;
 
   @Field(() => String)

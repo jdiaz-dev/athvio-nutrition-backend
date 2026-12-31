@@ -4,7 +4,7 @@ import { IsUUID, IsNumber } from 'class-validator';
 @InputType()
 export class CalculateNutrientsByMeasureDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   internalFood: string;
 
   @Field()

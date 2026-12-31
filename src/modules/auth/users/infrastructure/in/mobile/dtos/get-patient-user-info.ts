@@ -5,7 +5,7 @@ import { GetUserById } from 'src/modules/auth/users/types/users-types';
 @InputType()
 export class GetPatientUser {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patient: string;
 }
 @ObjectType()

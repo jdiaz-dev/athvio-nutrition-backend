@@ -4,15 +4,15 @@ import { IsDate, IsUUID, IsNumber } from 'class-validator';
 @InputType()
 export class AssignProgramDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   program: string;
 
   @Field(() => [String])
-  @IsUUID(4, { each: true })
+  @IsUUID(7, { each: true })
   patients: string[];
 
   @Field()

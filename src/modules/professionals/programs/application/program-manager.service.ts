@@ -1,4 +1,4 @@
-import { randomUUID } from 'node:crypto';
+import { randomUUIDv7 } from 'node:crypto';
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { ProfessionalsManagementService } from 'src/modules/professionals/professionals/application/professionals-management.service';
 import { DeleteProgramDto } from 'src/modules/professionals/programs/infrastructure/in/web/dtos/program/delete-program.dto';
@@ -29,7 +29,7 @@ export class ProgramManagerService {
   async createProgram({ professional, ...rest }: CreateProgramDto) {
     const { uuid } = await this.pms.getProfessionalByUuid(professional.toString(), { _id: 1, uuid: 1 });
     const program = await this.pps.createProgram({
-      uuid: randomUUID(),
+      uuid: randomUUIDv7(),
       professional: uuid,
       ...rest,
     });
@@ -38,17 +38,17 @@ export class ProgramManagerService {
   async createProgramForOnboarding({ plans, professional, ...rest }: Omit<CreateProgram, 'uuid'>) {
     const { uuid } = await this.pms.getProfessionalByUuid(professional.toString(), { _id: 1, uuid: 1 });
     const program = await this.pps.createProgram({
-      uuid: randomUUID(),
+      uuid: randomUUIDv7(),
       professional: uuid,
       ...rest,
       ...(plans && {
         plans: plans.map(({ meals, ...restPlan }) => ({
           ...restPlan,
-          uuid: randomUUID(),
+          uuid: randomUUIDv7(),
           meals: meals.map(({ image, ...restMeal }) => ({
             ...restMeal,
             ...(image && { image, imageSource: MealImageSources.PROGRAM }),
-            uuid: randomUUID(),
+            uuid: randomUUIDv7(),
           })),
         })),
       }),
@@ -83,17 +83,17 @@ export class ProgramManagerService {
     const { name, description, plans } = program;
 
     const duplicatedProgram = await this.pps.createProgram({
-      uuid: randomUUID(),
+      uuid: randomUUIDv7(),
       professional: dto.professional,
       name: `${name} (duplicado)`,
       description,
       plans: plans.map(({ meals, ...restPlan }) => ({
         ...restPlan,
-        uuid: randomUUID(),
+        uuid: randomUUIDv7(),
         meals: meals.map(({ image, ...restMeal }) => ({
           ...restMeal,
           ...(image && { image, imageSource: MealImageSources.PROGRAM }),
-          uuid: randomUUID(),
+          uuid: randomUUIDv7(),
         })),
       })),
     });

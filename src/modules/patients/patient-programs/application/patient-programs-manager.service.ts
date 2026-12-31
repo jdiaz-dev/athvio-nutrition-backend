@@ -1,4 +1,4 @@
-import { randomUUID } from 'node:crypto';
+import { randomUUIDv7 } from 'node:crypto';
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { MealImageSources } from 'src/shared/enums/project';
 import { PatientProgramsPersistenceService } from 'src/modules/patients/patient-programs/infrastructure/out/patient-programs-persistence.service';
@@ -23,7 +23,7 @@ export class PatientProgramsManagerService {
   async createPatientProgram(dto: CreatePatientProgramDto) {
     await this.pms.getPatient(dto.patient);
     const patientProgram = await this.pps.createPatientProgram({
-      uuid: randomUUID(),
+      uuid: randomUUIDv7(),
       ...dto,
     });
     return patientProgram;
@@ -31,16 +31,16 @@ export class PatientProgramsManagerService {
   async createPatientPrograms(patientPlans: CreatePatientProgram[]) {
     const patientProgram = await this.pps.createPatientPrograms(
       patientPlans.map(({ plans, ...rest }) => ({
-        uuid: randomUUID(),
+        uuid: randomUUIDv7(),
         ...rest,
         ...(plans && {
           plans: plans.map(({ meals, ...restPlan }) => ({
             ...restPlan,
-            uuid: randomUUID(),
+            uuid: randomUUIDv7(),
             meals: meals.map(({ image, ...restMeal }) => ({
               ...restMeal,
               ...(image && { image, imageSource: MealImageSources.PROGRAM }),
-              uuid: randomUUID(),
+              uuid: randomUUIDv7(),
             })),
           })),
         }),

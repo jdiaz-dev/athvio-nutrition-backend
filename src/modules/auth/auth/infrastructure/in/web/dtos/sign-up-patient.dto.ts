@@ -92,7 +92,7 @@ export class CreateUserInfoDto {
 @InputType()
 export class SignUpPatientDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()

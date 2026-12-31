@@ -4,14 +4,14 @@ import { IsUUID } from 'class-validator';
 @InputType()
 export class DeleteNoteDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patient: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   note: string;
 }

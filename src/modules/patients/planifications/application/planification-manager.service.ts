@@ -6,7 +6,7 @@ import { PlanificationsPersistenceService } from 'src/modules/patients/planifica
 import { Planification } from 'src/modules/patients/planifications/infrastructure/out/planification.schema';
 import { GetPatientManagerService } from 'src/modules/patients/patients/application/get-patient-manager.service';
 import { ErrorPlanificationEnum } from 'src/modules/patients/planifications/domain/planification-errors.enum';
-import { randomUUID } from 'node:crypto';
+import { randomUUIDv7 } from 'node:crypto';
 import { GetLastPlanificationDto } from 'src/modules/patients/planifications/infrastructure/in/dtos/get-last-planification.dto';
 
 @Injectable()
@@ -18,7 +18,7 @@ export class PlanificationManagerService {
 
   async createPlanification(dto: CreatePlanificationDto): Promise<Planification> {
     await this.gps.getPatientByUuid(dto.patient);
-    const planification = await this.caps.createPlanification({ uuid: randomUUID(), ...dto });
+    const planification = await this.caps.createPlanification({ uuid: randomUUIDv7(), ...dto });
     return planification;
   }
   async getLastPlanification(dto: GetLastPlanificationDto, selectors: Record<string, number>): Promise<Planification> {

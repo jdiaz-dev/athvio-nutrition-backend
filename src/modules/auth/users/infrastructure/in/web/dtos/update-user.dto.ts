@@ -4,7 +4,7 @@ import { IsEmail, IsOptional, IsString, IsUUID } from 'class-validator';
 @InputType()
 export class UpdateUserDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   user: string;
 
   @Field()

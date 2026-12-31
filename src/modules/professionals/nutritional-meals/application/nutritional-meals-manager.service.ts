@@ -15,7 +15,7 @@ import { UpdateNutritionalMealDto } from 'src/modules/professionals/nutritional-
 import { DeleteNutritionalMealDto } from 'src/modules/professionals/nutritional-meals/infrastructure/in/web/dtos/delete-nutritional-meal.dto';
 import { NutritionalMealImageManagerService } from 'src/modules/professionals/nutritional-meals/application/nutritional-meal-image-manager.service';
 import { ProfessionalsManagementService } from 'src/modules/professionals/professionals/application/professionals-management.service';
-import { randomUUID } from 'node:crypto';
+import { randomUUIDv7 } from 'node:crypto';
 import { WrapperType } from 'src/shared/types.d';
 
 @Injectable()
@@ -30,7 +30,7 @@ export class NutritionalMealsManagerService {
   async createNutritionalMeal({ image, ...dto }: CreateNutritionalMealDto): Promise<NutritionalMeal> {
     await this.pms.getProfessionalByUuid(dto.professional, { _id: 1 });
     const nutritionalMeal = await this.nmps.createNutritionalMeal({
-      uuid: randomUUID(),
+      uuid: randomUUIDv7(),
       ...(image && { imageSource: MealImageSources.UPLOADED }),
       ...dto,
     });

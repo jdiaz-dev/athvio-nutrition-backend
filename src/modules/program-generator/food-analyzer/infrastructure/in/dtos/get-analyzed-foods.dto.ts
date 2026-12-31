@@ -6,6 +6,6 @@ export class GetAnalyzedFoodsDto {
   @Field(() => [String])
   @IsArray()
   @ArrayNotEmpty()
-  @IsUUID(4, { each: true })
+  @IsUUID(7, { each: true })
   internalFoods: string[];
 }

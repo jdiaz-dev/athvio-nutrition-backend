@@ -4,11 +4,11 @@ import { IsUUID, IsString } from 'class-validator';
 @InputType()
 export class UpdateProgramTagDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   programTag: string;
 
   @Field()

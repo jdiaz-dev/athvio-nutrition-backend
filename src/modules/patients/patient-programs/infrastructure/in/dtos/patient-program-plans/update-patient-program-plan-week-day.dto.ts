@@ -4,15 +4,15 @@ import { IsUUID, IsNumber } from 'class-validator';
 @InputType()
 export class UpdatePatientProgramPlanWeekDayDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patient: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patientProgram: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   plan: string;
 
   @Field()

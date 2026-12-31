@@ -4,10 +4,10 @@ import { IsUUID } from 'class-validator';
 @InputType()
 export class GetNutritionalMealDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   nutritionalMeal: string;
 }

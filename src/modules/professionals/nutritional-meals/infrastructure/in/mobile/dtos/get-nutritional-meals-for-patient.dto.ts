@@ -8,7 +8,7 @@ import { GetRecordsResponse } from 'src/shared/adapters/nestjs/dtos/get-records-
 @InputType()
 export class GetNutritionalMealsForPatientDto extends GetRecordsBaseDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patient: string;
 
   @Field(() => String)

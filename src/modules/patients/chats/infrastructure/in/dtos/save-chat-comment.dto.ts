@@ -49,12 +49,12 @@ class ChatCommentInput {
 @InputType()
 export class SaveChatCommentDto {
   @Field({ nullable: true })
-  @IsUUID(4)
+  @IsUUID(7)
   @IsOptional()
   professional?: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patient: string;
 
   @Field(() => ChatCommentInput)

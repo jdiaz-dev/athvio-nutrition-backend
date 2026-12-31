@@ -4,7 +4,7 @@ import { IsUUID, IsArray, ArrayNotEmpty, ValidateNested, IsNumber } from 'class-
 @InputType()
 export class FoodInput {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   internalFood: string;
 
   @Field()

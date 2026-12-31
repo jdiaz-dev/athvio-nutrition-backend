@@ -9,7 +9,7 @@ import { IngredientDetail } from 'src/shared/adapters/database/schemas/meal-plan
 @InputType()
 export class GetFoodsDto extends GetRecordsBaseDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field(() => String)

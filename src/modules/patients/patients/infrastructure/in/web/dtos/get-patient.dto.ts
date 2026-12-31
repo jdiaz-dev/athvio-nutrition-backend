@@ -5,11 +5,11 @@ import { Patient } from 'src/modules/patients/patients/infrastructure/out/patien
 @InputType()
 export class GetPatientForWebDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patient: string;
 }
 

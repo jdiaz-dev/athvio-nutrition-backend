@@ -1,5 +1,5 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
-import { randomUUID } from 'node:crypto';
+import { randomUUIDv7 } from 'node:crypto';
 import { AddProgramPlanDto } from 'src/modules/professionals/programs/infrastructure/in/web/dtos/plan/add-program-plan.dto';
 import { DeleteProgramPlanDto } from 'src/modules/professionals/programs/infrastructure/in/web/dtos/plan/delete-program-plan.dto';
 import { DuplicateProgramPlanDto } from 'src/modules/professionals/programs/infrastructure/in/web/dtos/plan/duplicate-program-plan.dto';
@@ -30,7 +30,7 @@ export class ProgramPlanManagerService {
         professional,
         program,
         planBody: {
-          uuid: randomUUID(),
+          uuid: randomUUIDv7(),
           ...rest,
           meals: imageMealsProcessed,
         },
@@ -57,7 +57,7 @@ export class ProgramPlanManagerService {
         professional,
         program,
         planBody: {
-          uuid: randomUUID(),
+          uuid: randomUUIDv7(),
           day,
           week,
           title: baseProgramPlan.title,

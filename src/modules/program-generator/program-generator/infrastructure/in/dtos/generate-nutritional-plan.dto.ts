@@ -21,29 +21,29 @@ export class PatientMacrosInput {
   calories: number;
 }
 
-const uuidV4 = 4;
+const uuidV7 = 7;
 @InputType()
 export class GenerateNutritionalPlanDto {
   @Field(() => [String])
   @IsArray()
   @ArrayNotEmpty()
-  @IsUUID(uuidV4, { each: true })
+  @IsUUID(uuidV7, { each: true })
   diseaseCauses: string[];
 
   @Field(() => [String])
   @IsArray()
   @ArrayNotEmpty()
-  @IsUUID(uuidV4, { each: true })
+  @IsUUID(uuidV7, { each: true })
   nutritionalPreferences: string[];
 
   @Field(() => [String])
   @IsArray()
   @ArrayNotEmpty()
-  @IsUUID(uuidV4, { each: true })
+  @IsUUID(uuidV7, { each: true })
   diseases: string[];
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patient: string;
 
   @Field()

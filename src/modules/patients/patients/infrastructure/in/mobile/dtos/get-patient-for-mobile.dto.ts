@@ -5,7 +5,7 @@ import { GetPatientForWebResponse } from 'src/modules/patients/patients/infrastr
 @InputType()
 export class GetPatientForMobileDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patient: string;
 }
 

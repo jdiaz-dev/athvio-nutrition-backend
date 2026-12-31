@@ -1,5 +1,5 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
-import { randomUUID } from 'node:crypto';
+import { randomUUIDv7 } from 'node:crypto';
 import { UpdateBiologicalTerrainAssessmentDto } from 'src/modules/patients/biological-terrain-assessment/infrastructure/in/dtos/update-biological-terrain-assessment.dto';
 import { BiologicalTerrainAssessment } from 'src/modules/patients/biological-terrain-assessment/infrastructure/out/biological-terrain-assesment.schema';
 import { BiologicalTerrainAssessmentPersistence } from 'src/modules/patients/biological-terrain-assessment/infrastructure/out/biological-terrain-assessment-persistence.service';
@@ -15,10 +15,10 @@ export class BiologicalTerrainAssessmentManager {
     ...rest
   }: Omit<BiologicalTerrainAssessment, '_id'>): Promise<BiologicalTerrainAssessment> {
     const assessment = await this.btap.createBiologicalTerrain({
-      uuid: randomUUID(),
-      generalObservations: generalObservations.map((generalObservation) => ({ uuid: randomUUID(), ...generalObservation })),
+      uuid: randomUUIDv7(),
+      generalObservations: generalObservations.map((generalObservation) => ({ uuid: randomUUIDv7(), ...generalObservation })),
       functionalScreeningQuestions: functionalScreeningQuestions.map((functionalScreeningQuestion) => ({
-        uuid: randomUUID(),
+        uuid: randomUUIDv7(),
         ...functionalScreeningQuestion,
       })),
       ...rest,

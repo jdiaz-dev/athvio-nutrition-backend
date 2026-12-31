@@ -5,11 +5,11 @@ import { PatientState } from 'src/shared/enums/project';
 @InputType()
 export class ManagePatientStateDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patient: string;
 
   @Field(() => String)

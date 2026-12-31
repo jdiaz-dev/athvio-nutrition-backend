@@ -8,11 +8,11 @@ import {
 @InputType()
 export class UpdatePlanificationDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patient!: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   planification!: string;
 
   @Field(() => PatientInformationInput)

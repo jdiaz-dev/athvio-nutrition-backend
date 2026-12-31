@@ -4,11 +4,11 @@ import { ArrayNotEmpty, IsArray, IsUUID, IsString } from 'class-validator';
 @InputType()
 export class DeleteCustomQuestionaryDetailsDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   questionary: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()
@@ -18,6 +18,6 @@ export class DeleteCustomQuestionaryDetailsDto {
   @Field(() => [String])
   @IsArray()
   @ArrayNotEmpty()
-  @IsUUID(4, { each: true })
+  @IsUUID(7, { each: true })
   questionaryDetails: string[];
 }

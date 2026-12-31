@@ -6,7 +6,7 @@ import { OptionType } from 'src/shared/adapters/database/schemas/questionary-bas
 @InputType()
 export class UpdateCustomQuestionaryDetailInput {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   questionaryDetail: string;
 
   @Field()
@@ -29,11 +29,11 @@ export class UpdateCustomQuestionaryDetailInput {
 @InputType()
 export class UpdateCustomQuestionaryDetailsDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   questionary: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()

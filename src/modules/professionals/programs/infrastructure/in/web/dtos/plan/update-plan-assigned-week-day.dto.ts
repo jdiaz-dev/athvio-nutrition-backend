@@ -4,15 +4,15 @@ import { IsUUID, IsNumber } from 'class-validator';
 @InputType()
 export class UpdatePlanAssignedWeekDayDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   program: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   plan: string;
 
   @Field()

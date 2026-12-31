@@ -17,7 +17,7 @@ export class IngredientInput extends MacrosInput {
   label: string;
 
   @Field({ nullable: true })
-  @IsUUID(4)
+  @IsUUID(7)
   @IsOptional()
   internalFood?: string;
 }

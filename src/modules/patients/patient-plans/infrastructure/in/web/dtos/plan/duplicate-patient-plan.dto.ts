@@ -5,15 +5,15 @@ import { PatientPlan } from 'src/modules/patients/patient-plans/infrastructure/o
 @InputType()
 export class DuplicatePatientPlanDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patient: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patientPlan: string;
 
   @Field()

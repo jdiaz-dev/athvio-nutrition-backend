@@ -4,20 +4,20 @@ import { ArrayNotEmpty, IsArray, IsUUID } from 'class-validator';
 @InputType()
 export class DeletePlanMealDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patient: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patientPlan: string;
 
   @Field(() => [String])
   @IsArray()
   @ArrayNotEmpty()
-  @IsUUID(4, { each: true })
+  @IsUUID(7, { each: true })
   meals: string[];
 }

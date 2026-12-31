@@ -3,7 +3,7 @@ import { GqlExecutionContext } from '@nestjs/graphql';
 import { Observable } from 'rxjs';
 import { catchError, tap } from 'rxjs/operators';
 import { WorkFlowStreamAuditManagerService } from 'src/modules/backoffice/work-steram-audit/application/work-stream-audit-manager.service';
-import { randomUUID } from 'node:crypto';
+import { randomUUIDv7 } from 'node:crypto';
 
 const maskKeys = ['password', 'token', 'authorization', 'idToken'];
 
@@ -15,7 +15,7 @@ export class GqlInterceptor implements NestInterceptor {
     const info = gqlCtx.getInfo();
     const args = gqlCtx.getArgs();
 
-    const uuid = randomUUID();
+    const uuid = randomUUIDv7();
     await this.wfsams.createWorkFlowStreamAudit({
       uuid,
       operation: info.operation.operation,

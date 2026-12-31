@@ -6,7 +6,7 @@ import { GetRecordsBaseDto } from 'src/shared/adapters/nestjs/dtos/get-records-b
 @InputType()
 export class GetPatientPlansForMobileDto extends GetRecordsBaseDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patient: string;
 
   @Field()

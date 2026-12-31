@@ -5,7 +5,7 @@ import { FoodDatabases, SupportedLanguages } from 'src/shared/enums/project';
 @InputType()
 export class GetAutocompleteFoodNamesDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()

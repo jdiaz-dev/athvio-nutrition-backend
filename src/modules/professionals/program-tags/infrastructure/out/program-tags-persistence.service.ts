@@ -10,7 +10,7 @@ import { DeleteProgramTagDto } from 'src/modules/professionals/program-tags/infr
 import { GetProgramTagsDto } from 'src/modules/professionals/program-tags/infrastructure/in/dtos/get-program-tags.dto';
 import { AthvioLoggerService } from 'src/shared/adapters/observability/athvio-logger.service';
 import { MongodbQueryBuilder } from 'src/shared/adapters/database/mongodb-query-builder';
-import { randomUUID } from 'node:crypto';
+import { randomUUIDv7 } from 'node:crypto';
 import { AsyncLocalStorage } from 'node:async_hooks';
 import { Trazability } from 'src/shared/types';
 
@@ -26,7 +26,7 @@ export class ProgramTagsPersistenceService extends MongodbQueryBuilder<ProgramTa
 
   async createProgramTag({ professional, ...rest }: CreateProgramTagDto): Promise<ProgramTag> {
     const programTag = await this.initializeQuery(this.createProgramTag.name).create({
-      uuid: randomUUID(),
+      uuid: randomUUIDv7(),
       professional,
       ...rest,
     });

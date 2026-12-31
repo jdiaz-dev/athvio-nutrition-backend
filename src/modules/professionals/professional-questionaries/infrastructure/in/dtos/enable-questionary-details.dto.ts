@@ -4,7 +4,7 @@ import { ArrayNotEmpty, IsArray, IsBoolean, IsUUID, IsString, ValidateNested } f
 @InputType()
 class EnableQuestionaryDetail {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   questionaryDetail: string;
 
   @Field()
@@ -15,11 +15,11 @@ class EnableQuestionaryDetail {
 @InputType()
 export class EnableQuestionaryDetailsDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   questionary: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()

@@ -2,7 +2,7 @@ import { Injectable } from '@nestjs/common';
 import { InjectModel } from '@nestjs/mongoose';
 import { Model } from 'mongoose';
 import { AsyncLocalStorage } from 'node:async_hooks';
-import { randomUUID } from 'node:crypto';
+import { randomUUIDv7 } from 'node:crypto';
 import { AthvioLoggerService } from 'src/shared/adapters/observability/athvio-logger.service';
 import { ProgramQueryFragmentsService } from 'src/shared/adapters/database/program-query-fragments.service';
 import { MongodbQueryBuilder } from 'src/shared/adapters/database/mongodb-query-builder';
@@ -34,7 +34,7 @@ export class PatientProgramMealsPersistenceService extends MongodbQueryBuilder<P
 
     const programRes = await this.initializeQuery(this.addPatientProgramMeal.name).findOneAndUpdate(
       { uuid: patientProgram, patient },
-      { $push: { 'plans.$[plan].meals': { $each: meals.map((item) => ({ uuid: randomUUID(), ...item })) } } },
+      { $push: { 'plans.$[plan].meals': { $each: meals.map((item) => ({ uuid: randomUUIDv7(), ...item })) } } },
       {
         arrayFilters: [{ 'plan.uuid': plan, 'plan.isDeleted': false }],
         new: true,

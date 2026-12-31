@@ -1,4 +1,4 @@
-import { randomUUID } from 'node:crypto';
+import { randomUUIDv7 } from 'node:crypto';
 import { Injectable } from '@nestjs/common';
 import { EnumSources, MealImageSources } from 'src/shared/enums/project';
 import { UploadFileManagerService } from 'src/shared/application/upload-file-manager.service';
@@ -18,7 +18,7 @@ export class MealImagesManagerService {
   async processImageMeals(meals: MealBodyInput[]) {
     const imageMealsProcessed = await Promise.all(
       meals.map(async ({ image, imageSource, ...rest }) => {
-        const uuid = randomUUID();
+        const uuid = randomUUIDv7();
         const isNonExistingMeal = !rest.meal;
 
         if (image && typeof image !== 'string') {

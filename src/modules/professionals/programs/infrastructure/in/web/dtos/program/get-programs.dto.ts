@@ -7,7 +7,7 @@ import { GetRecordsResponse } from 'src/shared/adapters/nestjs/dtos/get-records-
 @InputType()
 export class GetProgramsDto extends GetRecordsBaseDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 }
 

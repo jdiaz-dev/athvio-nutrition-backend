@@ -1,5 +1,5 @@
 import { Injectable } from '@nestjs/common';
-import { randomUUID } from 'node:crypto';
+import { randomUUIDv7 } from 'node:crypto';
 import { FoodsProviderService } from 'src/shared/application/foods-provider.service';
 import { TranslatorService } from 'src/cli/services/translator.service';
 import { InternalFoodsDaoService } from 'src/cli/services/internal-foods-dao.service';
@@ -77,7 +77,7 @@ export class FullDatabaseService {
       const englishWords = foods[0].hints.map((item) => item.food.label);
       const spanishWords = await this.translatorService.translate({ words: englishWords, source: 'en', target: 'es' });
       const records = foods[0].hints.map(({ food, measures }, index) => ({
-        uuid: randomUUID(),
+        uuid: randomUUIDv7(),
         measures,
         foodDetails: { ...food, label: spanishWords[index] },
       }));
@@ -104,7 +104,7 @@ export class FullDatabaseService {
       const englishWords = foodObtained[0].hints.map((item) => item.food.label);
       const spanishWords = await this.translatorService.translate({ words: englishWords, source: 'en', target: 'es' });
       const foodsTranslated = foodObtained[0].hints.map(({ food, measures }, index) => ({
-        uuid: randomUUID(),
+        uuid: randomUUIDv7(),
         measures,
         foodDetails: { ...food, label: spanishWords[index] },
       }));

@@ -6,11 +6,11 @@ import { PlanBodyInput } from 'src/shared/adapters/nestjs/dtos/plan-body.input';
 @InputType()
 export class AddProgramPlanDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   program: string;
 
   @Field()

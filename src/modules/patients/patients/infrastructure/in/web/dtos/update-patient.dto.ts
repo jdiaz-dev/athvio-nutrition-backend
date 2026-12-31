@@ -6,11 +6,11 @@ import { AllowedGender } from 'src/shared/enums/project';
 @InputType()
 export class UpdatePatientWebDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patient: string;
 
   @Field({ nullable: true })

@@ -4,14 +4,14 @@ import { IsUUID } from 'class-validator';
 @InputType()
 export class DeleteProgramPlanDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   program: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   plan: string;
 }

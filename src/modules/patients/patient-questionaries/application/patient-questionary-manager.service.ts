@@ -1,5 +1,5 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
-import { randomUUID } from 'node:crypto';
+import { randomUUIDv7 } from 'node:crypto';
 import { GetPatientQuestionaryDto } from 'src/modules/patients/patient-questionaries/infrastructure/in/web/dtos/get-patient-questionary.dto';
 import { UpdateAnswersAndAdditionalNotesDto } from 'src/modules/patients/patient-questionaries/infrastructure/in/web/dtos/update-answers-and-additional-notes.dto';
 import { UpdateAnswersDto } from 'src/modules/patients/patient-questionaries/infrastructure/in/mobile/dtos/update-answers.dto';
@@ -18,14 +18,14 @@ export class PatientQuestionaryManagerService {
     ...restPatientQuestionary
   }: Omit<CreatePatientQuestionary, 'uuid'>): Promise<PatientQuestionary> {
     const questionaryCreated = await this.pqps.createPatientQuestionary({
-      uuid: randomUUID(),
+      uuid: randomUUIDv7(),
       ...restPatientQuestionary,
       questionaryGroups: questionaryGroups.map(({ questionaryDetails, ...restGroup }) => ({
         ...restGroup,
-        uuid: randomUUID(),
+        uuid: randomUUIDv7(),
         questionaryDetails: questionaryDetails.map((detail) => ({
           ...detail,
-          uuid: randomUUID(),
+          uuid: randomUUIDv7(),
         })),
       })),
     });

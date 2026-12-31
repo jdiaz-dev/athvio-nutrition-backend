@@ -1,4 +1,4 @@
-import { randomUUID } from 'node:crypto';
+import { randomUUIDv7 } from 'node:crypto';
 import { AddCustomQuestionaryDetailsDto } from 'src/modules/professionals/professional-questionaries/infrastructure/in/dtos/add-custom-questionary-details.dto';
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { CreateQuestionary } from 'src/modules/professionals/professional-questionaries/infrastructure/out/professional-questionary';
@@ -25,23 +25,23 @@ export class ProfessionalQuestionaryManager {
   async createQuestionary(professional: string): Promise<ProfessionalQuestionary> {
     const globalQuestionary = await this.qps.getQuestionary();
     const questionary: CreateQuestionary = {
-      uuid: randomUUID(),
+      uuid: randomUUIDv7(),
       professional,
       questionaryGroups: globalQuestionary.questionaryGroups.map(({ questionaryDetails, ...group }) => ({
         ...group,
         questionaryDetails: questionaryDetails.map(({ options, ...detail }) => ({
           ...detail,
-          uuid: randomUUID(),
+          uuid: randomUUIDv7(),
           ...(options && {
             options: options.map(({ focusedQuestions, ...option }) => ({
               ...option,
               ...(focusedQuestions && {
-                focusedQuestions: focusedQuestions.map((focusedQuestion) => ({ ...focusedQuestion, uuid: randomUUID() })),
+                focusedQuestions: focusedQuestions.map((focusedQuestion) => ({ ...focusedQuestion, uuid: randomUUIDv7() })),
               }),
             })),
           }),
         })),
-        uuid: randomUUID(),
+        uuid: randomUUIDv7(),
       })),
     };
 
@@ -68,7 +68,7 @@ export class ProfessionalQuestionaryManager {
         questionary,
         professional,
         questionaryGroup,
-        questionaryDetailBodies: questionaryDetailsInput.map((item) => ({ uuid: randomUUID(), ...item })),
+        questionaryDetailBodies: questionaryDetailsInput.map((item) => ({ uuid: randomUUIDv7(), ...item })),
       },
       selector,
     );

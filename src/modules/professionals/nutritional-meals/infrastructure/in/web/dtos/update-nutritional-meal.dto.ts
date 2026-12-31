@@ -7,11 +7,11 @@ import { UploadScalar } from 'src/shared/adapters/nestjs/graphql/upload.scalar';
 @InputType()
 export class UpdateNutritionalMealDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   nutritionalMeal: string;
 
   @Field()

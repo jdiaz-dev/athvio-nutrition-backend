@@ -1,4 +1,4 @@
-import { randomUUID } from 'node:crypto';
+import { randomUUIDv7 } from 'node:crypto';
 import { Injectable } from '@nestjs/common';
 import { GetChatDto } from 'src/modules/patients/chats/infrastructure/in/dtos/get-chat-dto';
 import { SaveChatCommentDto } from 'src/modules/patients/chats/infrastructure/in/dtos/save-chat-comment.dto';
@@ -17,7 +17,7 @@ export class ChatManagerService {
     const chat = await this.cps.saveChatComment(
       {
         chatRequester: this.generateParamRequester(professional, patient),
-        newComment: { uuid: randomUUID(), ...comment },
+        newComment: { uuid: randomUUIDv7(), ...comment },
       },
       selectors,
     );
@@ -27,7 +27,7 @@ export class ChatManagerService {
 
   async getChat({ professional, patient }: GetChatDto): Promise<Chat> {
     const chat = await this.cps.getChat(this.generateParamRequester(professional, patient));
-    if (!chat) return await this.cps.createChat({ uuid: randomUUID(), professional, patient });
+    if (!chat) return await this.cps.createChat({ uuid: randomUUIDv7(), professional, patient });
 
     return chat;
   }

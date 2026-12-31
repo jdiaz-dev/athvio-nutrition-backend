@@ -28,11 +28,11 @@ class CreateCustomQuestionaryDetailInput {
 @InputType()
 export class AddCustomQuestionaryDetailsDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   questionary: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()

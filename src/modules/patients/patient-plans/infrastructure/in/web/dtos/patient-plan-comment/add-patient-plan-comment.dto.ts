@@ -6,7 +6,7 @@ import { CommenterType } from 'src/shared/enums/project';
 @InputType()
 export class CommenterInput {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   commenterId!: string;
 
   @Field(() => String)
@@ -16,11 +16,11 @@ export class CommenterInput {
 
 @InputType()
 export class AddPatientPlanCommentDto {
-  @IsUUID(4)
+  @IsUUID(7)
   @Field()
   patientPlanId: string;
 
-  @IsUUID(4)
+  @IsUUID(7)
   @Field()
   patientId: string;
 

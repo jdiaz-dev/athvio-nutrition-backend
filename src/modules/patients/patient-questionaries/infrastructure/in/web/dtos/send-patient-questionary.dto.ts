@@ -4,7 +4,7 @@ import { IsUUID, IsString } from 'class-validator';
 @InputType()
 export class SendPatientQuestionaryDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()
@@ -12,6 +12,6 @@ export class SendPatientQuestionaryDto {
   patient: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   questionary: string;
 }

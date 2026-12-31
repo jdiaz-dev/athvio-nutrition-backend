@@ -4,10 +4,10 @@ import { IsUUID } from 'class-validator';
 @InputType()
 export class SubscribePublishedMessageDto {
   @Field({ nullable: true })
-  @IsUUID(4)
+  @IsUUID(7)
   professional?: string;
 
   @Field(() => String)
-  @IsUUID(4)
+  @IsUUID(7)
   patient: string;
 }

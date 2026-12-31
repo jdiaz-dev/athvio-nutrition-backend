@@ -4,15 +4,15 @@ import { IsInt, IsUUID, IsNumber, Min } from 'class-validator';
 @InputType()
 export class DuplicatePatientProgramPlanDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patient: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   patientProgram: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   plan: string;
 
   @Field()

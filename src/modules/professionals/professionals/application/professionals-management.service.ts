@@ -1,4 +1,4 @@
-import { randomUUID } from 'node:crypto';
+import { randomUUIDv7 } from 'node:crypto';
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { Professional } from 'src/modules/professionals/professionals/infrastructure/out/professional.schema';
 import { CreateProfessional, ProfessionalUser } from 'src/modules/professionals/professionals/infrastructure/out/professional.types';
@@ -12,7 +12,7 @@ export class ProfessionalsManagementService {
   constructor(private pps: ProfessionalsPersistenceService) {}
 
   async createProfessional(createProfessional: Omit<CreateProfessional, 'uuid' | 'isTrialPeriod'>): Promise<Professional> {
-    const professional = await this.pps.createProfessional({ uuid: randomUUID(), ...createProfessional, isTrialPeriod: true });
+    const professional = await this.pps.createProfessional({ uuid: randomUUIDv7(), ...createProfessional, isTrialPeriod: true });
     return professional;
   }
   async getProfessionalByUuid(professional: string, selectors?: Record<string, number>): Promise<ProfessionalUser> {

@@ -3,15 +3,15 @@ import { IsUUID } from 'class-validator';
 
 @InputType()
 export class DeletePatientPlanCommentDto {
-  @IsUUID(4)
+  @IsUUID(7)
   @Field()
   patientPlanId: string;
 
-  @IsUUID(4)
+  @IsUUID(7)
   @Field()
   patientId: string;
 
-  @IsUUID(4)
+  @IsUUID(7)
   @Field()
   commentId: string;
 }

@@ -6,15 +6,15 @@ import { MealBodyInput } from 'src/shared/adapters/nestjs/dtos/meal-body.input';
 @InputType()
 export class UpdateMealDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   program: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   plan: string;
 
   @Field(() => [MealBodyInput])

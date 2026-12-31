@@ -1,5 +1,5 @@
 import { Injectable } from '@nestjs/common';
-import { randomUUID } from 'node:crypto';
+import { randomUUIDv7 } from 'node:crypto';
 import { DuplicatePatientPlanDto } from 'src/modules/patients/patient-plans/infrastructure/in/web/dtos/plan/duplicate-patient-plan.dto';
 import { PatientPlan } from 'src/modules/patients/patient-plans/infrastructure/out/patient-plan.schema';
 import { PatientPlansPersistenceService } from 'src/modules/patients/patient-plans/infrastructure/out/patient-plans-persistence.service';
@@ -26,7 +26,7 @@ export class DuplicatePatientPlanService {
       ..._patientPlan,
       patient,
       assignedDate: rest.assignedDate,
-      uuid: randomUUID(),
+      uuid: randomUUIDv7(),
     });
     return programUpdated;
   }

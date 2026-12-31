@@ -5,7 +5,7 @@ import { UploadDto } from 'src/shared/adapters/nestjs/dtos/upload.dto';
 @InputType()
 export class UploadImageToDefaultMealDto extends UploadDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   nutritionalMeal: string;
 
   @Field()

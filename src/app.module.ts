@@ -12,7 +12,7 @@ import { BackofficeSubDomainsModule } from 'src/modules/backoffice/backoffice-su
 import { getEnvironmentVariables, validateEnvironmentVariables } from 'src/shared/adapters/configuration';
 import { AuthSubDomainsModule } from 'src/modules/auth/auth-subdomains.module';
 import { AsyncLocalStorage } from 'node:async_hooks';
-import { randomUUID } from 'node:crypto';
+import { randomUUIDv7 } from 'node:crypto';
 import { Trazability } from 'src/shared/types';
 import { OnboardingModule } from 'src/modules/onboarding/onboarding.module';
 import { HealthSubDomainsModule } from 'src/modules/health/health-subdomains.module';
@@ -55,7 +55,7 @@ export class AppModule implements NestModule {
     consumer
       .apply((_req: any, _res: any, next: any) => {
         const store = {
-          traceId: randomUUID(),
+          traceId: randomUUIDv7(),
         };
         this.als.run(store, () => next());
       })

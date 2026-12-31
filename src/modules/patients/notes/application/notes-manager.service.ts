@@ -1,4 +1,4 @@
-import { randomUUID } from 'node:crypto';
+import { randomUUIDv7 } from 'node:crypto';
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { CreateNoteDto } from 'src/modules/patients/notes/infrastructure/in/dtos/create-note.dto';
 import { DeleteNoteDto } from 'src/modules/patients/notes/infrastructure/in/dtos/delete-note.dto';
@@ -14,7 +14,7 @@ export class NotesManagerService {
   constructor(private readonly nps: NotesPersistenceService) {}
 
   async createNote(dto: CreateNoteDto): Promise<Note> {
-    return this.nps.createNote({ uuid: randomUUID(), ...dto });
+    return this.nps.createNote({ uuid: randomUUIDv7(), ...dto });
   }
   async getNotes(dto: GetNotesDto, selectors: Record<string, number>): Promise<GetNotesResponse> {
     return this.nps.getNotes(dto, selectors);

@@ -6,7 +6,7 @@ import { QuestionaryAnswer, QuestionaryAnswerScalar } from 'src/shared/adapters/
 @InputType()
 export class PatientQuestionaryAnswersInput {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   questionaryDetail: string;
 
   @Field(() => QuestionaryAnswerScalar, { nullable: true })
@@ -17,7 +17,7 @@ export class PatientQuestionaryAnswersInput {
 @InputType()
 class PatientQuestionaryGroupWithAnswersInput {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   questionaryGroup: string;
 
   @Field(() => [PatientQuestionaryAnswersInput])
@@ -29,7 +29,7 @@ class PatientQuestionaryGroupWithAnswersInput {
 @InputType()
 export class UpdateAnswersDto {
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   professional: string;
 
   @Field()
@@ -37,7 +37,7 @@ export class UpdateAnswersDto {
   patient: string;
 
   @Field()
-  @IsUUID(4)
+  @IsUUID(7)
   questionary: string;
 
   @Field(() => [PatientQuestionaryGroupWithAnswersInput])
