@@ -210,6 +210,9 @@ export class InternalFood extends BaseSchema {
   @Prop({ type: [String], required: false })
   healthLabels?: string[];
 
+  @Prop({ type: Boolean, required: false })
+  isManual?: boolean;
+
   //todo: remove it
   @Prop({ type: Boolean, required: false })
   isSuccessfullUpdated?: boolean;
