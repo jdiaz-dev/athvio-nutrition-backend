@@ -81,14 +81,17 @@ export class ProfessionalOnboardingManagerService {
     await this.onboardDemoPatient(professional, dto, programId);
   }
   private async createDefaultProgram(professional: string, detectedLanguage: SupportedLanguages): Promise<string> {
-    const { name, description, plans } = await this.pms.getProgram({
-      name:
-        detectedLanguage === SupportedLanguages.ENGLISH
-          ? SystemProgramNames.PROGRAM_TO_HEAL_CANCER
-          : SystemProgramNames.PROGRAMA_PARA_CURAR_CANCER,
-      source: EnumSources.SYSTEM,
-      language: detectedLanguage,
-    });
+    const { name, description, plans } = await this.pms.getProgram(
+      {
+        name:
+          detectedLanguage === SupportedLanguages.ENGLISH
+            ? SystemProgramNames.PROGRAM_TO_HEAL_CANCER
+            : SystemProgramNames.PROGRAMA_PARA_CURAR_CANCER,
+        source: EnumSources.SYSTEM,
+        language: detectedLanguage,
+      },
+      { name: 1, description: 1, plans: 1 },
+    );
     const { uuid } = await this.pms.createProgramForOnboarding({
       professional,
       name,
