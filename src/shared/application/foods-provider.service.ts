@@ -2,7 +2,7 @@ import { Injectable } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { FoodNutrition, FoodParsedResponse } from 'src/modules/health/foods/helpers/food.types';
 import { ErrorFoodsProvider } from 'src/shared/enums/infrastructure-errors.enum';
-import { HttpHandlerService } from 'src/shared/adapters/networking/http-handler.service';
+import { HttpHandlerService } from 'src/shared/infrastructure/networking/http-handler.service';
 
 @Injectable()
 export class FoodsProviderService {

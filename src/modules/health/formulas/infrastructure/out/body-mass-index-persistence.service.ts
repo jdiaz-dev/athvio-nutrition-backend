@@ -1,7 +1,7 @@
 import { Inject, Injectable } from '@nestjs/common';
 import { and, asc, eq, gte, isNull, lte, or, sql } from 'drizzle-orm';
-import { POSTGRES_DB } from 'src/shared/adapters/database/postgresql/postgresql.constants';
-import { PostgresDb } from 'src/shared/adapters/postgresql.module';
+import { POSTGRES_DB } from 'src/shared/infrastructure/database/postgresql/postgresql.constants';
+import { PostgresDb } from 'src/shared/infrastructure/postgresql.module';
 import {
   bmiForAgeReference,
   BmiForAgeReferenceRecord,

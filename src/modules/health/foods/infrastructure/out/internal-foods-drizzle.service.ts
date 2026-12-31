@@ -1,8 +1,8 @@
 import { Inject, Injectable } from '@nestjs/common';
 import { asc, desc, eq, ilike, inArray, or, SQL, sql } from 'drizzle-orm';
-import { POSTGRES_DB } from 'src/shared/adapters/database/postgresql/postgresql.constants';
-import { PostgresDb } from 'src/shared/adapters/postgresql.module';
-import { InternalFood } from 'src/shared/adapters/database/schemas/internal-food.schema';
+import { POSTGRES_DB } from 'src/shared/infrastructure/database/postgresql/postgresql.constants';
+import { PostgresDb } from 'src/shared/infrastructure/postgresql.module';
+import { InternalFood } from 'src/shared/infrastructure/database/schemas/internal-food.schema';
 import { GetFoods, GetInternalFoodsResponse } from 'src/modules/health/foods/helpers/foods';
 import { consumable, consumableNutrient } from 'src/modules/health/foods/infrastructure/out/consumable.table';
 import { consumableCategory } from 'src/modules/health/foods/infrastructure/out/consumable-category.table';

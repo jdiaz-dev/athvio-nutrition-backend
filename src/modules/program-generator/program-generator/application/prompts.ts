@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { MEAL_TIME_REGEX } from 'src/shared/adapters/nestjs/dtos/meal-body.input';
+import { MEAL_TIME_REGEX } from 'src/shared/infrastructure/nestjs/dtos/meal-body.input';
 
 const restrictionPrompt = 'Evita alimentos procesados y suplementos procesados.';
 const betterCasePrompt = "Usa solamente alimentos orgánicos pero evita usar la palabra 'orgánico' en la respuesta.";

@@ -1,6 +1,6 @@
 import { Injectable, InternalServerErrorException } from '@nestjs/common';
 import nodemailer, { Transporter } from 'nodemailer';
-import { AthvioLoggerService } from 'src/shared/adapters/observability/athvio-logger.service';
+import { AthvioLoggerService } from 'src/shared/infrastructure/observability/athvio-logger.service';
 import { EmailProviderService } from 'src/modules/mail/infrastructure/out/mail-provider.service';
 import { ErrorMailService } from 'src/modules/mail/infrastructure/out/mail-errors.enum';
 import { LayersServer } from 'src/shared/enums/project';

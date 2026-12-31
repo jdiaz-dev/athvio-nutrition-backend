@@ -1,4 +1,4 @@
-import { InternalFood, Measure, NutrientDetails } from 'src/shared/adapters/database/schemas/internal-food.schema';
+import { InternalFood, Measure, NutrientDetails } from 'src/shared/infrastructure/database/schemas/internal-food.schema';
 
 type NutrientKey = keyof NutrientDetails;
 

@@ -7,8 +7,8 @@ import {
   QuestionaryBase,
   QuestionaryDetailCommonBase,
   QuestionaryGroupBase,
-} from 'src/shared/adapters/database/schemas/questionary-base.schema';
-import { QuestionaryAnswer, QuestionaryAnswerScalar } from 'src/shared/adapters/nestjs/graphql/questionary-answer.scalar';
+} from 'src/shared/infrastructure/database/schemas/questionary-base.schema';
+import { QuestionaryAnswer, QuestionaryAnswerScalar } from 'src/shared/infrastructure/nestjs/graphql/questionary-answer.scalar';
 
 @Schema({ _id: true, timestamps: false })
 @ObjectType()

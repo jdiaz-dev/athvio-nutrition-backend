@@ -1,7 +1,7 @@
 import { Prop, Schema, SchemaFactory } from '@nestjs/mongoose';
 import { HydratedDocument } from 'mongoose';
 import { Field, ObjectType } from '@nestjs/graphql';
-import { QuestionaryBase, QuestionaryDetailBase, QuestionaryGroupBase } from 'src/shared/adapters/database/schemas/questionary-base.schema';
+import { QuestionaryBase, QuestionaryDetailBase, QuestionaryGroupBase } from 'src/shared/infrastructure/database/schemas/questionary-base.schema';
 
 @Schema({ _id: true, timestamps: false })
 @ObjectType()

@@ -1,9 +1,9 @@
 import { Field, InputType, ObjectType } from '@nestjs/graphql';
 import { IsUUID } from 'class-validator';
 import { Note } from 'src/modules/patients/notes/infrastructure/out/note.schema';
-import { GetRecordsBaseDto } from 'src/shared/adapters/nestjs/dtos/get-records-base.dto';
-import { GetRecordsResponse } from 'src/shared/adapters/nestjs/dtos/get-records-response';
-import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
+import { GetRecordsBaseDto } from 'src/shared/infrastructure/nestjs/dtos/get-records-base.dto';
+import { GetRecordsResponse } from 'src/shared/infrastructure/nestjs/dtos/get-records-response';
+import { uuidVersion } from 'src/shared/infrastructure/dtos/uuid.constants';
 
 @InputType()
 export class GetNotesDto extends GetRecordsBaseDto {

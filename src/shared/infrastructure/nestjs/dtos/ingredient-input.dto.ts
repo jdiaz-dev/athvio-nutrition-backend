@@ -1,7 +1,7 @@
 import { Field, InputType } from '@nestjs/graphql';
 import { IsOptional, IsString, IsUUID } from 'class-validator';
-import { MacrosInput } from 'src/shared/adapters/nestjs/dtos/macros-input.dto';
-import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
+import { MacrosInput } from 'src/shared/infrastructure/nestjs/dtos/macros-input.dto';
+import { uuidVersion } from 'src/shared/infrastructure/dtos/uuid.constants';
 
 @InputType()
 export class IngredientInput extends MacrosInput {

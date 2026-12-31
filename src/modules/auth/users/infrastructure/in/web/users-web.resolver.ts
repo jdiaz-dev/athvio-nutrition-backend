@@ -5,7 +5,7 @@ import { UpdateUserDto } from 'src/modules/auth/users/infrastructure/in/web/dtos
 import { User } from 'src/modules/auth/users/infrastructure/out/user.schema';
 
 import { UserManagamentService } from 'src/modules/auth/users/application/user-management.service';
-import { AuthorizationProfessionalGuard } from 'src/shared/adapters/nestjs/guards/authorization-professional.guard';
+import { AuthorizationProfessionalGuard } from 'src/shared/infrastructure/nestjs/guards/authorization-professional.guard';
 
 @Resolver()
 export class UsersWebResolver {

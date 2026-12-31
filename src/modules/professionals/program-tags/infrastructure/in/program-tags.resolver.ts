@@ -7,9 +7,9 @@ import { UpdateProgramTagDto } from 'src/modules/professionals/program-tags/infr
 import { ProgramTag } from 'src/modules/professionals/program-tags/infrastructure/out/program-tag.schema';
 import { ProgramTagsManagerService } from 'src/modules/professionals/program-tags/application/program-tags-manager.service';
 import { AuthorizationGuard } from 'src/modules/auth/auth/infrastructure/in/web/guards/authorization.guard';
-import { AuthorizationProfessionalGuard } from 'src/shared/adapters/nestjs/guards/authorization-professional.guard';
+import { AuthorizationProfessionalGuard } from 'src/shared/infrastructure/nestjs/guards/authorization-professional.guard';
 import { IUserContext } from 'src/shared/interfaces/user-context';
-import { CurrentUser } from 'src/shared/adapters/nestjs/decorators/current-user.decorator';
+import { CurrentUser } from 'src/shared/infrastructure/nestjs/decorators/current-user.decorator';
 
 @Resolver()
 @UseGuards(...[AuthorizationGuard, AuthorizationProfessionalGuard])

@@ -1,7 +1,7 @@
 import { Field, InputType, ObjectType } from '@nestjs/graphql';
 import { IsUUID } from 'class-validator';
 import { Patient } from 'src/modules/patients/patients/infrastructure/out/patient.schema';
-import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
+import { uuidVersion } from 'src/shared/infrastructure/dtos/uuid.constants';
 
 @InputType()
 export class GetPatientForWebDto {

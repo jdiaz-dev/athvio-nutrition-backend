@@ -2,7 +2,7 @@ import { Field, InputType } from '@nestjs/graphql';
 import { IsUUID, IsString, ValidateNested } from 'class-validator';
 import { Type } from 'class-transformer';
 import { PatientQuestionaryAnswersInput } from 'src/modules/patients/patient-questionaries/infrastructure/in/mobile/dtos/update-answers.dto';
-import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
+import { uuidVersion } from 'src/shared/infrastructure/dtos/uuid.constants';
 
 @InputType()
 class AnswersAndAdditionalNotesInput extends PatientQuestionaryAnswersInput {

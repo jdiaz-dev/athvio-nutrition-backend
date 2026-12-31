@@ -1,7 +1,7 @@
 import { Field, InputType } from '@nestjs/graphql';
 import { IsNumber, IsDate, IsEnum, IsUUID, IsOptional, IsString } from 'class-validator';
 import { AllowedGender } from 'src/shared/enums/project';
-import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
+import { uuidVersion } from 'src/shared/infrastructure/dtos/uuid.constants';
 
 //class destined for app
 @InputType()

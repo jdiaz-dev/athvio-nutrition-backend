@@ -6,7 +6,7 @@ import { GetPlanificationsDto } from 'src/modules/patients/planifications/infras
 import { UpdatePlanificationDto } from 'src/modules/patients/planifications/infrastructure/in/dtos/update-planification.dto';
 import { PlanificationManagerService } from 'src/modules/patients/planifications/application/planification-manager.service';
 import { AuthorizationGuard } from 'src/modules/auth/auth/infrastructure/in/web/guards/authorization.guard';
-import { AuthorizationProfessionalGuard } from 'src/shared/adapters/nestjs/guards/authorization-professional.guard';
+import { AuthorizationProfessionalGuard } from 'src/shared/infrastructure/nestjs/guards/authorization-professional.guard';
 import { selectorExtractor, selectorExtractorForAggregation } from 'src/shared/helpers/graphql-helpers';
 import { GetLastPlanificationDto } from 'src/modules/patients/planifications/infrastructure/in/dtos/get-last-planification.dto';
 

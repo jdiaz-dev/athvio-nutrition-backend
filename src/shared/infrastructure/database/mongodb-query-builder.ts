@@ -18,7 +18,7 @@ import {
 } from 'mongoose';
 import { UpdateOptions } from 'mongodb';
 
-import { AthvioLoggerService } from 'src/shared/adapters/observability/athvio-logger.service';
+import { AthvioLoggerService } from 'src/shared/infrastructure/observability/athvio-logger.service';
 import { LayersServer } from 'src/shared/enums/project';
 import { InternalErrors } from 'src/shared/enums/infrastructure-errors.enum';
 import { AsyncLocalStorage } from 'node:async_hooks';

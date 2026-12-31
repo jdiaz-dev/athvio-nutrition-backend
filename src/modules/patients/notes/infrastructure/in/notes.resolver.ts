@@ -7,7 +7,7 @@ import { GetNotesDto, GetNotesResponse } from 'src/modules/patients/notes/infras
 import { UpdateNoteDto } from 'src/modules/patients/notes/infrastructure/in/dtos/update-note.dto';
 import { Note } from 'src/modules/patients/notes/infrastructure/out/note.schema';
 import { NotesManagerService } from 'src/modules/patients/notes/application/notes-manager.service';
-import { AuthorizationProfessionalGuard } from 'src/shared/adapters/nestjs/guards/authorization-professional.guard';
+import { AuthorizationProfessionalGuard } from 'src/shared/infrastructure/nestjs/guards/authorization-professional.guard';
 import { selectorExtractor, selectorExtractorForAggregation } from 'src/shared/helpers/graphql-helpers';
 
 @Resolver()

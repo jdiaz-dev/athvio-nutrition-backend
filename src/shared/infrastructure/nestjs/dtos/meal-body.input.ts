@@ -1,9 +1,9 @@
 import { Field, InputType } from '@nestjs/graphql';
 import { Type } from 'class-transformer';
 import { IsArray, IsNumber, IsString, ValidateNested, IsOptional, Matches } from 'class-validator';
-import { IngredientDetailsInput } from 'src/shared/adapters/nestjs/dtos/ingredient-detail-input';
-import { MacrosInput } from 'src/shared/adapters/nestjs/dtos/macros-input.dto';
-import { UploadScalar } from 'src/shared/adapters/nestjs/graphql/upload.scalar';
+import { IngredientDetailsInput } from 'src/shared/infrastructure/nestjs/dtos/ingredient-detail-input';
+import { MacrosInput } from 'src/shared/infrastructure/nestjs/dtos/macros-input.dto';
+import { UploadScalar } from 'src/shared/infrastructure/nestjs/graphql/upload.scalar';
 
 export const MEAL_TIME_REGEX = /^([01]\d|2[0-3]):[0-5]\d$/;
 

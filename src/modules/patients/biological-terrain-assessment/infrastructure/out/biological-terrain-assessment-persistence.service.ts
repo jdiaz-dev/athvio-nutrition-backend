@@ -8,8 +8,8 @@ import {
   BiologicalTerrainAssessmentDocument,
 } from 'src/modules/patients/biological-terrain-assessment/infrastructure/out/biological-terrain-assesment.schema';
 
-import { MongodbQueryBuilder } from 'src/shared/adapters/database/mongodb-query-builder';
-import { AthvioLoggerService } from 'src/shared/adapters/observability/athvio-logger.service';
+import { MongodbQueryBuilder } from 'src/shared/infrastructure/database/mongodb-query-builder';
+import { AthvioLoggerService } from 'src/shared/infrastructure/observability/athvio-logger.service';
 import { removeAttributesWithFieldNames } from 'src/shared/helpers/graphql-helpers';
 import { Trazability } from 'src/shared/types';
 

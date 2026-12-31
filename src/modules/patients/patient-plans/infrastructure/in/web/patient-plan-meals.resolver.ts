@@ -6,7 +6,7 @@ import { UpdatePlanMealDto } from 'src/modules/patients/patient-plans/infrastruc
 import { PatientPlan } from 'src/modules/patients/patient-plans/infrastructure/out/patient-plan.schema';
 import { PatientPlanNutritionalMealsPersistenceService } from 'src/modules/patients/patient-plans/infrastructure/out/patient-plan-meals-persistence.service';
 import { AuthorizationGuard } from 'src/modules/auth/auth/infrastructure/in/web/guards/authorization.guard';
-import { AuthorizationProfessionalGuard } from 'src/shared/adapters/nestjs/guards/authorization-professional.guard';
+import { AuthorizationProfessionalGuard } from 'src/shared/infrastructure/nestjs/guards/authorization-professional.guard';
 import { selectorExtractorForAggregation } from 'src/shared/helpers/graphql-helpers';
 import { PatientPlanMealManagerService } from 'src/modules/patients/patient-plans/application/patient-plan-meal-manager.service';
 

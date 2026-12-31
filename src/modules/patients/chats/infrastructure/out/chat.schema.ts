@@ -1,7 +1,7 @@
 import { Prop, Schema, SchemaFactory } from '@nestjs/mongoose';
 import { HydratedDocument } from 'mongoose';
 import { ObjectType, Field } from '@nestjs/graphql';
-import { BaseSchema } from 'src/shared/adapters/database/schemas/base.schema';
+import { BaseSchema } from 'src/shared/infrastructure/database/schemas/base.schema';
 import { Patient } from 'src/modules/patients/patients/infrastructure/out/patient.schema';
 import { Professional } from 'src/modules/professionals/professionals/infrastructure/out/professional.schema';
 import { CommenterType } from 'src/shared/enums/project';

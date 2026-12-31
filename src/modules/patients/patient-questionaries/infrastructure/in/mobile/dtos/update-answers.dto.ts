@@ -1,8 +1,8 @@
 import { Field, InputType } from '@nestjs/graphql';
 import { IsUUID, IsString, ValidateNested, IsOptional } from 'class-validator';
 import { Type } from 'class-transformer';
-import { QuestionaryAnswer, QuestionaryAnswerScalar } from 'src/shared/adapters/nestjs/graphql/questionary-answer.scalar';
-import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
+import { QuestionaryAnswer, QuestionaryAnswerScalar } from 'src/shared/infrastructure/nestjs/graphql/questionary-answer.scalar';
+import { uuidVersion } from 'src/shared/infrastructure/dtos/uuid.constants';
 
 @InputType()
 export class PatientQuestionaryAnswersInput {

@@ -1,5 +1,5 @@
 import { ErrorUserMailEmun } from 'src/modules/auth/users/domain/user-errors.enum';
-import { CustomBadRequestException } from 'src/shared/adapters/nestjs/exceptions/custom-bad-reques-exception';
+import { CustomBadRequestException } from 'src/shared/infrastructure/nestjs/exceptions/custom-bad-reques-exception';
 
 export class UserEmail {
   constructor(public value: string) {

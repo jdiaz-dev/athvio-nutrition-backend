@@ -7,9 +7,9 @@ import { UpdatePlanMealDto } from 'src/modules/patients/patient-plans/infrastruc
 import { DeletePlanMealDto } from 'src/modules/patients/patient-plans/infrastructure/in/web/dtos/meals/delete-meal-plan.dto';
 import { removeAttributesWithFieldNames } from 'src/shared/helpers/graphql-helpers';
 import { PatientPlanQueryFragmentsService } from 'src/modules/patients/patient-plans/infrastructure/out/patient-plan-query-fragments.service';
-import { AthvioLoggerService } from 'src/shared/adapters/observability/athvio-logger.service';
+import { AthvioLoggerService } from 'src/shared/infrastructure/observability/athvio-logger.service';
 import { AddPlanMealDto } from 'src/modules/patients/patient-plans/infrastructure/in/web/dtos/meals/add-meal.dto';
-import { MongodbQueryBuilder } from 'src/shared/adapters/database/mongodb-query-builder';
+import { MongodbQueryBuilder } from 'src/shared/infrastructure/database/mongodb-query-builder';
 import { AsyncLocalStorage } from 'node:async_hooks';
 import { Trazability } from 'src/shared/types';
 

@@ -4,7 +4,7 @@ import {
   CalculatedMacrosInput,
   PatientInformationInput,
 } from 'src/modules/patients/planifications/infrastructure/in/dtos/shared-inputs';
-import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
+import { uuidVersion } from 'src/shared/infrastructure/dtos/uuid.constants';
 
 @InputType()
 export class UpdatePlanificationDto {

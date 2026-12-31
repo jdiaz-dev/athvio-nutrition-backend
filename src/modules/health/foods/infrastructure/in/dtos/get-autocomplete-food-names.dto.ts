@@ -1,7 +1,7 @@
 import { Field, InputType, ObjectType } from '@nestjs/graphql';
 import { IsEnum, IsUUID, IsString } from 'class-validator';
 import { FoodDatabases, SupportedLanguages } from 'src/shared/enums/project';
-import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
+import { uuidVersion } from 'src/shared/infrastructure/dtos/uuid.constants';
 
 @InputType()
 export class GetAutocompleteFoodNamesDto {

@@ -5,7 +5,7 @@ import { ZodType } from 'zod';
 import { zodResponseFormat } from 'openai/helpers/zod';
 import { ErrorAIProvider } from 'src/modules/program-generator/artificial-intelligence/infrastructure/out/ai-provider-errors.enum';
 import { LayersServer } from 'src/shared/enums/project';
-import { AthvioLoggerService } from 'src/shared/adapters/observability/athvio-logger.service';
+import { AthvioLoggerService } from 'src/shared/infrastructure/observability/athvio-logger.service';
 
 @Injectable()
 export class AIproviderService {

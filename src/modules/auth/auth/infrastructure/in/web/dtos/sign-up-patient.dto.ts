@@ -3,7 +3,7 @@ import { Type } from 'class-transformer';
 import { IsString, IsEmail, IsNumber, IsDate, IsEnum, IsOptional, ValidateNested, IsUUID } from 'class-validator';
 import { PatientGroup } from 'src/modules/professionals/patient-groups/infrastructure/out/patient-group.schema';
 import { AllowedGender } from 'src/shared/enums/project';
-import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
+import { uuidVersion } from 'src/shared/infrastructure/dtos/uuid.constants';
 
 @InputType()
 export class AdditionalInfoDto {

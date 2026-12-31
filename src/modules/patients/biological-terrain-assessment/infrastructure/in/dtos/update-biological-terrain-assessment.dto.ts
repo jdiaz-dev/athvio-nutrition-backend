@@ -1,7 +1,7 @@
 import { Field, InputType } from '@nestjs/graphql';
 import { IsUUID, IsString, ValidateNested, IsNumber, IsOptional, Min, Max } from 'class-validator';
 import { Type } from 'class-transformer';
-import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
+import { uuidVersion } from 'src/shared/infrastructure/dtos/uuid.constants';
 
 @InputType()
 export class GenearalObservation {

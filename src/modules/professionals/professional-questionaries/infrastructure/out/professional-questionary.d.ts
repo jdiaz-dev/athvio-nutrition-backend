@@ -2,7 +2,7 @@ import {
   QuestionaryBase,
   QuestionaryDetailBase,
   QuestionaryGroupBase,
-} from 'src/shared/adapters/database/schemas/questionary-base.schema';
+} from 'src/shared/infrastructure/database/schemas/questionary-base.schema';
 
 export type CreateQuestionary = Pick<QuestionaryBase, 'uuid' | 'professional'> & {
   questionaryGroups: Omit<QuestionaryGroupBase, '_id'>[];

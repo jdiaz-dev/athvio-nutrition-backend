@@ -5,7 +5,7 @@ import { PatientPlan } from 'src/modules/patients/patient-plans/infrastructure/o
 import { PatientPlanPartial } from 'src/modules/patients/patient-plans/infrastructure/out/patient-plan.type';
 import { PatientPlansPersistenceService } from 'src/modules/patients/patient-plans/infrastructure/out/patient-plans-persistence.service';
 import { GetPatientManagerService } from 'src/modules/patients/patients/application/get-patient-manager.service';
-import { Meal } from 'src/shared/adapters/database/schemas/meal-plan';
+import { Meal } from 'src/shared/infrastructure/database/schemas/meal-plan';
 import { MealImagesManagerService } from 'src/shared/application/meal-images-manager.service';
 
 @Injectable()

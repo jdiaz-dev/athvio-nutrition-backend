@@ -2,7 +2,7 @@ import { BadRequestException, Injectable } from '@nestjs/common';
 import { InjectModel } from '@nestjs/mongoose';
 import { Model } from 'mongoose';
 import { AsyncLocalStorage } from 'node:async_hooks';
-import { AthvioLoggerService } from 'src/shared/adapters/observability/athvio-logger.service';
+import { AthvioLoggerService } from 'src/shared/infrastructure/observability/athvio-logger.service';
 import { GetPatientPlansForMobileDto } from 'src/modules/patients/patient-plans/infrastructure/in/mobile/dtos/get-patient-plans-for-mobile.dto';
 import { DeletePatientPlanDto } from 'src/modules/patients/patient-plans/infrastructure/in/web/dtos/plan/delete-patient-plan.dto';
 import { GetPatientPlanDto } from 'src/modules/patients/patient-plans/infrastructure/in/web/dtos/plan/get-patient-plan.dto';
@@ -15,7 +15,7 @@ import {
   PatientPlanPartial,
   PatientWithAssignedDate,
 } from 'src/modules/patients/patient-plans/infrastructure/out/patient-plan.type';
-import { MongodbQueryBuilder } from 'src/shared/adapters/database/mongodb-query-builder';
+import { MongodbQueryBuilder } from 'src/shared/infrastructure/database/mongodb-query-builder';
 import { ErrorPatientPlanEnum } from 'src/modules/patients/patient-plans/domain/patient-plan-errors.enum';
 import { removeAttributesWithFieldNames } from 'src/shared/helpers/graphql-helpers';
 import { Trazability } from 'src/shared/types';

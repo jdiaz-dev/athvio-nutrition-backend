@@ -12,7 +12,7 @@ import {
   MaxLength,
 } from 'class-validator';
 import { CommenterType } from 'src/shared/enums/project';
-import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
+import { uuidVersion } from 'src/shared/infrastructure/dtos/uuid.constants';
 
 function IsValidCommenter(property: string, validationOptions?: ValidationOptions) {
   return function (object: Object, propertyName: string) {

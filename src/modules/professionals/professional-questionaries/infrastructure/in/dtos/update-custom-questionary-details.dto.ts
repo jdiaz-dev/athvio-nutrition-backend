@@ -1,8 +1,8 @@
 import { Field, InputType } from '@nestjs/graphql';
 import { Type } from 'class-transformer';
 import { IsBoolean, IsUUID, IsString, ValidateNested, IsEnum } from 'class-validator';
-import { OptionType } from 'src/shared/adapters/database/schemas/questionary-base.schema';
-import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
+import { OptionType } from 'src/shared/infrastructure/database/schemas/questionary-base.schema';
+import { uuidVersion } from 'src/shared/infrastructure/dtos/uuid.constants';
 
 @InputType()
 export class UpdateCustomQuestionaryDetailInput {

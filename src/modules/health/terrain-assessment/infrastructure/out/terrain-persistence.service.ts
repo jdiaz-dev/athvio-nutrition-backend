@@ -6,8 +6,8 @@ import {
   TerrainAssessment,
   TerrainAssessmentDocument,
 } from 'src/modules/health/terrain-assessment/infrastructure/out/terrain-assesment.schema';
-import { MongodbQueryBuilder } from 'src/shared/adapters/database/mongodb-query-builder';
-import { AthvioLoggerService } from 'src/shared/adapters/observability/athvio-logger.service';
+import { MongodbQueryBuilder } from 'src/shared/infrastructure/database/mongodb-query-builder';
+import { AthvioLoggerService } from 'src/shared/infrastructure/observability/athvio-logger.service';
 import { Trazability } from 'src/shared/types';
 
 @Injectable()

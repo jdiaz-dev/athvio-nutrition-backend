@@ -2,7 +2,7 @@ import { Global, Inject, Module, OnApplicationShutdown } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { drizzle, NodePgDatabase } from 'drizzle-orm/node-postgres';
 import { Pool } from 'pg';
-import { POSTGRES_DB, POSTGRES_POOL } from 'src/shared/adapters/database/postgresql/postgresql.constants';
+import { POSTGRES_DB, POSTGRES_POOL } from 'src/shared/infrastructure/database/postgresql/postgresql.constants';
 
 export type PostgresDb = NodePgDatabase;
 

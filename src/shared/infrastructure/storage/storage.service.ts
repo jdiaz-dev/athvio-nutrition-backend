@@ -1,7 +1,7 @@
 import { Injectable, InternalServerErrorException } from '@nestjs/common';
-import { AthvioLoggerService } from 'src/shared/adapters/observability/athvio-logger.service';
+import { AthvioLoggerService } from 'src/shared/infrastructure/observability/athvio-logger.service';
 import { DeleteObjectCommand, PutObjectCommand, S3Client } from '@aws-sdk/client-s3';
-import { ErrorStorageEnum } from 'src/shared/adapters/storage/storage-errors.enum';
+import { ErrorStorageEnum } from 'src/shared/infrastructure/storage/storage-errors.enum';
 import { LayersServer } from 'src/shared/enums/project';
 
 @Injectable()

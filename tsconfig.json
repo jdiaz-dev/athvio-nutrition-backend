@@ -34,7 +34,7 @@
     "baseUrl": "./",
     "paths": {
       "src/*": ["./src/*"],
-      "configuration/*": ["src/shared/adapters/configuration/*"],
+      "configuration/*": ["src/shared/infrastructure/configuration/*"],
     },
     "preserveWatchOutput": false,
     "noEmitOnError": true, //to void create js file in root of shared folder in error case

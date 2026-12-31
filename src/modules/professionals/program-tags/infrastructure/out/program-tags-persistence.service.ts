@@ -8,8 +8,8 @@ import { CreateProgramTagDto } from 'src/modules/professionals/program-tags/infr
 import { UpdateProgramTagDto } from 'src/modules/professionals/program-tags/infrastructure/in/dtos/update-program-tag.dto';
 import { DeleteProgramTagDto } from 'src/modules/professionals/program-tags/infrastructure/in/dtos/delete-program-tag.dto';
 import { GetProgramTagsDto } from 'src/modules/professionals/program-tags/infrastructure/in/dtos/get-program-tags.dto';
-import { AthvioLoggerService } from 'src/shared/adapters/observability/athvio-logger.service';
-import { MongodbQueryBuilder } from 'src/shared/adapters/database/mongodb-query-builder';
+import { AthvioLoggerService } from 'src/shared/infrastructure/observability/athvio-logger.service';
+import { MongodbQueryBuilder } from 'src/shared/infrastructure/database/mongodb-query-builder';
 import { randomUUIDv7 } from 'node:crypto';
 import { AsyncLocalStorage } from 'node:async_hooks';
 import { Trazability } from 'src/shared/types';

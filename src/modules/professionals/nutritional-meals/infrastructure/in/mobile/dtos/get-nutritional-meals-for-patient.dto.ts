@@ -2,9 +2,9 @@ import { Field, InputType, ObjectType } from '@nestjs/graphql';
 import { IsEnum, IsUUID } from 'class-validator';
 import { NutritionalMeal } from 'src/modules/professionals/nutritional-meals/infrastructure/out/nutritional-meal.schema';
 import { NutritionalMealCategories } from 'src/modules/professionals/nutritional-meals/helpers/constants';
-import { GetRecordsBaseDto } from 'src/shared/adapters/nestjs/dtos/get-records-base.dto';
-import { GetRecordsResponse } from 'src/shared/adapters/nestjs/dtos/get-records-response';
-import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
+import { GetRecordsBaseDto } from 'src/shared/infrastructure/nestjs/dtos/get-records-base.dto';
+import { GetRecordsResponse } from 'src/shared/infrastructure/nestjs/dtos/get-records-response';
+import { uuidVersion } from 'src/shared/infrastructure/dtos/uuid.constants';
 
 @InputType()
 export class GetNutritionalMealsForPatientDto extends GetRecordsBaseDto {

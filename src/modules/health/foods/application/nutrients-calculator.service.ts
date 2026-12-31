@@ -2,7 +2,7 @@ import { Injectable } from '@nestjs/common';
 import { CalculateNutrientsByMeasureDto } from 'src/modules/health/foods/infrastructure/in/dtos/calculate-food-nutrients.dto';
 import { CalculateFoodsNutrientsDto } from 'src/modules/health/foods/infrastructure/in/dtos/calculate-foods-nutrients.dto';
 import { InternalFoodsPersistenceService } from 'src/modules/health/foods/infrastructure/out/internal-foods-persistence.service';
-import { NutrientDetails } from 'src/shared/adapters/database/schemas/internal-food.schema';
+import { NutrientDetails } from 'src/shared/infrastructure/database/schemas/internal-food.schema';
 
 @Injectable()
 export class NutrientsCalculatorService {

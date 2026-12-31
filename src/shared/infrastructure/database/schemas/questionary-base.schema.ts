@@ -1,6 +1,6 @@
 import { Prop, Schema, SchemaFactory } from '@nestjs/mongoose';
 import { ObjectType, Field } from '@nestjs/graphql';
-import { BaseSchema } from 'src/shared/adapters/database/schemas/base.schema';
+import { BaseSchema } from 'src/shared/infrastructure/database/schemas/base.schema';
 
 export enum OptionType {
   MULTIPLE_SELECTOR = 'multiple_selector',

@@ -1,8 +1,8 @@
 import { Field, InputType } from '@nestjs/graphql';
 import { Type } from 'class-transformer';
 import { IsUUID, ValidateNested } from 'class-validator';
-import { MealBodyInput } from 'src/shared/adapters/nestjs/dtos/meal-body.input';
-import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
+import { MealBodyInput } from 'src/shared/infrastructure/nestjs/dtos/meal-body.input';
+import { uuidVersion } from 'src/shared/infrastructure/dtos/uuid.constants';
 
 @InputType()
 export class AddMealDto {

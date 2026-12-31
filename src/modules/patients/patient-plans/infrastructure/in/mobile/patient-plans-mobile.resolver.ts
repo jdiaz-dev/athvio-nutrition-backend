@@ -4,7 +4,7 @@ import { Args, Info, Query, Resolver } from '@nestjs/graphql';
 import { PatientPlan } from 'src/modules/patients/patient-plans/infrastructure/out/patient-plan.schema';
 import { AuthorizationGuard } from 'src/modules/auth/auth/infrastructure/in/web/guards/authorization.guard';
 import { selectorExtractorForAggregation } from 'src/shared/helpers/graphql-helpers';
-import { AuthorizationPatientGuard } from 'src/shared/adapters/nestjs/guards/authorization-patient.guard';
+import { AuthorizationPatientGuard } from 'src/shared/infrastructure/nestjs/guards/authorization-patient.guard';
 import { GetPatientPlansForMobileDto } from 'src/modules/patients/patient-plans/infrastructure/in/mobile/dtos/get-patient-plans-for-mobile.dto';
 import { GetPatientPlansManagerService } from 'src/modules/patients/patient-plans/application/get-patient-plans-manager.service';
 
