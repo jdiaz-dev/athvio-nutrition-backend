@@ -1,6 +1,7 @@
 import { Field, InputType } from '@nestjs/graphql';
 import { Type } from 'class-transformer';
 import { ArrayNotEmpty, IsArray, IsDate, IsUUID, IsNumber, Max, ValidateNested } from 'class-validator';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class PatientMacrosInput {
@@ -21,29 +22,28 @@ export class PatientMacrosInput {
   calories: number;
 }
 
-const uuidV7 = 7;
 @InputType()
 export class GenerateNutritionalPlanDto {
   @Field(() => [String])
   @IsArray()
   @ArrayNotEmpty()
-  @IsUUID(uuidV7, { each: true })
+  @IsUUID(uuidVersion, { each: true })
   diseaseCauses: string[];
 
   @Field(() => [String])
   @IsArray()
   @ArrayNotEmpty()
-  @IsUUID(uuidV7, { each: true })
+  @IsUUID(uuidVersion, { each: true })
   nutritionalPreferences: string[];
 
   @Field(() => [String])
   @IsArray()
   @ArrayNotEmpty()
-  @IsUUID(uuidV7, { each: true })
+  @IsUUID(uuidVersion, { each: true })
   diseases: string[];
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   patient: string;
 
   @Field()

@@ -1,19 +1,20 @@
 import { Field, InputType } from '@nestjs/graphql';
 import { IsDate, IsUUID } from 'class-validator';
 import { PatientPlan } from 'src/modules/patients/patient-plans/infrastructure/out/patient-plan.schema';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class DuplicatePatientPlanDto {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   professional: string;
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   patient: string;
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   patientPlan: string;
 
   @Field()

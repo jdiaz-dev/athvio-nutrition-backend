@@ -1,10 +1,11 @@
 import { Field, InputType } from '@nestjs/graphql';
 import { IsUUID, IsArray, ArrayNotEmpty, ValidateNested, IsNumber } from 'class-validator';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class FoodInput {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   internalFood: string;
 
   @Field()

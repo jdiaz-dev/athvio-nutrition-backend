@@ -4,15 +4,16 @@ import {
   CalculatedMacrosInput,
   PatientInformationInput,
 } from 'src/modules/patients/planifications/infrastructure/in/dtos/shared-inputs';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class UpdatePlanificationDto {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   patient!: string;
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   planification!: string;
 
   @Field(() => PatientInformationInput)

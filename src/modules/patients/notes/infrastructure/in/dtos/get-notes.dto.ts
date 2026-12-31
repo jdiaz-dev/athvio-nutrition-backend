@@ -3,15 +3,16 @@ import { IsUUID } from 'class-validator';
 import { Note } from 'src/modules/patients/notes/infrastructure/out/note.schema';
 import { GetRecordsBaseDto } from 'src/shared/adapters/nestjs/dtos/get-records-base.dto';
 import { GetRecordsResponse } from 'src/shared/adapters/nestjs/dtos/get-records-response';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class GetNotesDto extends GetRecordsBaseDto {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   professional: string;
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   patient: string;
 }
 

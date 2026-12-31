@@ -1,11 +1,12 @@
 import { Field, InputType } from '@nestjs/graphql';
 import { IsUUID, IsString, ValidateNested, IsNumber, IsOptional, Min, Max } from 'class-validator';
 import { Type } from 'class-transformer';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class GenearalObservation {
   @Field(() => String)
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   generalObservation!: string;
 
   @Field(() => String, { nullable: true })
@@ -14,7 +15,7 @@ export class GenearalObservation {
 @InputType()
 class FunctionalScreeningInput {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   functionalScreening: string;
 
   @Field()
@@ -31,11 +32,11 @@ class FunctionalScreeningInput {
 @InputType()
 export class UpdateBiologicalTerrainAssessmentDto {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   biologicalTerrainAssessment: string;
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   professional: string;
 
   @Field()

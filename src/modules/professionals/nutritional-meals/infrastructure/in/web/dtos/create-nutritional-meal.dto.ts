@@ -3,11 +3,12 @@ import { IsArray, IsUUID, IsOptional, IsString, ValidateNested } from 'class-val
 import { IngredientDetailsInput } from 'src/shared/adapters/nestjs/dtos/ingredient-detail-input';
 import { MacrosInput } from 'src/shared/adapters/nestjs/dtos/macros-input.dto';
 import { UploadScalar } from 'src/shared/adapters/nestjs/graphql/upload.scalar';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class CreateNutritionalMealDto {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   professional: string;
 
   @Field()

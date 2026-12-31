@@ -1,10 +1,11 @@
 import { Field, InputType, ObjectType } from '@nestjs/graphql';
 import { IsUUID } from 'class-validator';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class VerifyPaymentDto {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   externalId: string;
 }
 

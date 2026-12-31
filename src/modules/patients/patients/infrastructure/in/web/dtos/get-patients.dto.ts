@@ -4,11 +4,12 @@ import { Patient } from 'src/modules/patients/patients/infrastructure/out/patien
 import { GetRecordsBaseDto } from 'src/shared/adapters/nestjs/dtos/get-records-base.dto';
 import { GetRecordsResponse } from 'src/shared/adapters/nestjs/dtos/get-records-response';
 import { PatientState } from 'src/shared/enums/project';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class GetPatientsDto extends GetRecordsBaseDto {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   professional: string;
 
   @Field(() => String)

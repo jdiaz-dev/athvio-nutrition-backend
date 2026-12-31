@@ -2,11 +2,12 @@ import { Field, InputType } from '@nestjs/graphql';
 import { Type } from 'class-transformer';
 import { IsEnum, IsUUID, IsString, ValidateNested } from 'class-validator';
 import { CommenterType } from 'src/shared/enums/project';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class CommenterInput {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   commenterId!: string;
 
   @Field(() => String)
@@ -16,11 +17,11 @@ export class CommenterInput {
 
 @InputType()
 export class AddPatientPlanCommentDto {
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   @Field()
   patientPlanId: string;
 
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   @Field()
   patientId: string;
 

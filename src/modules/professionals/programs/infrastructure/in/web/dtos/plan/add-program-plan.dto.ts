@@ -2,15 +2,16 @@ import { Field, InputType } from '@nestjs/graphql';
 import { Type } from 'class-transformer';
 import {  IsUUID, ValidateNested } from 'class-validator';
 import { PlanBodyInput } from 'src/shared/adapters/nestjs/dtos/plan-body.input';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class AddProgramPlanDto {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   professional: string;
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   program: string;
 
   @Field()

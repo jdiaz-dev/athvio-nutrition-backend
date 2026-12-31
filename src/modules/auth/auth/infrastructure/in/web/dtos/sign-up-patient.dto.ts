@@ -3,6 +3,7 @@ import { Type } from 'class-transformer';
 import { IsString, IsEmail, IsNumber, IsDate, IsEnum, IsOptional, ValidateNested, IsUUID } from 'class-validator';
 import { PatientGroup } from 'src/modules/professionals/patient-groups/infrastructure/out/patient-group.schema';
 import { AllowedGender } from 'src/shared/enums/project';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class AdditionalInfoDto {
@@ -92,7 +93,7 @@ export class CreateUserInfoDto {
 @InputType()
 export class SignUpPatientDto {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   professional: string;
 
   @Field()

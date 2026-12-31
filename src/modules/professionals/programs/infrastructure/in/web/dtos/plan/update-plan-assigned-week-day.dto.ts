@@ -1,18 +1,19 @@
 import { Field, InputType } from '@nestjs/graphql';
 import { IsUUID, IsNumber } from 'class-validator';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class UpdatePlanAssignedWeekDayDto {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   professional: string;
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   program: string;
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   plan: string;
 
   @Field()

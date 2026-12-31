@@ -2,15 +2,16 @@ import { Field, InputType } from '@nestjs/graphql';
 import { IsDate, IsUUID, IsOptional, IsString } from 'class-validator';
 import { MealBodyInput } from 'src/shared/adapters/nestjs/dtos/meal-body.input';
 import { Meal } from 'src/shared/adapters/database/schemas/meal-plan';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class CreatePatientPlanDto {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   professional: string;
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   patient: string;
 
   @Field()

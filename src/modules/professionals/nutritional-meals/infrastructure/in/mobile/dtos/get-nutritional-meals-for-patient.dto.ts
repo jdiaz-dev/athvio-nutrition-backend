@@ -4,11 +4,12 @@ import { NutritionalMeal } from 'src/modules/professionals/nutritional-meals/inf
 import { NutritionalMealCategories } from 'src/modules/professionals/nutritional-meals/helpers/constants';
 import { GetRecordsBaseDto } from 'src/shared/adapters/nestjs/dtos/get-records-base.dto';
 import { GetRecordsResponse } from 'src/shared/adapters/nestjs/dtos/get-records-response';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class GetNutritionalMealsForPatientDto extends GetRecordsBaseDto {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   patient: string;
 
   @Field(() => String)

@@ -12,6 +12,7 @@ import {
   MaxLength,
 } from 'class-validator';
 import { CommenterType } from 'src/shared/enums/project';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 function IsValidCommenter(property: string, validationOptions?: ValidationOptions) {
   return function (object: Object, propertyName: string) {
@@ -49,12 +50,12 @@ class ChatCommentInput {
 @InputType()
 export class SaveChatCommentDto {
   @Field({ nullable: true })
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   @IsOptional()
   professional?: string;
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   patient: string;
 
   @Field(() => ChatCommentInput)

@@ -1,19 +1,20 @@
 import { Field, InputType } from '@nestjs/graphql';
 import { IsEnum, IsUUID } from 'class-validator';
 import { ManagePatientGroup } from 'src/shared/enums/project';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class ManagePatientGroupDto {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   professional: string;
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   patient!: string;
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   patientGroup!: string;
 
   @Field(() => String)

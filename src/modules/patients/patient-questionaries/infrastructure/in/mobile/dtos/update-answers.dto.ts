@@ -2,11 +2,12 @@ import { Field, InputType } from '@nestjs/graphql';
 import { IsUUID, IsString, ValidateNested, IsOptional } from 'class-validator';
 import { Type } from 'class-transformer';
 import { QuestionaryAnswer, QuestionaryAnswerScalar } from 'src/shared/adapters/nestjs/graphql/questionary-answer.scalar';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class PatientQuestionaryAnswersInput {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   questionaryDetail: string;
 
   @Field(() => QuestionaryAnswerScalar, { nullable: true })
@@ -17,7 +18,7 @@ export class PatientQuestionaryAnswersInput {
 @InputType()
 class PatientQuestionaryGroupWithAnswersInput {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   questionaryGroup: string;
 
   @Field(() => [PatientQuestionaryAnswersInput])
@@ -29,7 +30,7 @@ class PatientQuestionaryGroupWithAnswersInput {
 @InputType()
 export class UpdateAnswersDto {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   professional: string;
 
   @Field()
@@ -37,7 +38,7 @@ export class UpdateAnswersDto {
   patient: string;
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   questionary: string;
 
   @Field(() => [PatientQuestionaryGroupWithAnswersInput])

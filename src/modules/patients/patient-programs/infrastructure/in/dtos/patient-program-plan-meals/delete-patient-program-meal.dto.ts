@@ -1,23 +1,24 @@
 import { Field, InputType } from '@nestjs/graphql';
 import { ArrayNotEmpty, IsArray, IsUUID } from 'class-validator';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class DeletePatientProgramMealDto {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   patient: string;
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   patientProgram: string;
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   plan: string;
 
   @Field(() => [String])
   @IsArray()
   @ArrayNotEmpty()
-  @IsUUID(7, { each: true })
+  @IsUUID(uuidVersion, { each: true })
   meals: string[];
 }

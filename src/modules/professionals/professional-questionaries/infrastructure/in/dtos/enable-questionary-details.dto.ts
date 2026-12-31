@@ -1,10 +1,11 @@
 import { Field, InputType } from '@nestjs/graphql';
 import { ArrayNotEmpty, IsArray, IsBoolean, IsUUID, IsString, ValidateNested } from 'class-validator';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 class EnableQuestionaryDetail {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   questionaryDetail: string;
 
   @Field()
@@ -15,11 +16,11 @@ class EnableQuestionaryDetail {
 @InputType()
 export class EnableQuestionaryDetailsDto {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   questionary: string;
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   professional: string;
 
   @Field()

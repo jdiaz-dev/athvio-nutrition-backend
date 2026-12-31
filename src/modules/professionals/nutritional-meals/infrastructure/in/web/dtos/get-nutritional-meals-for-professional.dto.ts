@@ -5,11 +5,12 @@ import { NutritionalMealDatabases } from 'src/modules/professionals/nutritional-
 import { GetRecordsBaseDto } from 'src/shared/adapters/nestjs/dtos/get-records-base.dto';
 import { GetRecordsResponse } from 'src/shared/adapters/nestjs/dtos/get-records-response';
 import { SupportedLanguages } from 'src/shared/enums/project';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class GetNutritionalMealsForProfessionalDto extends GetRecordsBaseDto {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   professional: string;
 
   @Field(() => String)

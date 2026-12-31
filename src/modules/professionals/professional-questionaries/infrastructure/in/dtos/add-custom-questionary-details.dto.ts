@@ -2,6 +2,7 @@ import { Field, InputType, registerEnumType } from '@nestjs/graphql';
 import { Type } from 'class-transformer';
 import { IsBoolean, IsUUID, IsString, ValidateNested, IsEnum } from 'class-validator';
 import { OptionType } from 'src/shared/adapters/database/schemas/questionary-base.schema';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 registerEnumType(OptionType, {
   name: 'OptionType',
@@ -28,11 +29,11 @@ class CreateCustomQuestionaryDetailInput {
 @InputType()
 export class AddCustomQuestionaryDetailsDto {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   questionary: string;
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   professional: string;
 
   @Field()

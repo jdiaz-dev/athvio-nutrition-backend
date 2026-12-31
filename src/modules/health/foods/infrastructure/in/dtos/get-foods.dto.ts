@@ -5,11 +5,12 @@ import { Meta } from 'src/shared/adapters/nestjs/dtos/get-records-response';
 import { FoodDatabases, SupportedLanguages } from 'src/shared/enums/project';
 import { Macros } from 'src/shared/adapters/database/schemas/macros';
 import { IngredientDetail } from 'src/shared/adapters/database/schemas/meal-plan';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class GetFoodsDto extends GetRecordsBaseDto {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   professional: string;
 
   @Field(() => String)

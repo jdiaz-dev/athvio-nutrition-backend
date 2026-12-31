@@ -2,19 +2,20 @@ import { Field, InputType } from '@nestjs/graphql';
 import { IsUUID, ValidateNested } from 'class-validator';
 import { Type } from 'class-transformer';
 import { MealBodyInput } from 'src/shared/adapters/nestjs/dtos/meal-body.input';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class UpdateMealDto {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   professional: string;
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   program: string;
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   plan: string;
 
   @Field(() => [MealBodyInput])

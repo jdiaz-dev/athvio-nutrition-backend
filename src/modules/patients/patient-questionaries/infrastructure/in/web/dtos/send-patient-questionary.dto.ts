@@ -1,10 +1,11 @@
 import { Field, InputType } from '@nestjs/graphql';
 import { IsUUID, IsString } from 'class-validator';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class SendPatientQuestionaryDto {
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   professional: string;
 
   @Field()
@@ -12,6 +13,6 @@ export class SendPatientQuestionaryDto {
   patient: string;
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   questionary: string;
 }

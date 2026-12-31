@@ -1,14 +1,15 @@
 import { Field, InputType } from '@nestjs/graphql';
 import { IsUUID, IsOptional } from 'class-validator';
+import { uuidVersion } from 'src/shared/infrastructure/uuid.constants';
 
 @InputType()
 export class GetChatDto {
   @Field({ nullable: true })
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   @IsOptional()
   professional?: string;
 
   @Field()
-  @IsUUID(7)
+  @IsUUID(uuidVersion)
   patient: string;
 }
