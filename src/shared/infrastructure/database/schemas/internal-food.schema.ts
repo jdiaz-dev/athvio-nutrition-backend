@@ -196,6 +196,13 @@ enum Country {
   USA = 'USA',
   PERU = 'PERU',
 }
+
+enum Kind {
+  FOOD = 'FOOD',
+  HERB = 'HERB',
+  SUPLEMENT = 'SUPLEMENT',
+  MEDICAMENT = 'MEDICAMENT',
+}
 @ObjectType()
 @Schema({ timestamps: true, collection: 'InternalFoods' })
 export class InternalFood extends BaseSchema {
@@ -218,7 +225,10 @@ export class InternalFood extends BaseSchema {
   isManual?: boolean;
 
   @Prop({ type: String, enum: Country, required: true })
-  country?: Country;
+  country: Country;
+
+  @Prop({ type: String, enum: Kind, required: true })
+  kind: Kind;
 
   //todo: remove it
   @Prop({ type: Boolean, required: false })
