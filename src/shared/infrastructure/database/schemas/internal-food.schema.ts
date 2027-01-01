@@ -2,6 +2,7 @@ import { Prop, Schema, SchemaFactory } from '@nestjs/mongoose';
 import { Document } from 'mongoose';
 import { Field, ObjectType } from '@nestjs/graphql';
 import { BaseSchema } from 'src/shared/infrastructure/database/schemas/base.schema';
+import { Remedy, RemedySchema } from 'src/shared/infrastructure/database/schemas/remedy.schema';
 
 @ObjectType()
 @Schema({ _id: false, timestamps: false })
@@ -232,6 +233,9 @@ export class InternalFood extends BaseSchema {
 
   @Prop({ type: String, enum: Kind, required: true })
   kind: Kind;
+
+  @Prop({ type: [RemedySchema], required: false, default: undefined })
+  remedyForDiseases?: Remedy[];
 
   @Prop({ type: Boolean, required: false })
   isManual?: boolean;
