@@ -192,6 +192,10 @@ export class FoodDetails {
 }
 export const FoodDetailsSchema = SchemaFactory.createForClass(FoodDetails);
 
+enum Country {
+  USA = 'USA',
+  PERU = 'PERU',
+}
 @ObjectType()
 @Schema({ timestamps: true, collection: 'InternalFoods' })
 export class InternalFood extends BaseSchema {
@@ -212,6 +216,9 @@ export class InternalFood extends BaseSchema {
 
   @Prop({ type: Boolean, required: false })
   isManual?: boolean;
+
+  @Prop({ type: String, enum: Country, required: true })
+  country?: Country;
 
   //todo: remove it
   @Prop({ type: Boolean, required: false })
