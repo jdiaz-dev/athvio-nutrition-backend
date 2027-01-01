@@ -26,7 +26,13 @@ export const NutrientSchema = SchemaFactory.createForClass(Nutrient);
 export class NutrientDetails {
   @Field(() => Nutrient, { nullable: true })
   @Prop({ type: NutrientSchema, required: false })
+  ASH?: Nutrient;
+  @Field(() => Nutrient, { nullable: true })
+  @Prop({ type: NutrientSchema, required: false })
   CA?: Nutrient;
+  @Field(() => Nutrient, { nullable: true })
+  @Prop({ type: NutrientSchema, required: false })
+  CARTBQ?: Nutrient;
   @Field(() => Nutrient, { nullable: true })
   @Prop({ type: NutrientSchema, required: false })
   CHOCDF_NET?: Nutrient;
@@ -176,7 +182,7 @@ export class FoodDetails {
   label: string;
 
   @Prop({ type: String, required: false })
-  knownAs: string;
+  knownAs?: string;
 
   @Prop({ type: NutrientsSchema, required: false })
   nutrients: Nutrients;
@@ -192,12 +198,12 @@ export class FoodDetails {
 }
 export const FoodDetailsSchema = SchemaFactory.createForClass(FoodDetails);
 
-enum Country {
+export enum Country {
   USA = 'USA',
   PERU = 'PERU',
 }
 
-enum Kind {
+export enum Kind {
   FOOD = 'FOOD',
   HERB = 'HERB',
   SUPLEMENT = 'SUPLEMENT',
@@ -221,14 +227,14 @@ export class InternalFood extends BaseSchema {
   @Prop({ type: [String], required: false })
   healthLabels?: string[];
 
-  @Prop({ type: Boolean, required: false })
-  isManual?: boolean;
-
   @Prop({ type: String, enum: Country, required: true })
   country: Country;
 
   @Prop({ type: String, enum: Kind, required: true })
   kind: Kind;
+
+  @Prop({ type: Boolean, required: false })
+  isManual?: boolean;
 
   //todo: remove it
   @Prop({ type: Boolean, required: false })

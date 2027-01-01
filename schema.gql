@@ -1001,7 +1001,9 @@ type Nutrient {
 }
 
 type NutrientDetails {
+  ASH: Nutrient
   CA: Nutrient
+  CARTBQ: Nutrient
   CHOCDF: Nutrient
   CHOCDF_NET: Nutrient
   CHOLE: Nutrient
