@@ -27,44 +27,25 @@ export enum Suitability {
 }
 
 @Schema({ _id: false, timestamps: false })
-export class Study {
-  @Prop({ type: String, required: true })
-  citation: string;
-
-  @Prop({ type: String, required: false })
-  url?: string;
-
-  @Prop({ type: String, required: false })
-  details?: string;
-
-  @Prop({ type: Boolean, required: false })
-  isKeyStudy?: boolean;
-}
-export const StudySchema = SchemaFactory.createForClass(Study);
-
-@Schema({ _id: false, timestamps: false })
 export class Evidence {
+  @Prop({ type: String, required: true })
+  title: string;
+
+  @Prop({ type: String, required: false })
+  url: string;
+
   @Prop({ type: Number, enum: EVIDENCE_LEVELS, required: true })
   level: EvidenceLevel;
-
-  @Prop({ type: String, required: false })
-  summary?: string;
-
-  @Prop({ type: [StudySchema], required: false, default: undefined })
-  studies?: Study[];
 }
 export const EvidenceSchema = SchemaFactory.createForClass(Evidence);
 
 @Schema({ _id: false, timestamps: false })
 export class PopulationGuideline {
   @Prop({ type: String, enum: PopulationGroup, required: true })
-  group: PopulationGroup;
+  populationGroup: PopulationGroup;
 
   @Prop({ type: String, enum: Suitability, required: true })
   suitability: Suitability;
-
-  @Prop({ type: String, required: false })
-  details?: string;
 }
 export const PopulationGuidelineSchema = SchemaFactory.createForClass(PopulationGuideline);
 
@@ -75,22 +56,22 @@ export class Variant {
   name: string;
 
   @Prop({ type: String, required: false })
-  benefit?: string;
+  benefit: string;
 
   @Prop({ type: String, required: false })
-  dosage?: string;
+  dosage: string;
 
   @Prop({ type: String, required: false })
-  duration?: string;
+  duration: string;
 
-  @Prop({ type: [PopulationGuidelineSchema], required: false, default: undefined })
-  populationGuidelines?: PopulationGuideline[];
+  @Prop({ type: [PopulationGuidelineSchema], required: true, default: [] })
+  populationGuidelines: PopulationGuideline[];
 
-  @Prop({ type: [EvidenceSchema], required: false, default: undefined })
-  evidences?: Evidence[];
+  @Prop({ type: [EvidenceSchema], required: true, default: [] })
+  evidences: Evidence[];
 
-  @Prop({ type: String, required: false })
-  instructions?: string;
+  @Prop({ type: String, required: true })
+  instructions: string;
 }
 export const VariantSchema = SchemaFactory.createForClass(Variant);
 
@@ -100,9 +81,9 @@ export class Remedy {
   disease: string;
 
   @Prop({ type: [VariantSchema], required: false, default: undefined })
-  variants?: Variant[];
+  variants: Variant[];
 
   @Prop({ type: [String], required: false })
-  contraindications?: string[];
+  contraindications: string[];
 }
 export const RemedySchema = SchemaFactory.createForClass(Remedy);
